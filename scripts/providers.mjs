@@ -137,7 +137,8 @@ async function fetchZillow({ dayIndex, knownIds }) {
       if (desc) l.description = String(desc);
       const county = d?.county ?? d?.data?.county;
       if (county) l.countyHint = String(county).replace(/ county$/i, '');
-      if (d?.homeStatus) l.status = d.homeStatus;
+      const status = d?.homeStatus ?? d?.data?.homeStatus;
+      if (status) l.status = status;
       fetched++;
     } catch (e) {
       console.warn(`[zillow] detail ${l.id} failed: ${e.message}`);

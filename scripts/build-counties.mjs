@@ -6,12 +6,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { feature } from 'topojson-client';
 
 const require = createRequire(import.meta.url);
 const OUT = path.join(process.cwd(), 'data/fl-counties.geojson');
 if (fs.existsSync(OUT) && !process.argv.includes('--force')) process.exit(0);
 
+const { feature } = await import('topojson-client');
 const topo = require('us-atlas/counties-10m.json');
 const fl = feature(topo, topo.objects.counties).features.filter((f) => String(f.id).startsWith('12'));
 const round = (c) => (Array.isArray(c[0]) ? c.map(round) : [Math.round(c[0] * 1e4) / 1e4, Math.round(c[1] * 1e4) / 1e4]);
