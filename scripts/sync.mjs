@@ -41,6 +41,12 @@ async function main() {
   if (typeof process.loadEnvFile === 'function') {
     try { process.loadEnvFile(path.join(ROOT, '.env')); } catch { /* no .env */ }
   }
+  if (process.argv.includes('--if-missing')) {
+    try {
+      await fs.access(LISTINGS);
+      return; // data already present
+    } catch { /* generate it */ }
+  }
   const skipSiteChecks = process.argv.includes('--no-site-checks');
   const siteCheckLimit = Number(process.env.SITE_CHECK_LIMIT || 25);
   const now = new Date();

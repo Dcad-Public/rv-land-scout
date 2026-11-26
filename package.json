@@ -6,12 +6,17 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
+    "counties": "node scripts/build-counties.mjs",
+    "predev": "npm run counties && node scripts/sync.mjs --if-missing --no-site-checks",
     "dev": "vite",
+    "prebuild": "npm run counties && node scripts/sync.mjs --if-missing --no-site-checks",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "presync": "npm run counties",
     "sync": "node scripts/sync.mjs",
     "sync:offline": "node scripts/sync.mjs --no-site-checks",
+    "pretest": "npm run counties",
     "test": "node --test scripts/test/*.test.mjs"
   },
   "dependencies": {
@@ -26,6 +31,8 @@
     "@vitejs/plugin-react": "^4.7.0",
     "tailwindcss": "^4.1.4",
     "typescript": "^5.8.3",
-    "vite": "^6.3.3"
+    "vite": "^6.3.3",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
   }
 }
