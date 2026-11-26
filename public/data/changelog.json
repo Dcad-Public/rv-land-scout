@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "at": "2026-11-26T12:09:40.867Z",
+      "provider": "sample",
+      "total": 43,
+      "included": 40,
+      "excluded": 3,
+      "rvLots": 15,
+      "rawLand": 28,
+      "added": 43,
+      "removed": 0,
+      "siteChecksRun": 0
+    },
+    {
+      "at": "2026-11-26T12:09:40.777Z",
+      "provider": "watchlist",
+      "total": 2,
+      "included": 2,
+      "excluded": 0,
+      "rvLots": 1,
+      "rawLand": 1,
+      "added": 2,
+      "removed": 0,
+      "siteChecksRun": 0
+    },
+    {
+      "at": "2026-11-26T12:03:40.410Z",
+      "provider": "sample",
+      "total": 43,
+      "included": 40,
+      "excluded": 3,
+      "rvLots": 15,
+      "rawLand": 28,
+      "added": 43,
+      "removed": 0,
+      "siteChecksRun": 0
+    },
+    {
+      "at": "2026-11-26T12:02:56.443Z",
+      "provider": "sample",
+      "total": 43,
+      "included": 40,
+      "excluded": 3,
+      "rvLots": 15,
+      "rawLand": 28,
+      "added": 43,
+      "removed": 0,
+      "siteChecksRun": 0
+    },
+    {
+      "at": "2026-11-26T12:02:31.959Z",
+      "provider": "sample",
+      "total": 43,
+      "included": 40,
+      "excluded": 3,
+      "rvLots": 15,
+      "rawLand": 28,
+      "added": 43,
+      "removed": 0,
+      "siteChecksRun": 0
+    }
+  ],
+  "removed": []
+}

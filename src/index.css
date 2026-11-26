@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-brand: 'Space Grotesk', 'Inter', -apple-system, sans-serif;
+}
+
+.font-brand { font-family: var(--font-brand); }
+
+@layer base {
+  html { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; background: #f6f4ee; }
+  button, select { cursor: pointer; }
+}

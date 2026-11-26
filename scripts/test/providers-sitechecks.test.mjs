@@ -1,0 +1,65 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { buildZillowSearch, normalizeZillow } from '../providers.mjs';
+import { runSiteChecks } from '../lib/site-checks.mjs';
+
+test('zillow search asks for lots/land', () => {
+  assert.match(buildZillowSearch('zillow-com1.p.rapidapi.com', 'Taylor County, FL'), /home_type=LotsLand/);
+  assert.match(buildZillowSearch('real-time-zillow-data.p.rapidapi.com', 'Taylor County, FL'), /home_type=LOTSLAND/);
+});
+
+test('zillow result normalises acres and urls', () => {
+  const l = normalizeZillow({ zpid: 123, latitude: 30.1, longitude: -83.6, price: 25000, lotAreaValue: 5, lotAreaUnit: 'acres', detailUrl: '/homedetails/x/123_zpid/', address: 'CR 361, Perry, FL' }, 'Taylor');
+  assert.equal(l.acres, 5);
+  assert.equal(l.sourceUrl, 'https://www.zillow.com/homedetails/x/123_zpid/');
+  const sq = normalizeZillow({ zpid: 9, latitude: 30.1, longitude: -83.6, price: 9000, lotAreaValue: 43560, lotAreaUnit: 'sqft' });
+  assert.equal(sq.acres, 1);
+  assert.equal(normalizeZillow({ zpid: 9, price: 9000 }), null);
+});
+
+test('site checks parse parcel, roads, wetlands and flood responses', async () => {
+  const lat = 30.0, lng = -83.5;
+  const d = 0.001; // ~100 m half-width parcel, clockwise (Esri outer ring)
+  const parcelRing = [[lng - d, lat - d], [lng - d, lat + d], [lng + d, lat + d], [lng + d, lat - d], [lng - d, lat - d]];
+  // wetland covering the east half of the parcel
+  const wetRing = [[lng, lat - 2 * d], [lng, lat + 2 * d], [lng + 2 * d, lat + 2 * d], [lng + 2 * d, lat - 2 * d], [lng, lat - 2 * d]];
+  const floodRing = [[lng - 5 * d, lat - 5 * d], [lng - 5 * d, lat + 5 * d], [lng + 5 * d, lat + 5 * d], [lng + 5 * d, lat - 5 * d], [lng - 5 * d, lat - 5 * d]];
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    const u = String(url);
+    const body = u.includes('fdacs')
+      ? { features: [{ attributes: { PARCEL_ID: 'P-1' }, geometry: { rings: [parcelRing] } }] }
+      : u.includes('overpass')
+        ? { elements: [{ tags: { highway: 'tertiary', name: 'CR 361' }, geometry: [{ lat: lat - d - 0.00005, lon: lng - 0.01 }, { lat: lat - d - 0.00005, lon: lng + 0.01 }] }] }
+        : u.includes('wetlands')
+          ? { features: [{ attributes: { WETLAND_TYPE: 'Freshwater Forested/Shrub Wetland' }, geometry: { rings: [wetRing] } }] }
+          : { features: [{ attributes: { FLD_ZONE: 'X', ZONE_SUBTY: 'AREA OF MINIMAL FLOOD HAZARD', SFHA_TF: 'F' }, geometry: { rings: [floodRing] } }] };
+    return { ok: true, json: async () => body };
+  };
+  try {
+    const r = await runSiteChecks({ lat, lng, acres: 10 }, { delayMs: 0 });
+    assert.equal(r.parcelSource, 'county-parcel');
+    assert.equal(r.parcelId, 'P-1');
+    assert.equal(r.road.status, 'frontage');
+    assert.equal(r.road.roadName, 'CR 361');
+    assert.equal(r.wetlands.status, 'significant');
+    assert.ok(r.wetlands.pct > 35 && r.wetlands.pct < 65, `pct ${r.wetlands.pct}`);
+    assert.equal(r.flood.zone, 'X');
+    assert.deepEqual(r.errors, []);
+  } finally {
+    globalThis.fetch = real;
+  }
+});
+
+test('site checks fail soft when services are down', async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = async () => ({ ok: false, status: 503, json: async () => ({}) });
+  try {
+    const r = await runSiteChecks({ lat: 30, lng: -83.5, acres: 2 }, { delayMs: 0 });
+    assert.equal(r.parcelSource, 'approximate');
+    assert.equal(r.road, null);
+    assert.equal(r.errors.length, 4);
+  } finally {
+    globalThis.fetch = real;
+  }
+});

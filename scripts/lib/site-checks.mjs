@@ -1,0 +1,203 @@
+/**
+ * Map-based site checks, all from free public services (no keys):
+ *  - Parcel outline: Florida statewide parcels (FDOR via FL Dept. of Agriculture GIS)
+ *  - Road access:    OpenStreetMap roads (Overpass API)
+ *  - Wetlands:       USFWS National Wetlands Inventory
+ *  - Flood zone:     FEMA National Flood Hazard Layer
+ *
+ * Every check fails soft: if a service is down the field is "unknown" and
+ * scoring treats it as uncertain rather than good or bad.
+ */
+import {
+  boundaryToLineMeters,
+  esriRingsToGeometry,
+  geometryBbox,
+  pointInGeometry,
+  sampleGrid,
+  squareParcel,
+} from './geo.mjs';
+
+const UA = 'rv-land-scout/1.0 (+https://github.com/; open-source land screening)';
+
+export const ENDPOINTS = {
+  parcels: 'https://gis.fdacs.gov/mapping/rest/services/GIO_Parcels_for_OAWP_Optimized/FeatureServer/0/query',
+  overpass: 'https://overpass-api.de/api/interpreter',
+  wetlands: 'https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query',
+  flood: 'https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query',
+};
+
+async function getJson(url, { method = 'GET', body, timeoutMs = 25000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, {
+      method,
+      body,
+      signal: ctrl.signal,
+      headers: { 'User-Agent': UA, ...(body ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}) },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function envelope(geometry, padDeg = 0) {
+  const b = geometryBbox(geometry);
+  return `${b.xmin - padDeg},${b.ymin - padDeg},${b.xmax + padDeg},${b.ymax + padDeg}`;
+}
+
+function arcgisQueryUrl(base, params) {
+  const q = new URLSearchParams({
+    geometryType: 'esriGeometryEnvelope',
+    inSR: '4326',
+    outSR: '4326',
+    spatialRel: 'esriSpatialRelIntersects',
+    f: 'json',
+    ...params,
+  });
+  return `${base}?${q}`;
+}
+
+/** Real parcel outline from the statewide parcel layer, or null. */
+export async function fetchParcel(lat, lng) {
+  const url = arcgisQueryUrl(ENDPOINTS.parcels, {
+    geometry: `${lng},${lat}`,
+    geometryType: 'esriGeometryPoint',
+    outFields: 'PARCEL_ID',
+    returnGeometry: 'true',
+  });
+  const json = await getJson(url);
+  const feat = json?.features?.[0];
+  const geometry = esriRingsToGeometry(feat?.geometry?.rings);
+  if (!geometry) return null;
+  return { parcelId: feat.attributes?.PARCEL_ID ?? null, geometry };
+}
+
+const ROAD_TYPES = 'motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|track|road';
+const PUBLIC_ROADS = new Set(['motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'unclassified', 'residential', 'living_street', 'road']);
+
+/**
+ * Road access from OpenStreetMap. "frontage" = a public road within ~25 m of
+ * the parcel boundary; "nearby-private" = only tracks/service/private ways.
+ */
+export async function checkRoadAccess(geometry) {
+  const b = geometryBbox(geometry);
+  const pad = 0.0025; // ~250 m
+  const query = `[out:json][timeout:25];way["highway"~"^(${ROAD_TYPES})$"](${b.ymin - pad},${b.xmin - pad},${b.ymax + pad},${b.xmax + pad});out tags geom 80;`;
+  const json = await getJson(ENDPOINTS.overpass, { method: 'POST', body: `data=${encodeURIComponent(query)}` });
+  let nearestPublic = Infinity;
+  let nearestAny = Infinity;
+  let nearestName = null;
+  let nearestType = null;
+  for (const el of json?.elements || []) {
+    if (!Array.isArray(el.geometry) || el.geometry.length < 2) continue;
+    const line = el.geometry.map((g) => [g.lon, g.lat]);
+    const d = boundaryToLineMeters(geometry, line);
+    const hw = el.tags?.highway;
+    const access = el.tags?.access;
+    const isPrivate = access === 'private' || access === 'no';
+    const isPublic = !isPrivate && (PUBLIC_ROADS.has(hw) || (hw === 'service' && access === 'yes'));
+    if (d < nearestAny) nearestAny = d;
+    if (isPublic && d < nearestPublic) {
+      nearestPublic = d;
+      nearestName = el.tags?.name || el.tags?.ref || null;
+      nearestType = hw;
+    }
+  }
+  const round = (x) => (Number.isFinite(x) ? Math.round(x) : null);
+  let status = 'no-road-found';
+  if (nearestPublic <= 25) status = 'frontage';
+  else if (nearestPublic <= 120) status = 'near-public-road';
+  else if (nearestAny <= 25) status = 'private-or-track-only';
+  return { status, nearestPublicRoadM: round(nearestPublic), nearestAnyRoadM: round(nearestAny), roadName: nearestName, roadType: nearestType };
+}
+
+/** Share of the parcel covered by any NWI wetland or deepwater polygon. */
+export async function checkWetlands(geometry) {
+  const url = arcgisQueryUrl(ENDPOINTS.wetlands, {
+    geometry: envelope(geometry),
+    outFields: 'WETLAND_TYPE,ATTRIBUTE',
+    returnGeometry: 'true',
+    resultRecordCount: '200',
+  });
+  const json = await getJson(url);
+  const polys = (json?.features || [])
+    .map((f) => ({ type: f.attributes?.WETLAND_TYPE || f.attributes?.ATTRIBUTE || 'Wetland', geom: esriRingsToGeometry(f.geometry?.rings) }))
+    .filter((p) => p.geom);
+  const grid = sampleGrid(geometry, 9);
+  if (!grid.length) return { status: 'unknown', pct: null, types: [] };
+  const types = new Set();
+  let hits = 0;
+  for (const pt of grid) {
+    const hit = polys.find((p) => pointInGeometry(pt, p.geom));
+    if (hit) {
+      hits++;
+      types.add(hit.type);
+    }
+  }
+  const pct = Math.round((hits / grid.length) * 100);
+  const status = pct === 0 ? 'none' : pct < 35 ? 'partial' : pct < 75 ? 'significant' : 'mostly';
+  return { status, pct, types: [...types].slice(0, 4) };
+}
+
+const ZONE_RISK = { V: 4, VE: 4, A: 3, AE: 3, AH: 3, AO: 3, A99: 2, AR: 2, X500: 1, X: 0, D: 1 };
+
+/** Worst FEMA flood zone on the parcel and the share inside the 1% (100-yr) floodplain. */
+export async function checkFlood(geometry) {
+  const url = arcgisQueryUrl(ENDPOINTS.flood, {
+    geometry: envelope(geometry),
+    outFields: 'FLD_ZONE,ZONE_SUBTY,SFHA_TF',
+    returnGeometry: 'true',
+    resultRecordCount: '100',
+  });
+  const json = await getJson(url);
+  const polys = (json?.features || [])
+    .map((f) => {
+      const a = f.attributes || {};
+      let zone = String(a.FLD_ZONE || '').toUpperCase();
+      if (zone === 'X' && /0\.2/.test(String(a.ZONE_SUBTY || ''))) zone = 'X500';
+      return { zone, sfha: a.SFHA_TF === 'T', geom: esriRingsToGeometry(f.geometry?.rings) };
+    })
+    .filter((p) => p.geom && p.zone);
+  if (!polys.length) return { zone: 'unmapped', sfhaPct: null };
+  const grid = sampleGrid(geometry, 9);
+  let worst = null;
+  let sfhaHits = 0;
+  for (const pt of grid) {
+    const hit = polys.find((p) => pointInGeometry(pt, p.geom));
+    if (!hit) continue;
+    if (hit.sfha) sfhaHits++;
+    if (!worst || (ZONE_RISK[hit.zone] ?? 1) > (ZONE_RISK[worst] ?? 1)) worst = hit.zone;
+  }
+  return { zone: worst || 'unmapped', sfhaPct: grid.length ? Math.round((sfhaHits / grid.length) * 100) : null };
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Runs every map check for one listing. */
+export async function runSiteChecks(listing, { delayMs = 1200 } = {}) {
+  const out = { checkedAt: new Date().toISOString(), parcelSource: 'approximate', errors: [] };
+  let geometry = squareParcel(listing.lat, listing.lng, listing.acres || 1);
+  try {
+    const parcel = await fetchParcel(listing.lat, listing.lng);
+    if (parcel && pointInGeometry([listing.lng, listing.lat], parcel.geometry)) {
+      geometry = parcel.geometry;
+      out.parcelSource = 'county-parcel';
+      out.parcelId = parcel.parcelId;
+    }
+  } catch (e) {
+    out.errors.push(`parcel: ${e.message}`);
+  }
+  for (const [key, fn] of [['road', checkRoadAccess], ['wetlands', checkWetlands], ['flood', checkFlood]]) {
+    try {
+      out[key] = await fn(geometry);
+    } catch (e) {
+      out.errors.push(`${key}: ${e.message}`);
+      out[key] = null;
+    }
+    await sleep(delayMs);
+  }
+  return out;
+}

@@ -1,0 +1,43 @@
+name: Daily land sync
+
+on:
+  schedule:
+    - cron: '17 11 * * *' # 6:17 AM Eastern (standard time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: land-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch, check and score listings
+        env:
+          ZILLOW_API_KEY: ${{ secrets.ZILLOW_API_KEY }}
+          ZILLOW_API_HOST: ${{ secrets.ZILLOW_API_HOST }}
+          ZILLOW_BATCH_SIZE: ${{ vars.ZILLOW_BATCH_SIZE || '3' }}
+          ZILLOW_DETAIL_LIMIT: ${{ vars.ZILLOW_DETAIL_LIMIT || '6' }}
+          SITE_CHECK_LIMIT: ${{ vars.SITE_CHECK_LIMIT || '25' }}
+          SEARCH_COUNTIES: ${{ vars.SEARCH_COUNTIES }}
+        run: node scripts/sync.mjs
+      - name: Commit updated data
+        run: |
+          git config user.name "rv-land-scout[bot]"
+          git config user.email "rv-land-scout[bot]@users.noreply.github.com"
+          git add public/data data/site-checks-cache.json 2>/dev/null || git add public/data
+          if git diff --staged --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Daily land sync $(date -u +%Y-%m-%d)"
+            git push
+          fi
