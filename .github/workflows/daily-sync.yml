@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17 11 * * *' # 6:17 AM Eastern (standard time)
   workflow_dispatch:
+    inputs:
+      checks_only:
+        description: 'Only re-run map checks and scoring (uses no listing API calls)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -15,7 +20,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,8 +34,9 @@ jobs:
           ZILLOW_API_HOST: ${{ secrets.ZILLOW_API_HOST }}
           ZILLOW_BATCH_SIZE: ${{ vars.ZILLOW_BATCH_SIZE }}
           ZILLOW_DETAIL_LIMIT: ${{ vars.ZILLOW_DETAIL_LIMIT }}
-          SITE_CHECK_LIMIT: ${{ vars.SITE_CHECK_LIMIT || '25' }}
+          SITE_CHECK_LIMIT: ${{ vars.SITE_CHECK_LIMIT || '60' }}
           SEARCH_COUNTIES: ${{ vars.SEARCH_COUNTIES }}
+          CHECKS_ONLY: ${{ inputs.checks_only }}
         run: npm run sync
       - name: Commit updated data
         run: |

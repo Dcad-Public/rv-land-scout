@@ -22,6 +22,7 @@ const UA = 'rv-land-scout/1.0 (+https://github.com/; open-source land screening)
 export const ENDPOINTS = {
   parcels: 'https://gis.fdacs.gov/mapping/rest/services/GIO_Parcels_for_OAWP_Optimized/FeatureServer/0/query',
   overpass: 'https://overpass-api.de/api/interpreter',
+  overpassMirrors: ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'],
   wetlands: 'https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query',
   flood: 'https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query',
 };
@@ -86,7 +87,21 @@ export async function checkRoadAccess(geometry) {
   const b = geometryBbox(geometry);
   const pad = 0.0025; // ~250 m
   const query = `[out:json][timeout:25];way["highway"~"^(${ROAD_TYPES})$"](${b.ymin - pad},${b.xmin - pad},${b.ymax + pad},${b.xmax + pad});out tags geom 80;`;
-  const json = await getJson(ENDPOINTS.overpass, { method: 'POST', body: `data=${encodeURIComponent(query)}` });
+  // The public Overpass servers are often busy (502/timeouts), so try each mirror, twice.
+  let json = null;
+  let lastErr = null;
+  for (let attempt = 0; attempt < 2 && !json; attempt++) {
+    for (const url of ENDPOINTS.overpassMirrors) {
+      try {
+        json = await getJson(url, { method: 'POST', body: `data=${encodeURIComponent(query)}`, timeoutMs: 45000 });
+        break;
+      } catch (e) {
+        lastErr = e;
+      }
+    }
+    if (!json) await new Promise((r) => setTimeout(r, 5000));
+  }
+  if (!json) throw lastErr || new Error('all Overpass mirrors failed');
   let nearestPublic = Infinity;
   let nearestAny = Infinity;
   let nearestName = null;

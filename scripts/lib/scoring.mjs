@@ -36,6 +36,10 @@ export function legalCheck(listing, rule, rules) {
     confidence: rule.confidence,
     viaRvLot: false,
   };
+  const place = `${listing.title} ${listing.address} ${listing.city ?? ''}`.toLowerCase();
+  if (listing.listingType !== 'rv-lot' && rule.excludedAreas?.some((rx) => new RegExp(rx).test(place))) {
+    return { ...base, tier: 'prohibited', label: rules.tiers.prohibited.label, score: 0, summary: `${rule.excludedAreasNote}. ${rule.summary}` };
+  }
   if (listing.listingType === 'rv-lot') {
     return { ...base, score: Math.max(tier.score, rules.rvLotOverride.score), viaRvLot: true, label: 'RV-zoned lot', lotNote: rules.rvLotOverride.note };
   }

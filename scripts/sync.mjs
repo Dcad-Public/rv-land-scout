@@ -48,7 +48,7 @@ async function main() {
     } catch { /* generate it */ }
   }
   const skipSiteChecks = process.argv.includes('--no-site-checks');
-  const siteCheckLimit = Number(process.env.SITE_CHECK_LIMIT || 25);
+  const siteCheckLimit = Number(process.env.SITE_CHECK_LIMIT || 60);
   const now = new Date();
   const iso = now.toISOString();
   const dayIndex = Math.floor(now.getTime() / 86400000);
@@ -60,7 +60,11 @@ async function main() {
   const siteCache = await readJson(SITE_CACHE, {});
 
   const prevById = new Map((prevFeed.listings || []).filter((l) => !l.isSample).map((l) => [l.id, l]));
-  const { provider, items, searchedCounties } = await fetchListings({ dayIndex, knownIds: new Set(prevById.keys()) });
+  // --checks-only re-runs map checks and scoring on the current listings without using the listing API quota.
+  const checksOnly = process.argv.includes('--checks-only') || process.env.CHECKS_ONLY === 'true';
+  const { provider, items, searchedCounties } = checksOnly
+    ? { provider: prevFeed.provider, items: [...prevById.values()], searchedCounties: [] }
+    : await fetchListings({ dayIndex, knownIds: new Set(prevById.keys()) });
   const isSample = provider === 'sample';
   console.log(`[sync] provider=${provider} fetched=${items.length}`);
 
@@ -87,14 +91,14 @@ async function main() {
       listingType,
       pricePerAcre: raw.acres > 0 ? Math.round(raw.price / raw.acres) : null,
       firstSeenAt: prev?.firstSeenAt || iso,
-      lastSeenAt: iso,
+      lastSeenAt: checksOnly ? prev?.lastSeenAt ?? iso : iso,
       previousPrice: prev && prev.price !== raw.price ? prev.price : prev?.previousPrice ?? null,
       _signals: signals,
     });
   }
 
   // --- carry over listings from counties not searched today; drop ones that vanished ---
-  if (!isSample && ['rapidapi-zillow', 'openwebninja'].includes(provider)) {
+  if (!isSample && !checksOnly && ['rapidapi-zillow', 'openwebninja'].includes(provider)) {
     const searched = new Set(searchedCounties);
     for (const [id, prev] of prevById) {
       if (fresh.has(id)) continue;
@@ -113,7 +117,9 @@ async function main() {
   for (const l of fresh.values()) {
     if (l.isSample) { l._site = l.sampleSite; continue; }
     const cached = siteCache[l.id];
-    const fresh_ = cached && Date.now() - new Date(cached.checkedAt).getTime() < RECHECK_DAYS * 86400000;
+    const age = cached ? Date.now() - new Date(cached.checkedAt).getTime() : Infinity;
+    // Results with a failed lookup are retried after a day; clean ones are kept for 45 days.
+    const fresh_ = cached && age < (cached.errors?.length ? 86400000 : RECHECK_DAYS * 86400000);
     if (fresh_ || skipSiteChecks || checked >= siteCheckLimit) { l._site = cached || null; continue; }
     console.log(`[site] checking ${l.id} (${l.county})`);
     l._site = await runSiteChecks(l);

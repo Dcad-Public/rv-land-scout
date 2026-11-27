@@ -75,3 +75,14 @@ test('legality multiplier keeps short-stay counties below allowed ones', () => {
   assert.equal(lot.excluded, false);
   assert.equal(lot.checks.legal.viaRvLot, true);
 });
+
+test('Gulf coastal RV-excluded area overrides the county tier', () => {
+  const rules = loadCountyRules();
+  const gulf = rules.counties.find((c) => c.name === 'Gulf');
+  const base = { id: 'g', lat: 29.7, lng: -85.3, price: 90000, acres: 0.3, pricePerAcre: 300000, listingType: 'raw-land', countyFips: '12045', title: '123 Cape San Blas Rd', address: '123 Cape San Blas Rd, Port St Joe, FL', city: 'Port St Joe' };
+  const r = scoreListing(base, { rule: gulf, rules, comps: buildComps([base]), signals: readSignals(''), site: null });
+  assert.equal(r.checks.legal.tier, 'prohibited');
+  assert.equal(r.excluded, true);
+  const inland = scoreListing({ ...base, title: 'LOT 1 Old Bay City Rd', address: 'LOT 1 Old Bay City Rd, Wewahitchka, FL', city: 'Wewahitchka' }, { rule: gulf, rules, comps: buildComps([base]), signals: readSignals(''), site: null });
+  assert.equal(inland.checks.legal.tier, 'allowed');
+});
