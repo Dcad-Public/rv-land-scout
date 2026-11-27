@@ -69,9 +69,10 @@ function lotAcres(p) {
 
 export function normalizeZillow(p, countyHint) {
   const zpid = String(p.zpid ?? p.id ?? '');
-  const lat = Number(p.latitude ?? p.lat ?? p.latLong?.latitude);
-  const lng = Number(p.longitude ?? p.lng ?? p.latLong?.longitude);
-  const price = Number(p.price ?? p.unformattedPrice ?? p.listPrice ?? 0);
+  const home = p.hdpData?.homeInfo ?? {};
+  const lat = Number(p.latitude ?? p.lat ?? p.latLong?.latitude ?? home.latitude);
+  const lng = Number(p.longitude ?? p.lng ?? p.latLong?.longitude ?? home.longitude);
+  const price = Number(p.unformattedPrice ?? home.price ?? (typeof p.price === 'number' ? p.price : String(p.price ?? '').replace(/[^0-9.]/g, '')) ?? p.listPrice ?? 0);
   if (!zpid || !Number.isFinite(lat) || !Number.isFinite(lng) || !price) return null;
   const detail = p.detailUrl || p.hdpUrl || p.url;
   const address = String(p.address ?? p.streetAddress ?? '').trim();
@@ -97,17 +98,53 @@ export function normalizeZillow(p, countyHint) {
   };
 }
 
-async function rapidGet(url, key, host) {
-  const res = await fetch(url, { headers: { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': host } });
-  if (!res.ok) throw new Error(`RapidAPI HTTP ${res.status}`);
+async function getJson(url, headers) {
+  const res = await fetch(url, { headers });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
 
-async function fetchZillow({ dayIndex, knownIds }) {
-  const key = process.env.ZILLOW_API_KEY;
-  const host = process.env.ZILLOW_API_HOST || 'zillow-com1.p.rapidapi.com';
-  const batch = Math.max(1, Number(process.env.ZILLOW_BATCH_SIZE || 3));
-  const detailLimit = Math.max(0, Number(process.env.ZILLOW_DETAIL_LIMIT || 6));
+export const OPENWEBNINJA_BASE = 'https://api.openwebninja.com/realtime-real-estate-data';
+
+/** Builds the API client for whichever listing source is configured, or null. */
+export function listingClient(env = process.env) {
+  if (env.OPENWEBNINJA_API_KEY) {
+    const headers = { 'x-api-key': env.OPENWEBNINJA_API_KEY };
+    return {
+      name: 'openwebninja',
+      // Free tier is small: 2 county searches + 1 detail lookup a day ≈ 90 calls a month.
+      batch: Number(env.ZILLOW_BATCH_SIZE || 2),
+      detailLimit: Number(env.ZILLOW_DETAIL_LIMIT || 1),
+      search: (county) =>
+        getJson(`${OPENWEBNINJA_BASE}/zillow/search?${new URLSearchParams({ location: `${county} County, FL`, home_status: 'FOR_SALE', home_type: 'LOTSLAND', sort: 'NEWEST', page: '1' })}`, headers),
+      detail: (zpid) => getJson(`${OPENWEBNINJA_BASE}/zillow/property-details?zpid=${encodeURIComponent(zpid)}`, headers),
+    };
+  }
+  const key = env.ZILLOW_API_KEY;
+  if (key && key !== 'your_rapidapi_key_here') {
+    const host = (env.ZILLOW_API_HOST || 'zillow-com1.p.rapidapi.com').trim();
+    const headers = { 'X-RapidAPI-Key': key, 'X-RapidAPI-Host': host };
+    return {
+      name: 'rapidapi-zillow',
+      batch: Number(env.ZILLOW_BATCH_SIZE || 3),
+      detailLimit: Number(env.ZILLOW_DETAIL_LIMIT || 6),
+      search: (county) => getJson(buildZillowSearch(host, `${county} County, FL`), headers),
+      detail: (zpid) => getJson(buildZillowDetail(host, zpid), headers),
+    };
+  }
+  return null;
+}
+
+function describeShape(payload) {
+  if (!payload || typeof payload !== 'object') return typeof payload;
+  const keys = Object.keys(payload).slice(0, 12).join(',');
+  const first = extractArray(payload)[0];
+  return `top-level keys [${keys}]${first ? `; first item keys [${Object.keys(first).slice(0, 25).join(',')}]` : ''}`;
+}
+
+async function fetchZillow(client, { dayIndex, knownIds }) {
+  const batch = Math.max(1, client.batch);
+  const detailLimit = Math.max(0, client.detailLimit);
   const counties = searchCounties();
   const start = (dayIndex * batch) % counties.length;
   const todays = Array.from({ length: Math.min(batch, counties.length) }, (_, i) => counties[(start + i) % counties.length]);
@@ -116,13 +153,16 @@ async function fetchZillow({ dayIndex, knownIds }) {
   const searched = [];
   for (const county of todays) {
     try {
-      const payload = await rapidGet(buildZillowSearch(host, `${county} County, FL`), key, host);
-      const items = extractArray(payload).map((p) => normalizeZillow(p, county)).filter(Boolean);
+      const payload = await client.search(county);
+      const raw = extractArray(payload);
+      const items = raw.map((p) => normalizeZillow(p, county)).filter(Boolean);
       out.push(...items);
       searched.push(county);
-      console.log(`[zillow] ${county}: ${items.length} lots/land`);
+      console.log(`[${client.name}] ${county}: ${items.length} lots/land`);
+      if (items.length === 0) console.log(`[${client.name}] response shape: ${describeShape(payload)}`);
+      else if (items.length < raw.length) console.log(`[${client.name}] skipped ${raw.length - items.length} results missing price/coordinates`);
     } catch (e) {
-      console.warn(`[zillow] ${county} failed: ${e.message}`);
+      console.warn(`[${client.name}] ${county} failed: ${e.message}`);
     }
     await new Promise((r) => setTimeout(r, 1100));
   }
@@ -132,16 +172,14 @@ async function fetchZillow({ dayIndex, knownIds }) {
   for (const l of out) {
     if (fetched >= detailLimit || knownIds.has(l.id)) continue;
     try {
-      const d = await rapidGet(buildZillowDetail(host, l.id.replace('zillow-', '')), key, host);
-      const desc = d?.description ?? d?.data?.description;
-      if (desc) l.description = String(desc);
-      const county = d?.county ?? d?.data?.county;
-      if (county) l.countyHint = String(county).replace(/ county$/i, '');
-      const status = d?.homeStatus ?? d?.data?.homeStatus;
-      if (status) l.status = status;
+      const d = await client.detail(l.id.replace('zillow-', ''));
+      const body = d?.data && !Array.isArray(d.data) ? d.data : d;
+      if (body?.description) l.description = String(body.description);
+      if (body?.county) l.countyHint = String(body.county).replace(/ county$/i, '');
+      if (body?.homeStatus) l.status = body.homeStatus;
       fetched++;
     } catch (e) {
-      console.warn(`[zillow] detail ${l.id} failed: ${e.message}`);
+      console.warn(`[${client.name}] detail ${l.id} failed: ${e.message}`);
     }
     await new Promise((r) => setTimeout(r, 1100));
   }
@@ -319,10 +357,10 @@ export function resolveCounty(listing) {
 
 export async function fetchListings({ dayIndex = 0, knownIds = new Set() } = {}) {
   const watch = await fetchWatchlist();
-  const hasKey = process.env.ZILLOW_API_KEY && process.env.ZILLOW_API_KEY !== 'your_rapidapi_key_here';
-  if (hasKey) {
-    const z = await fetchZillow({ dayIndex, knownIds });
-    return { provider: 'rapidapi-zillow', items: [...z.items, ...watch], searchedCounties: z.searchedCounties };
+  const client = listingClient();
+  if (client) {
+    const z = await fetchZillow(client, { dayIndex, knownIds });
+    return { provider: client.name, items: [...z.items, ...watch], searchedCounties: z.searchedCounties };
   }
   if (watch.length) return { provider: 'watchlist', items: watch, searchedCounties: [] };
   return { provider: 'sample', items: generateSampleListings(), searchedCounties: [] };

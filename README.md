@@ -35,6 +35,7 @@ npm test
 1. **Push this folder to a new GitHub repo.**
 2. **Settings → Pages → Source: GitHub Actions.**
 3. **Get listings.** Pick one or both:
+   - **OpenWeb Ninja (recommended):** get a free key at [app.openwebninja.com](https://app.openwebninja.com/api/realtime-real-estate-data) and add it as the repo secret `OPENWEBNINJA_API_KEY`. Defaults (2 counties + 1 detail lookup a day ≈ 90 calls/month) fit the free tier.
    - **Zillow via RapidAPI:** subscribe to a Zillow API on RapidAPI (e.g. `zillow-com1`, free tier). Add repo secrets `ZILLOW_API_KEY` and `ZILLOW_API_HOST`. Each run searches `ZILLOW_BATCH_SIZE` counties for *Lots/Land* and rotates through the list daily.
    - **Watchlist:** add parcels you find anywhere (LandWatch, Land.com, Facebook, county tax-deed sales) to `data/watchlist.json`:
      ```json

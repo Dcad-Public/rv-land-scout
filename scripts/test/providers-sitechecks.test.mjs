@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildZillowSearch, normalizeZillow } from '../providers.mjs';
+import { buildZillowSearch, listingClient, normalizeZillow } from '../providers.mjs';
 import { runSiteChecks } from '../lib/site-checks.mjs';
 
 test('zillow search asks for lots/land', () => {
@@ -62,4 +62,30 @@ test('site checks fail soft when services are down', async () => {
   } finally {
     globalThis.fetch = real;
   }
+});
+
+test('openwebninja client searches lots/land with the x-api-key header', async () => {
+  const c = listingClient({ OPENWEBNINJA_API_KEY: 'k' });
+  assert.equal(c.name, 'openwebninja');
+  assert.equal(c.batch, 2);
+  assert.equal(c.detailLimit, 1);
+  const real = globalThis.fetch;
+  let seen;
+  globalThis.fetch = async (url, opts) => { seen = { url: String(url), headers: opts.headers }; return { ok: true, json: async () => ({ status: 'OK', data: [] }) }; };
+  try {
+    await c.search('Taylor');
+    assert.match(seen.url, /^https:\/\/api\.openwebninja\.com\/realtime-real-estate-data\/zillow\/search\?/);
+    assert.match(seen.url, /home_type=LOTSLAND/);
+    assert.match(seen.url, /location=Taylor\+County%2C\+FL/);
+    assert.equal(seen.headers['x-api-key'], 'k');
+  } finally {
+    globalThis.fetch = real;
+  }
+  assert.equal(listingClient({}), null);
+});
+
+test('normaliser handles formatted prices and nested homeInfo', () => {
+  const l = normalizeZillow({ zpid: 5, price: '$24,900', hdpData: { homeInfo: { latitude: 30.1, longitude: -83.6 } }, lotAreaValue: 2.5, lotAreaUnit: 'acres' });
+  assert.equal(l.price, 24900);
+  assert.equal(l.lat, 30.1);
 });

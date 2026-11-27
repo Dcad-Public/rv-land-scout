@@ -94,7 +94,7 @@ async function main() {
   }
 
   // --- carry over listings from counties not searched today; drop ones that vanished ---
-  if (!isSample && provider === 'rapidapi-zillow') {
+  if (!isSample && ['rapidapi-zillow', 'openwebninja'].includes(provider)) {
     const searched = new Set(searchedCounties);
     for (const [id, prev] of prevById) {
       if (fresh.has(id)) continue;
