@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildZillowSearch, listingClient, normalizeZillow } from '../providers.mjs';
-import { runSiteChecks } from '../lib/site-checks.mjs';
+import { resetBreakers, runSiteChecks } from '../lib/site-checks.mjs';
 
 test('zillow search asks for lots/land', () => {
   assert.match(buildZillowSearch('zillow-com1.p.rapidapi.com', 'Taylor County, FL'), /home_type=LotsLand/);
@@ -29,19 +29,21 @@ test('site checks parse parcel, roads, wetlands and flood responses', async () =
     const u = String(url);
     const body = u.includes('fdacs')
       ? { features: [{ attributes: { PARCEL_ID: 'P-1' }, geometry: { rings: [parcelRing] } }] }
-      : u.includes('overpass')
-        ? { elements: [{ tags: { highway: 'tertiary', name: 'CR 361' }, geometry: [{ lat: lat - d - 0.00005, lon: lng - 0.01 }, { lat: lat - d - 0.00005, lon: lng + 0.01 }] }] }
+      : u.includes('tigerweb')
+        ? (u.includes('/2/query') ? { features: [{ attributes: { NAME: 'CR 361', MTFCC: 'S1400' }, geometry: { paths: [[[lng - 0.01, lat - d - 0.0001], [lng + 0.01, lat - d - 0.0001]]] } }] } : { features: [] })
         : u.includes('wetlands')
           ? { features: [{ attributes: { WETLAND_TYPE: 'Freshwater Forested/Shrub Wetland' }, geometry: { rings: [wetRing] } }] }
           : { features: [{ attributes: { FLD_ZONE: 'X', ZONE_SUBTY: 'AREA OF MINIMAL FLOOD HAZARD', SFHA_TF: 'F' }, geometry: { rings: [floodRing] } }] };
     return { ok: true, json: async () => body };
   };
+  resetBreakers();
   try {
     const r = await runSiteChecks({ lat, lng, acres: 10 }, { delayMs: 0 });
     assert.equal(r.parcelSource, 'county-parcel');
     assert.equal(r.parcelId, 'P-1');
     assert.equal(r.road.status, 'frontage');
     assert.equal(r.road.roadName, 'CR 361');
+    assert.equal(r.road.source, 'census-tiger');
     assert.equal(r.wetlands.status, 'significant');
     assert.ok(r.wetlands.pct > 35 && r.wetlands.pct < 65, `pct ${r.wetlands.pct}`);
     assert.equal(r.flood.zone, 'X');
@@ -54,6 +56,7 @@ test('site checks parse parcel, roads, wetlands and flood responses', async () =
 test('site checks fail soft when services are down', async () => {
   const real = globalThis.fetch;
   globalThis.fetch = async () => ({ ok: false, status: 503, json: async () => ({}) });
+  resetBreakers();
   try {
     const r = await runSiteChecks({ lat: 30, lng: -83.5, acres: 2 }, { delayMs: 0 });
     assert.equal(r.parcelSource, 'approximate');
@@ -88,4 +91,21 @@ test('normaliser handles formatted prices and nested homeInfo', () => {
   const l = normalizeZillow({ zpid: 5, price: '$24,900', hdpData: { homeInfo: { latitude: 30.1, longitude: -83.6 } }, lotAreaValue: 2.5, lotAreaUnit: 'acres' });
   assert.equal(l.price, 24900);
   assert.equal(l.lat, 30.1);
+});
+
+test('a service that keeps failing is skipped for the rest of the run', async () => {
+  resetBreakers();
+  const real = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => { calls++; return { ok: false, status: 502, json: async () => ({}) }; };
+  try {
+    for (let i = 0; i < 6; i++) await runSiteChecks({ lat: 30, lng: -83.5, acres: 2 }, { delayMs: 0 });
+    const before = calls;
+    const r = await runSiteChecks({ lat: 30, lng: -83.5, acres: 2 }, { delayMs: 0 });
+    assert.equal(calls, before);
+    assert.ok(r.errors.every((e) => e.includes('skipped')));
+  } finally {
+    globalThis.fetch = real;
+    resetBreakers();
+  }
 });
