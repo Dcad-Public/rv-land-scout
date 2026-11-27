@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildZillowSearch, listingClient, normalizeZillow } from '../providers.mjs';
-import { resetBreakers, runSiteChecks } from '../lib/site-checks.mjs';
+import { resetBreakers, resetPlacesCache, runSiteChecks } from '../lib/site-checks.mjs';
 
 test('zillow search asks for lots/land', () => {
   assert.match(buildZillowSearch('zillow-com1.p.rapidapi.com', 'Taylor County, FL'), /home_type=LotsLand/);
@@ -29,6 +29,10 @@ test('site checks parse parcel, roads, wetlands and flood responses', async () =
     const u = String(url);
     const body = u.includes('fdacs')
       ? { features: [{ attributes: { PARCEL_ID: 'P-1' }, geometry: { rings: [parcelRing] } }] }
+      : u.includes('Places_CouSub') && u.includes('?f=json')
+        ? { layers: [{ id: 0, name: 'Census Designated Places' }, { id: 4, name: 'Incorporated Places' }] }
+      : u.includes('Places_CouSub')
+        ? (assert.match(u, /MapServer\/4\/query/), { features: [{ attributes: { NAME: 'Wewahitchka city' } }] })
       : u.includes('tigerweb')
         ? (u.includes('/2/query') ? { features: [{ attributes: { NAME: 'CR 361', MTFCC: 'S1400' }, geometry: { paths: [[[lng - 0.01, lat - d - 0.0001], [lng + 0.01, lat - d - 0.0001]]] } }] } : { features: [] })
         : u.includes('wetlands')
@@ -37,6 +41,7 @@ test('site checks parse parcel, roads, wetlands and flood responses', async () =
     return { ok: true, json: async () => body };
   };
   resetBreakers();
+  resetPlacesCache();
   try {
     const r = await runSiteChecks({ lat, lng, acres: 10 }, { delayMs: 0 });
     assert.equal(r.parcelSource, 'county-parcel');
@@ -47,6 +52,7 @@ test('site checks parse parcel, roads, wetlands and flood responses', async () =
     assert.equal(r.wetlands.status, 'significant');
     assert.ok(r.wetlands.pct > 35 && r.wetlands.pct < 65, `pct ${r.wetlands.pct}`);
     assert.equal(r.flood.zone, 'X');
+    assert.deepEqual(r.city, { incorporated: true, name: 'Wewahitchka' });
     assert.deepEqual(r.errors, []);
   } finally {
     globalThis.fetch = real;
@@ -61,7 +67,7 @@ test('site checks fail soft when services are down', async () => {
     const r = await runSiteChecks({ lat: 30, lng: -83.5, acres: 2 }, { delayMs: 0 });
     assert.equal(r.parcelSource, 'approximate');
     assert.equal(r.road, null);
-    assert.equal(r.errors.length, 4);
+    assert.equal(r.errors.length, 5);
   } finally {
     globalThis.fetch = real;
   }

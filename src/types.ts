@@ -37,6 +37,7 @@ export interface Listing {
       confidence: string;
       viaRvLot: boolean;
       lotNote?: string;
+      inCity?: string;
     };
     access: { status: string; score: number; notes: string[] };
     environment: {

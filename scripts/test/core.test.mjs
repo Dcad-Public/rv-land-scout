@@ -86,3 +86,14 @@ test('Gulf coastal RV-excluded area overrides the county tier', () => {
   const inland = scoreListing({ ...base, title: 'LOT 1 Old Bay City Rd', address: 'LOT 1 Old Bay City Rd, Wewahitchka, FL', city: 'Wewahitchka' }, { rule: gulf, rules, comps: buildComps([base]), signals: readSignals(''), site: null });
   assert.equal(inland.checks.legal.tier, 'allowed');
 });
+
+test('parcels inside city limits are flagged, not scored on county rules', () => {
+  const rules = loadCountyRules();
+  const gulf = rules.counties.find((c) => c.name === 'Gulf');
+  const base = { id: 'w', lat: 30.11, lng: -85.2, price: 15000, acres: 0.2, pricePerAcre: 75000, listingType: 'raw-land', countyFips: '12045', title: 'LOT 4 Knollwood St', address: '', city: 'Wewahitchka' };
+  const r = scoreListing(base, { rule: gulf, rules, comps: buildComps([base]), signals: readSignals(''), site: { city: { incorporated: true, name: 'Wewahitchka city' } } });
+  assert.equal(r.checks.legal.inCity, 'Wewahitchka city');
+  assert.ok(r.scores.overall < 60);
+  assert.equal(r.excluded, false);
+  assert.ok(r.dealBreakers.some((d) => d.includes('city limits')));
+});

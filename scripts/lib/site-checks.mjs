@@ -22,6 +22,7 @@ const UA = 'rv-land-scout/1.0 (+https://github.com/; open-source land screening)
 export const ENDPOINTS = {
   parcels: 'https://gis.fdacs.gov/mapping/rest/services/GIO_Parcels_for_OAWP_Optimized/FeatureServer/0/query',
   tigerRoads: 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation_LargeScale/MapServer',
+  tigerPlaces: 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer',
   overpass: 'https://overpass-api.de/api/interpreter',
   overpassMirrors: ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'],
   wetlands: 'https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query',
@@ -248,8 +249,35 @@ export async function checkRoadAccess(geometry) {
   }
 }
 
+let placesLayerId = null;
+
+/**
+ * Incorporated city/town containing the point, or null when it's in
+ * unincorporated county land. County RV rules apply only outside city limits.
+ * The layer id is looked up by name so a Census re-numbering doesn't break it.
+ */
+export async function checkCityLimits(lat, lng) {
+  if (placesLayerId == null) {
+    const meta = await getJson(`${ENDPOINTS.tigerPlaces}?f=json`);
+    const layer = (meta?.layers || []).find((l) => /^incorporated places$/i.test(String(l.name).trim()));
+    if (!layer) throw new Error('Incorporated Places layer not found');
+    placesLayerId = layer.id;
+  }
+  const url = arcgisQueryUrl(`${ENDPOINTS.tigerPlaces}/${placesLayerId}/query`, {
+    geometry: `${lng},${lat}`,
+    geometryType: 'esriGeometryPoint',
+    outFields: 'NAME,BASENAME',
+    returnGeometry: 'false',
+  });
+  const json = await getJson(url);
+  if (json?.error) throw new Error(json.error.message || 'places query error');
+  const f = json?.features?.[0];
+  const raw = f ? String(f.attributes?.BASENAME || f.attributes?.NAME || 'a city') : null;
+  return { incorporated: Boolean(f), name: raw ? raw.replace(/ (city|town|village)$/i, '') : null };
+}
+
 /** Runs every map check for one listing. */
-const failures = { parcel: 0, road: 0, wetlands: 0, flood: 0 };
+const failures = { parcel: 0, road: 0, wetlands: 0, flood: 0, city: 0 };
 const BREAKER = 4; // after 4 failures in a row, skip that service for the rest of the run
 
 export async function runSiteChecks(listing, { delayMs = 1200 } = {}) {
@@ -268,7 +296,13 @@ export async function runSiteChecks(listing, { delayMs = 1200 } = {}) {
     failures.parcel++;
     out.errors.push(`parcel: ${e.message}`);
   }
-  for (const [key, fn] of [['road', checkRoadAccess], ['wetlands', checkWetlands], ['flood', checkFlood]]) {
+  const checks = [
+    ['city', () => checkCityLimits(listing.lat, listing.lng)],
+    ['road', checkRoadAccess],
+    ['wetlands', checkWetlands],
+    ['flood', checkFlood],
+  ];
+  for (const [key, fn] of checks) {
     if (failures[key] >= BREAKER) {
       out.errors.push(`${key}: skipped (service down this run)`);
       out[key] = null;
@@ -289,4 +323,8 @@ export async function runSiteChecks(listing, { delayMs = 1200 } = {}) {
 
 export function resetBreakers() {
   for (const k of Object.keys(failures)) failures[k] = 0;
+}
+
+export function resetPlacesCache() {
+  placesLayerId = null;
 }

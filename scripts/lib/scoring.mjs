@@ -20,7 +20,7 @@ export const legalFactor = (legalScore) => 0.35 + 0.65 * (legalScore / 100);
 
 const clamp = (x, lo = 0, hi = 100) => Math.max(lo, Math.min(hi, Math.round(x)));
 
-export function legalCheck(listing, rule, rules) {
+export function legalCheck(listing, rule, rules, city = null) {
   if (!rule) {
     return { tier: 'unknown', label: 'Unknown county', score: 20, summary: 'County not found in the rule table.', requires: [], source: null, confidence: 'none', viaRvLot: false };
   }
@@ -36,6 +36,17 @@ export function legalCheck(listing, rule, rules) {
     confidence: rule.confidence,
     viaRvLot: false,
   };
+  if (city?.incorporated && listing.listingType !== 'rv-lot') {
+    return {
+      ...base,
+      tier: 'unknown',
+      label: `Inside ${city.name} city limits`,
+      score: 20,
+      summary: `This parcel is inside the incorporated limits of ${city.name}, so ${rule.name} County's RV rules don't apply — the city's zoning code does, and most Florida cities only allow RVs in parks. Check with the city planning office.`,
+      requires: ['City zoning approval'],
+      inCity: city.name,
+    };
+  }
   const place = `${listing.title} ${listing.address} ${listing.city ?? ''}`.toLowerCase();
   if (listing.listingType !== 'rv-lot' && rule.excludedAreas?.some((rx) => new RegExp(rx).test(place))) {
     return { ...base, tier: 'prohibited', label: rules.tiers.prohibited.label, score: 0, summary: `${rule.excludedAreasNote}. ${rule.summary}` };
@@ -145,7 +156,7 @@ export function rankLabel(overall) {
 
 /** Scores one normalised listing. `site` is the cached map-check result (may be null). */
 export function scoreListing(listing, { rule, rules, comps, signals, site }) {
-  const legal = legalCheck(listing, rule, rules);
+  const legal = legalCheck(listing, rule, rules, site?.city);
   const access = accessCheck(signals, site?.road);
   const environment = environmentCheck(signals, site?.wetlands, site?.flood);
   const climate = climateCheck(listing.lat);
@@ -167,9 +178,10 @@ export function scoreListing(listing, { rule, rules, comps, signals, site }) {
   if (legal.tier === 'prohibited' && !legal.viaRvLot) dealBreakers.push('County allows RV living only in licensed parks');
   if (access.status === 'landlocked') dealBreakers.push('No legal road access');
   if (environment.wetlands.status === 'mostly') dealBreakers.push('Parcel is mostly wetland');
+  if (legal.inCity) dealBreakers.push(`Inside ${legal.inCity} city limits — check city RV rules`);
   if (signals.restrictions && !signals.noRestrictions) dealBreakers.push('Deed/HOA restrictions mentioned — check they allow RVs');
 
-  const hardExclude = dealBreakers.some((d) => !d.startsWith('Deed/HOA'));
+  const hardExclude = dealBreakers.some((d) => !d.startsWith('Deed/HOA') && !d.startsWith('Inside '));
   if (hardExclude) overall = Math.min(overall, 30);
 
   return {

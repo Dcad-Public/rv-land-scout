@@ -119,7 +119,8 @@ async function main() {
     const cached = siteCache[l.id];
     const age = cached ? Date.now() - new Date(cached.checkedAt).getTime() : Infinity;
     // Results with a failed lookup are retried after a day; clean ones are kept for 45 days.
-    const fresh_ = cached && age < (cached.errors?.length ? 86400000 : RECHECK_DAYS * 86400000);
+    // Entries from before the city-limits check existed are re-checked.
+    const fresh_ = cached && 'city' in cached && age < (cached.errors?.length ? 86400000 : RECHECK_DAYS * 86400000);
     if (fresh_ || skipSiteChecks || checked >= siteCheckLimit) { l._site = cached || null; continue; }
     console.log(`[site] checking ${l.id} (${l.county})`);
     l._site = await runSiteChecks(l);

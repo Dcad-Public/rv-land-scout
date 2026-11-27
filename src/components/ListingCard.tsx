@@ -80,7 +80,7 @@ export function ListingCard({ listing, saved, onToggleSave, onOpen }: { listing:
           ) : (
             <span className={`inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 text-[11.5px] font-medium ring-1 ${tier.chip}`}>
               <span className={`h-1.5 w-1.5 rounded-full ${tier.dot}`} />
-              {c.legal.label}
+              {c.legal.inCity ? `In ${c.legal.inCity} · city rules` : c.legal.label}
             </span>
           )}
         </div>

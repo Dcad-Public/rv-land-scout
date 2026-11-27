@@ -110,7 +110,7 @@ export function ListingDetail({ listing, onClose }: { listing: Listing; onClose:
         <Section title="County RV rules">
           <div className={`mb-2 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold ring-1 ${tier.chip}`}>
             <span className={`h-2 w-2 rounded-full ${tier.dot}`} />
-            {listing.county} County: {TIER_STYLE[c.legal.tier].label}
+            {c.legal.inCity ? `Inside ${c.legal.inCity} city limits` : `${listing.county} County: ${TIER_STYLE[c.legal.tier].label}`}
           </div>
           {c.legal.viaRvLot && (
             <p className="mb-2 rounded-md bg-sky-50 px-3 py-2 text-sm text-sky-900">
