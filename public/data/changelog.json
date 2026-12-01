@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-01T00:08:41.730Z",
+      "provider": "openwebninja",
+      "total": 320,
+      "included": 304,
+      "excluded": 16,
+      "rvLots": 0,
+      "rawLand": 320,
+      "added": 82,
+      "removed": 2,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-11-29T19:23:36.393Z",
       "provider": "openwebninja",
       "total": 240,
@@ -73,5 +85,24 @@
       "siteChecksRun": 25
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "id": "zillow-466763972",
+      "title": "34 NW Wren Dr, Jennings, FL 32053",
+      "county": "Madison",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/34-NW-Wren-Dr-Jennings-FL-32053/466763972_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-01T00:08:41.730Z"
+    },
+    {
+      "id": "zillow-466424864",
+      "title": "00 NW CARDINAL WAY LOT 39, JENNINGS, FL 32053",
+      "county": "Madison",
+      "price": 84999,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-Cardinal-Way-LOT-39-Jennings-FL-32053/466424864_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-01T00:08:41.730Z"
+    }
+  ]
 }
