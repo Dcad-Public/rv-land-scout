@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-05T19:21:33.547Z",
+      "provider": "openwebninja",
+      "total": 645,
+      "included": 619,
+      "excluded": 26,
+      "rvLots": 0,
+      "rawLand": 645,
+      "added": 81,
+      "removed": 1,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-04T19:46:25.312Z",
       "provider": "openwebninja",
       "total": 565,
@@ -122,6 +134,15 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-66736091",
+      "title": "SE Boundary Bend Trl, Lee, FL 32059",
+      "county": "Suwannee",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SE-Boundary-Bend-Trl-Lee-FL-32059/66736091_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-05T19:21:33.547Z"
+    },
     {
       "id": "zillow-466763972",
       "title": "34 NW Wren Dr, Jennings, FL 32053",
