@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-08T22:27:19.303Z",
+      "provider": "openwebninja",
+      "total": 777,
+      "included": 710,
+      "excluded": 67,
+      "rvLots": 0,
+      "rawLand": 777,
+      "added": 19,
+      "removed": 19,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-08T00:34:57.228Z",
       "provider": "openwebninja",
       "total": 777,
@@ -158,6 +170,177 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-103534000",
+      "title": "2404 River Rd, Caryville, FL 32427",
+      "county": "Washington",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2404-River-Rd-Caryville-FL-32427/103534000_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-2064165773",
+      "title": "0 Beck Ct, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Beck-Ct-Chipley-FL-32428/2064165773_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466712685",
+      "title": "0 Airmont Dr #10, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 7500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Airmont-Dr-10-Chipley-FL-32428/466712685_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466685398",
+      "title": "14 Independence Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8900,
+      "sourceUrl": "https://www.zillow.com/homedetails/14-Independence-Dr-Chipley-FL-32428/466685398_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-442569228",
+      "title": "1530 State Highway 79, Bonifay, FL 32425",
+      "county": "Washington",
+      "price": 489000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1530-State-Highway-79-Bonifay-FL-32425/442569228_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466686352",
+      "title": "Two Lots Concord Blvd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 36900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Two-Lots-Concord-Blvd-Chipley-FL-32428/466686352_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466674603",
+      "title": "LOT Thirteen Leisure Lakes Dr #A, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-Thirteen-Leisure-Lakes-Dr-A-Chipley-FL-32428/466674603_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466674349",
+      "title": "LOT Twelve Leisure Lakes Dr #A, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-Twelve-Leisure-Lakes-Dr-A-Chipley-FL-32428/466674349_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466677071",
+      "title": "LOT 10&11 Cypress Ln, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-1011-Cypress-Ln-Chipley-FL-32428/466677071_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-48099771",
+      "title": "1291 Morris Ave, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 28500,
+      "sourceUrl": "https://www.zillow.com/homedetails/1291-Morris-Ave-Chipley-FL-32428/48099771_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45175851",
+      "title": "3208 Miller Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3208-Miller-Ave-Lake-Placid-FL-33852/45175851_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45185724",
+      "title": "275 DARGEN Drive, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 14500,
+      "sourceUrl": "https://www.zillow.com/homedetails/275-Dargen-Dr-Lake-Placid-FL-33852/45185724_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466869480",
+      "title": "350 LOTT GRADE, VENUS, FL 33960",
+      "county": "Highlands",
+      "price": 2500000,
+      "sourceUrl": "https://www.zillow.com/homedetails/350-Lott-Grade-Venus-FL-33960/466869480_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466967719",
+      "title": "612 DRAGONFLY LANE LOT 104, LORIDA, FL 33857",
+      "county": "Highlands",
+      "price": 143000,
+      "sourceUrl": "https://www.zillow.com/homedetails/612-Dragonfly-Ln-LOT-104-Lorida-FL-33857/466967719_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45179296",
+      "title": "3431 Gerber Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3431-Gerber-Ave-Lake-Placid-FL-33852/45179296_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45174781",
+      "title": "3209 Lake June Blvd, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3209-Lake-June-Blvd-Lake-Placid-FL-33852/45174781_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45175626",
+      "title": "3212 Teal Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3212-Teal-Ave-Lake-Placid-FL-33852/45175626_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-466867389",
+      "title": "557 Twilight Dr, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 299999,
+      "sourceUrl": "https://www.zillow.com/homedetails/557-Twilight-Dr-Lake-Placid-FL-33852/466867389_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
+    {
+      "id": "zillow-45179599",
+      "title": "3555 Miller Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3555-Miller-Ave-Lake-Placid-FL-33852/45179599_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-08T22:27:19.303Z"
+    },
     {
       "id": "zillow-66736091",
       "title": "SE Boundary Bend Trl, Lee, FL 32059",
