@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-10T01:34:18.903Z",
+      "provider": "openwebninja",
+      "total": 858,
+      "included": 711,
+      "excluded": 147,
+      "rvLots": 0,
+      "rawLand": 858,
+      "added": 81,
+      "removed": 0,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-08T22:27:19.303Z",
       "provider": "openwebninja",
       "total": 777,
