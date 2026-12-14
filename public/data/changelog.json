@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-14T02:31:54.215Z",
+      "provider": "openwebninja",
+      "total": 1142,
+      "included": 878,
+      "excluded": 264,
+      "rvLots": 0,
+      "rawLand": 1142,
+      "added": 82,
+      "removed": 1,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-13T03:00:34.731Z",
       "provider": "openwebninja",
       "total": 1061,
@@ -218,6 +230,15 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-2077367364",
+      "title": "1101 The S Withlacoochee, Inverness, FL 34450",
+      "county": "Citrus",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1101-The-S-Withlacoochee-Inverness-FL-34450/2077367364_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-14T02:31:54.215Z"
+    },
     {
       "id": "zillow-103534000",
       "title": "2404 River Rd, Caryville, FL 32427",
