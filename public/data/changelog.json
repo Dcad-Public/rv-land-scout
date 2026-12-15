@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-15T08:45:05.127Z",
+      "provider": "openwebninja",
+      "total": 1218,
+      "included": 953,
+      "excluded": 265,
+      "rvLots": 0,
+      "rawLand": 1218,
+      "added": 81,
+      "removed": 5,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-14T02:31:54.215Z",
       "provider": "openwebninja",
       "total": 1142,
@@ -230,6 +242,51 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-2059842157",
+      "title": "1960 RIVER ROAD, STEINHATCHEE, FL 32359",
+      "county": "Dixie",
+      "price": 55999,
+      "sourceUrl": "https://www.zillow.com/homedetails/1960-River-Rd-NE-Steinhatchee-FL-32359/2059842157_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-15T08:45:05.127Z"
+    },
+    {
+      "id": "zillow-458529164",
+      "title": "TBD NW 50 ST, BELL FL 32619, Bell, FL 32619",
+      "county": "Dixie",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-50th-St-Bell-FL-32619/458529164_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-15T08:45:05.127Z"
+    },
+    {
+      "id": "zillow-466891446",
+      "title": "1906 RIVER ROAD NE LOT 32, STEINHATCHEE, FL 32359",
+      "county": "Dixie",
+      "price": 59900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1906-River-Rd-NE-LOT-32-Steinhatchee-FL-32359/466891446_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-15T08:45:05.127Z"
+    },
+    {
+      "id": "zillow-466713262",
+      "title": "Lot #3 NE Rivers Bend Way, Steinhatchee, FL 32359",
+      "county": "Dixie",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-Rivers-Bend-Way-NE-Steinhatchee-FL-32359/466713262_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-15T08:45:05.127Z"
+    },
+    {
+      "id": "zillow-2062755873",
+      "title": "3378 W STATE ROAD 238, LAKE BUTLER, FL 32054",
+      "county": "Columbia",
+      "price": 145000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3378-W-State-Road-238-Lake-Butler-FL-32054/2062755873_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-15T08:45:05.127Z"
+    },
     {
       "id": "zillow-2077367364",
       "title": "1101 The S Withlacoochee, Inverness, FL 34450",
