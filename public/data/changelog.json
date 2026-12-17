@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-17T17:14:45.646Z",
+      "provider": "openwebninja",
+      "total": 1300,
+      "included": 1026,
+      "excluded": 274,
+      "rvLots": 0,
+      "rawLand": 1300,
+      "added": 28,
+      "removed": 27,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-16T20:20:41.743Z",
       "provider": "openwebninja",
       "total": 1299,
@@ -266,6 +278,249 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-2069709291",
+      "title": "16 Hand Cir, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 12500,
+      "sourceUrl": "https://www.zillow.com/homedetails/16-Hand-Cir-Wewahitchka-FL-32465/2069709291_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-264358146",
+      "title": "603 Wide Water Cir, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 52000,
+      "sourceUrl": "https://www.zillow.com/homedetails/603-Wide-Water-Cir-Wewahitchka-FL-32465/264358146_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466625233",
+      "title": "LOT 4 Knollwood St, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 15000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-4-Knollwood-St-Wewahitchka-FL-32465/466625233_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466674022",
+      "title": "23 Alexis Way, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 79995,
+      "sourceUrl": "https://www.zillow.com/homedetails/23-Alexis-Way-Wewahitchka-FL-32465/466674022_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466779975",
+      "title": "230 Firehouse Rd, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/230-Firehouse-Rd-Pt-Saint-Joe-FL-32456/466779975_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466569381",
+      "title": "PARCEL Adventure Ave #B, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 189900,
+      "sourceUrl": "https://www.zillow.com/homedetails/PARCEL-Adventure-Ave-B-Pt-Saint-Joe-FL-32456/466569381_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466555884",
+      "title": "PARCEL Adventure Ave #A, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 179900,
+      "sourceUrl": "https://www.zillow.com/homedetails/PARCEL-Adventure-Ave-A-Pt-Saint-Joe-FL-32456/466555884_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466682639",
+      "title": "2637 State Rte #30A, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2637-State-Rte-30A-Pt-Saint-Joe-FL-32456/466682639_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-456539029",
+      "title": "8135 Americus Ave, Port Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8135-Americus-Ave-Port-Saint-Joe-FL-32456/456539029_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-2069011728",
+      "title": "0000 NW 10th Ave, Bell, FL 32619",
+      "county": "Gilchrist",
+      "price": 65000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-10th-Ave-Bell-FL-32619/2069011728_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-465899518",
+      "title": "Tbd NE 44TH AVENUE LOT 4, HIGH SPRINGS, FL 32643",
+      "county": "Gilchrist",
+      "price": 900000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NE-44th-Ave-LOT-4-High-Springs-FL-32643/465899518_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-457579291",
+      "title": "6641 Farm Rd, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 168000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6641-Farm-Rd-Wewahitchka-FL-32465/457579291_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-103332285",
+      "title": "198 Colors Way, Port Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 189000,
+      "sourceUrl": "https://www.zillow.com/homedetails/198-Colors-Way-Port-Saint-Joe-FL-32456/103332285_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-2064485723",
+      "title": "LOT 16 Seven Springs Rd, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-16-Seven-Springs-Rd-Wewahitchka-FL-32465/2064485723_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-103406054",
+      "title": "165 Florida Ave, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 114500,
+      "sourceUrl": "https://www.zillow.com/homedetails/165-Florida-Ave-Wewahitchka-FL-32465/103406054_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-44775108",
+      "title": "7145 County Road 381, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 99900,
+      "sourceUrl": "https://www.zillow.com/homedetails/7145-County-Road-381-Wewahitchka-FL-32465/44775108_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-338843180",
+      "title": "3581 Frederick Ave, Bell, FL 32619",
+      "county": "Gilchrist",
+      "price": 31900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3581-Frederick-Ave-Bell-FL-32619/338843180_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-338843179",
+      "title": "1147 Palmetto Street, Bell, FL 32619",
+      "county": "Gilchrist",
+      "price": 31900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1147-Palmetto-St-Bell-FL-32619/338843179_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-465848496",
+      "title": "CANAL STREET LOT 5, FANNING SPRINGS, FL 32693",
+      "county": "Gilchrist",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Canal-St-LOT-5-Trenton-FL-32693/465848496_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-266662337",
+      "title": "256 Avenue C, Port Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 39900,
+      "sourceUrl": "https://www.zillow.com/homedetails/256-Avenue-C-Port-Saint-Joe-FL-32456/266662337_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-338843174",
+      "title": "3543 Durden Ave, Bell, FL 32619",
+      "county": "Gilchrist",
+      "price": 31900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3543-Durden-Ave-Bell-FL-32619/338843174_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466091614",
+      "title": "9239 EMILY DRIVE LOT 130, FANNING SPRINGS, FL 32693",
+      "county": "Gilchrist",
+      "price": 49900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9239-Emily-Dr-LOT-130-Trenton-FL-32693/466091614_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-103224041",
+      "title": "223 Driftwood Ave, Port Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 185000,
+      "sourceUrl": "https://www.zillow.com/homedetails/223-Driftwood-Ave-Port-Saint-Joe-FL-32456/103224041_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-103352997",
+      "title": "Riverside Cir, Wewahitchka, FL 32465",
+      "county": "Gulf",
+      "price": 92500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Riverside-Cir-Wewahitchka-FL-32465/103352997_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466532612",
+      "title": "29 Gulf Coast Cir, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 82500,
+      "sourceUrl": "https://www.zillow.com/homedetails/29-Gulf-Coast-Cir-Pt-Saint-Joe-FL-32456/466532612_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-453101372",
+      "title": "317 Williams Ave, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 169900,
+      "sourceUrl": "https://www.zillow.com/homedetails/317-Williams-Ave-Pt-Saint-Joe-FL-32456/453101372_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
+    {
+      "id": "zillow-466653773",
+      "title": "2634 Indian Pass Rd, Pt Saint Joe, FL 32456",
+      "county": "Gulf",
+      "price": 695000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2634-Indian-Pass-Rd-Pt-Saint-Joe-FL-32456/466653773_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-17T17:14:45.646Z"
+    },
     {
       "id": "zillow-2059842157",
       "title": "1960 RIVER ROAD, STEINHATCHEE, FL 32359",
