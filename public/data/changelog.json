@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-18T16:49:29.328Z",
+      "provider": "openwebninja",
+      "total": 1299,
+      "included": 1020,
+      "excluded": 279,
+      "rvLots": 0,
+      "rawLand": 1299,
+      "added": 52,
+      "removed": 53,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-17T17:14:45.646Z",
       "provider": "openwebninja",
       "total": 1300,
@@ -278,6 +290,483 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-108409049",
+      "title": "208 Lynbrook Loop, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/208-Lynbrook-Loop-Labelle-FL-33935/108409049_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108431405",
+      "title": "9009 S Indio Cir, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 22000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9009-S-Indio-Cir-Labelle-FL-33935/108431405_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108403327",
+      "title": "145 S Coral St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 57900,
+      "sourceUrl": "https://www.zillow.com/homedetails/145-S-Coral-St-Clewiston-FL-33440/108403327_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108431038",
+      "title": "8029 Windswept Cir, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 23500,
+      "sourceUrl": "https://www.zillow.com/homedetails/8029-Windswept-Cir-Labelle-FL-33935/108431038_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108408277",
+      "title": "5017 Early Ln, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 23900,
+      "sourceUrl": "https://www.zillow.com/homedetails/5017-Early-Ln-Labelle-FL-33935/108408277_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108453001",
+      "title": "624 Avenida Del Sur, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 49900,
+      "sourceUrl": "https://www.zillow.com/homedetails/624-Avenida-Del-Sur-Clewiston-FL-33440/108453001_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108425598",
+      "title": "5014 GUNN Place, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5014-Gunn-Pl-Labelle-FL-33935/108425598_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108417624",
+      "title": "8067 Sherwood Cir, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8067-Sherwood-Cir-Labelle-FL-33935/108417624_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-454482474",
+      "title": "4056 County Road 78, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4056-County-Road-78-Labelle-FL-33935/454482474_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108457924",
+      "title": "725 S Romero St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 60000,
+      "sourceUrl": "https://www.zillow.com/homedetails/725-S-Romero-St-Clewiston-FL-33440/108457924_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108452153",
+      "title": "9075 Bamboo Cir, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9075-Bamboo-Cir-Labelle-FL-33935/108452153_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108458986",
+      "title": "506 AVENIDA DEL SUR, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/506-Avenida-Del-Sur-Clewiston-FL-33440/108458986_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108431133",
+      "title": "455 N Mayoral St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 69000,
+      "sourceUrl": "https://www.zillow.com/homedetails/455-N-Mayoral-St-Clewiston-FL-33440/108431133_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-52266167",
+      "title": "1555 EVANS ROAD, LABELLE, FL 33935",
+      "county": "Hendry",
+      "price": 400000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1555-Evans-Rd-Labelle-FL-33935/52266167_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-444869978",
+      "title": "0 E State Route 80, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 599000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-E-State-Route-80-Labelle-FL-33935/444869978_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-2075210367",
+      "title": "273-3036 Gray Eagle Pkwy, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 165000,
+      "sourceUrl": "https://www.zillow.com/homedetails/273-3036-Gray-Eagle-Pkwy-Labelle-FL-33935/2075210367_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-455094334",
+      "title": "127-3044 Belle Of Myers Rd, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 140000,
+      "sourceUrl": "https://www.zillow.com/homedetails/127-3044-Belle-Of-Myers-Rd-Labelle-FL-33935/455094334_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466667887",
+      "title": "Address Not Assigned, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 16000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Address-Not-Assigned-Labelle-FL-33935/466667887_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466667240",
+      "title": "Address Not Assigned, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 16000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Address-Not-Assigned-Labelle-FL-33935/466667240_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108425684",
+      "title": "660 S Datil St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 41999,
+      "sourceUrl": "https://www.zillow.com/homedetails/660-S-Datil-St-Clewiston-FL-33440/108425684_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-460050593",
+      "title": "86-3007 Cupola Ln S, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/86-3007-Cupola-Ln-S-Labelle-FL-33935/460050593_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108417548",
+      "title": "845 N Nogal St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 44950,
+      "sourceUrl": "https://www.zillow.com/homedetails/845-N-Nogal-St-Clewiston-FL-33440/108417548_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466664339",
+      "title": "E State Route 80, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 599000,
+      "sourceUrl": "https://www.zillow.com/homedetails/E-State-Route-80-Labelle-FL-33935/466664339_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108454588",
+      "title": "318 Avenida Del Sur, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 54950,
+      "sourceUrl": "https://www.zillow.com/homedetails/318-Avenida-Del-Sur-Clewiston-FL-33440/108454588_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108443609",
+      "title": "584 Camino Real Blvd, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/584-Camino-Real-Blvd-Clewiston-FL-33440/108443609_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-2067930275",
+      "title": "6001 6th Rd, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 464999,
+      "sourceUrl": "https://www.zillow.com/homedetails/6001-6th-Rd-Labelle-FL-33935/2067930275_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108447740",
+      "title": "725 N Mayoral St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 68000,
+      "sourceUrl": "https://www.zillow.com/homedetails/725-N-Mayoral-St-Clewiston-FL-33440/108447740_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466596347",
+      "title": "6079 KUMQUAT CIRCLE LOT 7, LABELLE, FL 33935",
+      "county": "Hendry",
+      "price": 27000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6079-Kumquat-Cir-LOT-7-Labelle-FL-33935/466596347_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466822103",
+      "title": "NW 13th Dr, Jennings, FL 32053",
+      "county": "Hamilton",
+      "price": 76000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-13th-Dr-Jennings-FL-32053/466822103_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108421845",
+      "title": "269 Avenida Del Centro, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 70000,
+      "sourceUrl": "https://www.zillow.com/homedetails/269-Avenida-Del-Centro-Clewiston-FL-33440/108421845_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-97857244",
+      "title": "393 Bald Cypress Ave, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/393-Bald-Cypress-Ave-Clewiston-FL-33440/97857244_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108428932",
+      "title": "2100 Tampa Avenue, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 148989,
+      "sourceUrl": "https://www.zillow.com/homedetails/2100-Tampa-Ave-Clewiston-FL-33440/108428932_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108438012",
+      "title": "4855 HENDRY ISLES Boulevard, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 155000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4855-Hendry-Isles-Blvd-Clewiston-FL-33440/108438012_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-465466992",
+      "title": "3 SW 57th St, Jasper, FL 32052",
+      "county": "Hamilton",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-SW-57th-St-Jasper-FL-32052/465466992_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-465466993",
+      "title": "7 SW 57th St, Jasper, FL 32052",
+      "county": "Hamilton",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7-SW-57th-St-Jasper-FL-32052/465466993_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-465466917",
+      "title": "2 SW 57th St, Jasper, FL 32052",
+      "county": "Hamilton",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2-SW-57th-St-Jasper-FL-32052/465466917_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-2128250701",
+      "title": "NW 67th Pl, Jennings, FL 32053",
+      "county": "Hamilton",
+      "price": 34900,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-67th-Pl-Jennings-FL-32053/2128250701_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-464987893",
+      "title": "NW 30th Way, Jasper, FL 32052",
+      "county": "Hamilton",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-30th-Way-Jasper-FL-32052/464987893_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-211849713",
+      "title": "595 UNION Avenue, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/595-Union-Ave-Clewiston-FL-33440/211849713_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-211849714",
+      "title": "585 Union Avenue, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/585-Union-Ave-Clewiston-FL-33440/211849714_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466402302",
+      "title": "LOT 4 Sw Cres #249, Jasper, FL 32052",
+      "county": "Hamilton",
+      "price": 87500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-4-Sw-Cres-249-Jasper-FL-32052/466402302_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-108406162",
+      "title": "210 S Palomino St, Clewiston, FL 33440",
+      "county": "Hendry",
+      "price": 98900,
+      "sourceUrl": "https://www.zillow.com/homedetails/210-S-Palomino-St-Clewiston-FL-33440/108406162_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-465209603",
+      "title": "Vacant Nw Blue Oak Ln, Jennings, FL 32053",
+      "county": "Hamilton",
+      "price": 21000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Nw-Blue-Oak-Ln-Jennings-FL-32053/465209603_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-445726833",
+      "title": "145-3086 Belle Of Myers Rd, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 429000,
+      "sourceUrl": "https://www.zillow.com/homedetails/145-3086-Belle-Of-Myers-Rd-Labelle-FL-33935/445726833_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-459713939",
+      "title": "141-3078 Belle Of Myers Rd, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 180000,
+      "sourceUrl": "https://www.zillow.com/homedetails/141-3078-Belle-Of-Myers-Rd-Labelle-FL-33935/459713939_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-455093719",
+      "title": "E Lincoln Ave, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 875000,
+      "sourceUrl": "https://www.zillow.com/homedetails/E-Lincoln-Ave-Labelle-FL-33935/455093719_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466596659",
+      "title": "8108 OLIVE COURT LOT 14, LABELLE, FL 33935",
+      "county": "Hendry",
+      "price": 52000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8108-Olive-Ct-LOT-14-Labelle-FL-33935/466596659_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-349468553",
+      "title": "280-3006 Riverboat Lndg, Labelle, FL 33935",
+      "county": "Hendry",
+      "price": 375000,
+      "sourceUrl": "https://www.zillow.com/homedetails/280-3006-Riverboat-Lndg-Labelle-FL-33935/349468553_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466437840",
+      "title": "1 Off 10th Ter Lot 6-7, Live Oak, FL 32060",
+      "county": "Hamilton",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/1-Off-10th-Ter-LOT-6-7-Live-Oak-FL-32060/466437840_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-2080370347",
+      "title": "NW Red Oak Ter, Jennings, FL 32053",
+      "county": "Hamilton",
+      "price": 35500,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-Red-Oak-Ter-Jennings-FL-32053/2080370347_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-465028021",
+      "title": "SW CO RD 249 LOT 3, JASPER, FL 32052",
+      "county": "Hamilton",
+      "price": 255000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-County-Road-249-LOT-3-Jasper-FL-32052/465028021_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-466521045",
+      "title": "18999 10TH TERRACE LOT 18, LIVE OAK, FL 32060",
+      "county": "Hamilton",
+      "price": 51999,
+      "sourceUrl": "https://www.zillow.com/homedetails/18999-10th-Ter-LOT-18-Live-Oak-FL-32060/466521045_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
+    {
+      "id": "zillow-455550614",
+      "title": "LOT 27 NE Madison Bluffs Way, Lee, FL 32059",
+      "county": "Hamilton",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-27-NE-Madison-Bluffs-Way-Lee-FL-32059/455550614_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-18T16:49:29.328Z"
+    },
     {
       "id": "zillow-2069709291",
       "title": "16 Hand Cir, Wewahitchka, FL 32465",
