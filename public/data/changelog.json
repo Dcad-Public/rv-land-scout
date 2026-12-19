@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-19T15:56:54.729Z",
+      "provider": "openwebninja",
+      "total": 1301,
+      "included": 1022,
+      "excluded": 279,
+      "rvLots": 0,
+      "rawLand": 1301,
+      "added": 41,
+      "removed": 39,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-18T16:49:29.328Z",
       "provider": "openwebninja",
       "total": 1299,
@@ -290,6 +302,357 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-442659933",
+      "title": "0 Sealawn Dr, Spring Hill, FL 34606",
+      "county": "Hernando",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Sealawn-Dr-Spring-Hill-FL-34606/442659933_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-457743778",
+      "title": "5045 ORLANDO AVENUE LOT 61, BROOKSVILLE, FL 34604",
+      "county": "Hernando",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5045-Orlando-Ave-LOT-61-Brooksville-FL-34604/457743778_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-441373167",
+      "title": "18364 PARAKEET ROAD LOT 25, WEEKI WACHEE, FL 34614",
+      "county": "Hernando",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/18364-Parakeet-Rd-25-Brooksville-FL-34614/441373167_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-344664412",
+      "title": "0 Cedarwood Ave, Brooksville, FL 34614",
+      "county": "Hernando",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Cedarwood-Ave-Brooksville-FL-34614/344664412_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-2053327643",
+      "title": "15315 FLEETWOOD ROAD LOT 24, WEEKI WACHEE, FL 34614",
+      "county": "Hernando",
+      "price": 54000,
+      "sourceUrl": "https://www.zillow.com/homedetails/15315-Fleetwood-Rd-24-Brooksville-FL-34614/2053327643_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466683736",
+      "title": ". CELESTE AVENUE LOT 13, WEEKI WACHEE, FL 34614",
+      "county": "Hernando",
+      "price": 49000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Celeste-Ave-LOT-13-Brooksville-FL-34614/466683736_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466705162",
+      "title": "34929 PUNCH ROAD LOT 71, DADE CITY, FL 33523",
+      "county": "Hernando",
+      "price": 24900,
+      "sourceUrl": "https://www.zillow.com/homedetails/34929-Punch-Rd-LOT-71-Dade-City-FL-33523/466705162_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466822030",
+      "title": "8023 N CANAL STREET LOT 8, WEBSTER, FL 33597",
+      "county": "Hernando",
+      "price": 29950,
+      "sourceUrl": "https://www.zillow.com/homedetails/8023-N-Canal-St-LOT-8-Webster-FL-33597/466822030_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-351178857",
+      "title": "34335 CLEFT ROCK STREET LOT 11, WEBSTER, FL 33597",
+      "county": "Hernando",
+      "price": 90000,
+      "sourceUrl": "https://www.zillow.com/homedetails/34335-Cleft-Rock-St-11-Webster-FL-33597/351178857_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-460611247",
+      "title": "18308 PARAKEET ROAD LOT 32, WEEKI WACHEE, FL 34614",
+      "county": "Hernando",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/18308-Parakeet-Rd-LOT-32-Brooksville-FL-34614/460611247_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-457730135",
+      "title": "33193 EASTER DRIVE LOT 5, WEBSTER, FL 33597",
+      "county": "Hernando",
+      "price": 45900,
+      "sourceUrl": "https://www.zillow.com/homedetails/33193-Easter-Dr-LOT-5-Webster-FL-33597/457730135_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-103413144",
+      "title": "6159 Mariner Blvd, Spring Hill, FL 34609",
+      "county": "Hernando",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6159-Mariner-Blvd-Spring-Hill-FL-34609/103413144_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466829849",
+      "title": "4018 Amberjack Dr., Hernando Beach, FL 34606",
+      "county": "Hernando",
+      "price": 69900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4018-Amberjack-Dr-Spring-Hill-FL-34607/466829849_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466828351",
+      "title": "0 BARNEVELDE ROAD LOT 51, WEEKI WACHEE, FL 34614",
+      "county": "Hernando",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Barnevelde-Rd-LOT-51-Brooksville-FL-34614/466828351_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466758444",
+      "title": "9332 PORTO BELLO AVENUE LOT 6, WEBSTER, FL 33597",
+      "county": "Hernando",
+      "price": 25900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9332-Porto-Bello-Ave-LOT-6-Webster-FL-33597/466758444_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466758417",
+      "title": "9332 Porto Bello Ave, Webster, FL 33597",
+      "county": "Hernando",
+      "price": 25900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9332-Porto-Bello-Ave-Webster-FL-33597/466758417_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-352413829",
+      "title": "34184 RIDGE MANOR BLVD LOT 2, DADE CITY, FL 33523",
+      "county": "Hernando",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/34184-Ridge-Manor-Blvd-2-Dade-City-FL-33523/352413829_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-103213890",
+      "title": "EHRENWALD DRIVE, WEEKI WACHEE, FL 34613",
+      "county": "Hernando",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Ehrenwald-Dr-Weeki-Wachee-FL-34613/103213890_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-103248872",
+      "title": "WISCON ROAD, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 129900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Wiscon-Rd-Brooksville-FL-34601/103248872_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-458861904",
+      "title": "14094 DELSILVER DRIVE LOT 19, BROOKSVILLE, FL 34613",
+      "county": "Hernando",
+      "price": 23000,
+      "sourceUrl": "https://www.zillow.com/homedetails/14094-Delsilver-Dr-LOT-19-Brooksville-FL-34613/458861904_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466758514",
+      "title": "13446 NEVILLE DRIVE LOT 41, BROOKSVILLE, FL 34609",
+      "county": "Hernando",
+      "price": 58000,
+      "sourceUrl": "https://www.zillow.com/homedetails/13446-Neville-Dr-LOT-41-Spring-Hill-FL-34609/466758514_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466699824",
+      "title": "PINEHURST DRIVE LOT 13, SPRING HILL, FL 34606",
+      "county": "Hernando",
+      "price": 89000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Pinehurst-Dr-LOT-13-Spring-Hill-FL-34606/466699824_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-442862670",
+      "title": "0 Thrush Ave, Brooksville, FL 34602",
+      "county": "Hernando",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Thrush-Ave-Brooksville-FL-34602/442862670_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-2075424477",
+      "title": "19037 Parakeet RD, BROOKSVILLE FL 34614, Brooksville, FL 34614",
+      "county": "Hernando",
+      "price": 54900,
+      "sourceUrl": "https://www.zillow.com/homedetails/19037-Parakeet-Rd-Brooksville-FL-34614/2075424477_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466720785",
+      "title": "9431 COUGAR DRIVE LOT 14, WEEKI WACHEE, FL 34613",
+      "county": "Hernando",
+      "price": 59900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9431-Cougar-Dr-LOT-14-Brooksville-FL-34613/466720785_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466816049",
+      "title": "DARBERG DR LOT 30, SPRING HILL, FL 34610",
+      "county": "Hernando",
+      "price": 80000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Darberg-Dr-LOT-30-Spring-Hill-FL-34610/466816049_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466784627",
+      "title": "0 EHRENWALD DRIVE LOT 1, WEEKI WACHEE, FL 34613",
+      "county": "Hernando",
+      "price": 170000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Ehrenwald-Dr-LOT-1-Brooksville-FL-34613/466784627_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466824951",
+      "title": "3222 Sea Grape Dr, Spring Hill, FL 34607",
+      "county": "Hernando",
+      "price": 90000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3222-Sea-Grape-Dr-Spring-Hill-FL-34607/466824951_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-402610234",
+      "title": "0 Beall Packing Rd, Bonifay, FL 32425",
+      "county": "Holmes",
+      "price": 90000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Beall-Packing-Rd-Bonifay-FL-32425/402610234_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-465460646",
+      "title": "Bay Berry Ln, Westville, FL 32464",
+      "county": "Holmes",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Bay-Berry-Ln-Westville-FL-32464/465460646_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-341976328",
+      "title": "TRACT 6317 N Harris Stevenson Rd, Bonifay, FL 32425",
+      "county": "Holmes",
+      "price": 194900,
+      "sourceUrl": "https://www.zillow.com/homedetails/TRACT-6317-N-Harris-Stevenson-Rd-Bonifay-FL-32425/341976328_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-2108021557",
+      "title": "Sumac Rd, Westville, FL 32464",
+      "county": "Holmes",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Sumac-Rd-Westville-FL-32464/2108021557_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-441398406",
+      "title": "4745 MAJESTIC HILLS LOOP LOT 12, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4745-Majestic-Hills-Loop-12-Brooksville-FL-34601/441398406_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-441213645",
+      "title": "4765 MAJESTIC HILLS LOOP LOT 11, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4765-Majestic-Hills-Loop-11-Brooksville-FL-34601/441213645_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466783218",
+      "title": "4570 HICKORY OAK DRIVE LOT 49, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 119900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4570-Hickory-Oak-Dr-LOT-49-Brooksville-FL-34601/466783218_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-448841037",
+      "title": "6055 SUMMIT VIEW DRIVE LOT 32, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6055-Summit-View-Dr-32-Brooksville-FL-34601/448841037_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-466701670",
+      "title": "SHOAL LINE BOULEVARD, SPRING HILL, FL 34607",
+      "county": "Hernando",
+      "price": 300000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Shoal-Line-Blvd-Spring-Hill-FL-34607/466701670_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-448842567",
+      "title": "5545 SUMMIT VIEW DRIVE LOT 1, BROOKSVILLE, FL 34601",
+      "county": "Hernando",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5545-Summit-View-Dr-1-Brooksville-FL-34601/448842567_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
+    {
+      "id": "zillow-333545674",
+      "title": "1986 Edelstein Ln, Westville, FL 32464",
+      "county": "Holmes",
+      "price": 175000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1986-Edelstein-Ln-Westville-FL-32464/333545674_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-19T15:56:54.729Z"
+    },
     {
       "id": "zillow-108409049",
       "title": "208 Lynbrook Loop, Labelle, FL 33935",
