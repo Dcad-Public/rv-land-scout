@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-22T18:00:00.996Z",
+      "provider": "openwebninja",
+      "total": 1381,
+      "included": 1098,
+      "excluded": 283,
+      "rvLots": 0,
+      "rawLand": 1381,
+      "added": 43,
+      "removed": 43,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-21T20:17:57.391Z",
       "provider": "openwebninja",
       "total": 1381,
@@ -326,6 +338,393 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-443834705",
+      "title": "0 UNASSIGNED, Stuart, FL 34997",
+      "county": "Martin",
+      "price": 160000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Unassigned-Stuart-FL-34997/443834705_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-99727969",
+      "title": "1328 NW Charlie Green Drive, Stuart, FL 34994",
+      "county": "Martin",
+      "price": 94900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1328-NW-Charlie-Green-Dr-Stuart-FL-34994/99727969_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-99718626",
+      "title": "18883 SE Old Trail Dr, Jupiter, FL 33478",
+      "county": "Martin",
+      "price": 675000,
+      "sourceUrl": "https://www.zillow.com/homedetails/18883-SE-Old-Trail-Dr-Jupiter-FL-33478/99718626_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-319915545",
+      "title": "8686 SE Lyons Street, Hobe Sound, FL 33455",
+      "county": "Martin",
+      "price": 299000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8686-SE-Lyons-St-Hobe-Sound-FL-33455/319915545_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2102544212",
+      "title": "0 SE Lyons Street, Hobe Sound, FL 33455",
+      "county": "Martin",
+      "price": 295000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-Lyons-St-Hobe-Sound-FL-33455/2102544212_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466745733",
+      "title": "0 FORT HILL ROAD LOT 117, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 43000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Fort-Hill-Rd-LOT-117-Saint-Cloud-FL-34771/466745733_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-452305976",
+      "title": "7300 SW CONNERS HIGHWAY LOT 22, OKEECHOBEE, FL 34974",
+      "county": "Martin",
+      "price": 155000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7300-SW-Conners-Hwy-22-Okeechobee-FL-34974/452305976_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-99705929",
+      "title": "14818 SW 170TH, Indiantown, FL 34956",
+      "county": "Martin",
+      "price": 145000,
+      "sourceUrl": "https://www.zillow.com/homedetails/14818-SW-170th-Ave-Indiantown-FL-34956/99705929_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2071248458",
+      "title": "10241 SW CITRUS Boulevard, Palm City, FL 34990",
+      "county": "Martin",
+      "price": 1010000,
+      "sourceUrl": "https://www.zillow.com/homedetails/10241-SW-Citrus-Blvd-Palm-City-FL-34990/2071248458_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466745734",
+      "title": "0 NOVA ROAD LOT 257, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Nova-Rd-LOT-257-Saint-Cloud-FL-34771/466745734_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-338137542",
+      "title": "6027 SW HIDDEN LAKE Lane, Palm City, FL 34990",
+      "county": "Martin",
+      "price": 799000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6027-SW-Hidden-Lake-Ln-Palm-City-FL-34990/338137542_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466745770",
+      "title": "17TH AVENUE LOT 134, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 117000,
+      "sourceUrl": "https://www.zillow.com/homedetails/17th-St-LOT-134-Saint-Cloud-FL-34769/466745770_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466517106",
+      "title": "KENANSVILLE ROAD LOT C, OKEECHOBEE, FL 34972",
+      "county": "Osceola",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Kenansville-Rd-LOT-C-Okeechobee-FL-34972/466517106_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466502180",
+      "title": "KENANSVILLE ROAD LOT C, OKEECHOBEE, FL 34972",
+      "county": "Osceola",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Kenansville-Rd-LOT-C-Okeechobee-FL-34972/466502180_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466181338",
+      "title": "546 SW Halpatiokee St, Stuart, FL 34994",
+      "county": "Martin",
+      "price": 350000,
+      "sourceUrl": "https://www.zillow.com/homedetails/546-SW-Halpatiokee-St-Stuart-FL-34994/466181338_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-465423143",
+      "title": "00 UNASSIGNED Poinciana Gardens, Hobe Sound, FL 33455",
+      "county": "Martin",
+      "price": 49999,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Unassigned-Poinciana-Gdns-Hobe-Sound-FL-33455/465423143_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-130961088",
+      "title": "750 GOLDEN BEAR DRIVE LOT 268, KISSIMMEE, FL 34747",
+      "county": "Osceola",
+      "price": 174000,
+      "sourceUrl": "https://www.zillow.com/homedetails/750-Golden-Bear-Dr-LOT-268-Reunion-FL-34747/130961088_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2067118353",
+      "title": "MOORE STREET LOT 6, ST CLOUD, FL 34771",
+      "county": "Osceola",
+      "price": 1090000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Moore-St-LOT-6-Saint-Cloud-FL-34771/2067118353_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466651053",
+      "title": "0 LOT 99, ST CLOUD, FL 34772",
+      "county": "Osceola",
+      "price": 99000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-99th-St-Cloud-FL-34772/466651053_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2070606213",
+      "title": "0 Owens Rd, Saint Cloud, FL 34773",
+      "county": "Osceola",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Owens-Rd-Saint-Cloud-FL-34773/2070606213_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-442680044",
+      "title": "9501 SW FOX BROWN Road, Indiantown, FL 34956",
+      "county": "Martin",
+      "price": 1950000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9501-SW-Fox-Brown-Rd-Indiantown-FL-34956/442680044_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466745740",
+      "title": "7TH AVENUE LOT 11, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 39900,
+      "sourceUrl": "https://www.zillow.com/homedetails/7th-St-LOT-11-Saint-Cloud-FL-34769/466745740_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466676318",
+      "title": "6054 JOURNIGAN ROAD LOT 0000, ST CLOUD, FL 34773",
+      "county": "Osceola",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6054-Journigan-Rd-LOT-0-Saint-Cloud-FL-34773/466676318_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466676320",
+      "title": "6056 JOURNIGAN ROAD LOT 0000, ST CLOUD, FL 34773",
+      "county": "Osceola",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6056-Journigan-Rd-LOT-0-Saint-Cloud-FL-34773/466676320_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466676244",
+      "title": "CAMP CYPRESS ROAD LOT 0000, ST CLOUD, FL 34773",
+      "county": "Osceola",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Camp-Cypress-Rd-LOT-0-Saint-Cloud-FL-34773/466676244_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-440144636",
+      "title": "8950 JUPITER DRIVE LOT 244, ST CLOUD, FL 34773",
+      "county": "Osceola",
+      "price": 70000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8950-Jupiter-Dr-244-Saint-Cloud-FL-34773/440144636_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-89872806",
+      "title": "1405 NE Indian River Dr #18, Jensen Beach, FL 34957",
+      "county": "Martin",
+      "price": 300000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1405-NE-Indian-River-Dr-18-Jensen-Beach-FL-34957/89872806_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-462467620",
+      "title": "1310 PINE ISLAND DRIVE N LOT 50, ST CLOUD, FL 34771",
+      "county": "Osceola",
+      "price": 80000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1310-Pine-Island-Dr-N-LOT-50-Saint-Cloud-FL-34771/462467620_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-465510641",
+      "title": "0 SE FEDERAL, Stuart, FL 34994",
+      "county": "Martin",
+      "price": 275000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-Federal-Hwy-Stuart-FL-34994/465510641_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466745741",
+      "title": "18TH AVENUE LOT 61, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 205000,
+      "sourceUrl": "https://www.zillow.com/homedetails/18th-St-LOT-61-Saint-Cloud-FL-34769/466745741_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-456160932",
+      "title": "0 CANNES DRIVE LOT 3, KISSIMMEE, FL 34759",
+      "county": "Osceola",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Cannes-Dr-LOT-3-Kissimmee-FL-34759/456160932_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466644433",
+      "title": "707 VICHY LANE LOT 13, KISSIMMEE, FL 34759",
+      "county": "Osceola",
+      "price": 61000,
+      "sourceUrl": "https://www.zillow.com/homedetails/707-Vichy-Ln-LOT-13-Kissimmee-FL-34759/466644433_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-453064780",
+      "title": "000 SW 54th Avenue, Palm City, FL 34990",
+      "county": "Martin",
+      "price": 475000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-54th-Ave-Palm-City-FL-34990/453064780_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-456124223",
+      "title": "0 Cannes Dr, Kissimmee, FL 34759",
+      "county": "Osceola",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Cannes-Dr-Kissimmee-FL-34759/456124223_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-461509528",
+      "title": "S GOODMAN ROAD LOT 4, KISSIMMEE, FL 34747",
+      "county": "Osceola",
+      "price": 525000,
+      "sourceUrl": "https://www.zillow.com/homedetails/S-Goodman-Rd-LOT-4-Kissimmee-FL-34747/461509528_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-45683020",
+      "title": "511 S Beach Road, Jupiter, FL 33455",
+      "county": "Martin",
+      "price": 43500000,
+      "sourceUrl": "https://www.zillow.com/homedetails/511-S-Beach-Rd-Hobe-Sound-FL-33455/45683020_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466721683",
+      "title": "2021 ORANGE AVENUE LOT 78, ST CLOUD, FL 34769",
+      "county": "Osceola",
+      "price": 349900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2021-Orange-Ave-LOT-78-Saint-Cloud-FL-34769/466721683_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466676317",
+      "title": "0 MAVERICK TRAIL LOT 198, ST CLOUD, FL 34771",
+      "county": "Osceola",
+      "price": 195000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Maverick-Trl-LOT-198-Saint-Cloud-FL-34771/466676317_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2054325983",
+      "title": "615 EDEN DR. LOT 0000, ST CLOUD, FL 34771",
+      "county": "Osceola",
+      "price": 925000,
+      "sourceUrl": "https://www.zillow.com/homedetails/615-Eden-Dr-0-Saint-Cloud-FL-34771/2054325983_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2053320173",
+      "title": "4818 CALASANS AVENUE LOT 137, ST CLOUD, FL 34771",
+      "county": "Osceola",
+      "price": 395000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4818-Calasans-Ave-137-Saint-Cloud-FL-34771/2053320173_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-446747109",
+      "title": "SEMINOLE ROAD LOT 0025, ST CLOUD, FL 34772",
+      "county": "Osceola",
+      "price": 267000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Seminole-Rd-25-Saint-Cloud-FL-34772/446747109_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-2053289978",
+      "title": "8043 TWIN EAGLES LOOP LOT 278, KISSIMMEE, FL 34747",
+      "county": "Osceola",
+      "price": 575000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8043-Twin-Eagles-Loop-278-Kissimmee-FL-34747/2053289978_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
+    {
+      "id": "zillow-466502668",
+      "title": "0 HAM BROWN ROAD, KISSIMMEE, FL 34746",
+      "county": "Osceola",
+      "price": 199000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Ham-Brown-Rd-Kissimmee-FL-34746/466502668_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-22T18:00:00.996Z"
+    },
     {
       "id": "zillow-466763972",
       "title": "34 NW Wren Dr, Jennings, FL 32053",
