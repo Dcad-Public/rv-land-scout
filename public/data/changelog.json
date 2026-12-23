@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-23T17:56:45.581Z",
+      "provider": "openwebninja",
+      "total": 1381,
+      "included": 1096,
+      "excluded": 285,
+      "rvLots": 0,
+      "rawLand": 1381,
+      "added": 82,
+      "removed": 82,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-22T18:00:00.996Z",
       "provider": "openwebninja",
       "total": 1381,
@@ -338,6 +350,744 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-458722629",
+      "title": "218 VALENCIA DRIVE LOT 9, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 13000,
+      "sourceUrl": "https://www.zillow.com/homedetails/218-Valencia-Dr-LOT-9-Indian-Lake-Estates-FL-33855/458722629_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466863897",
+      "title": "704 PANDORA DRIVE LOT 2, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 14000,
+      "sourceUrl": "https://www.zillow.com/homedetails/704-Pandora-Dr-LOT-2-Indian-Lake-Estates-FL-33855/466863897_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-98502527",
+      "title": "724 Hibiscus Drive, Lake Wales, FL 33853",
+      "county": "Polk",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/724-Hibiscus-Ave-Lake-Wales-FL-33853/98502527_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-460873275",
+      "title": "813 ALLAMANDA DRIVE LOT 7, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 10000,
+      "sourceUrl": "https://www.zillow.com/homedetails/813-Allamanda-Dr-LOT-7-Indian-Lake-Estates-FL-33855/460873275_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466845609",
+      "title": "115 GRANADA DRIVE LOT 17, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 10000,
+      "sourceUrl": "https://www.zillow.com/homedetails/115-Granada-Dr-LOT-17-Indian-Lake-Estates-FL-33855/466845609_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-98432886",
+      "title": "622 Eldorado Drive, Indian Lake Estates, FL",
+      "county": "Polk",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/622-El-Dorado-Dr-Indian-Lake-Estates-FL-33855/98432886_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466799974",
+      "title": "617 EL DORADO DRIVE LOT 16, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 9000,
+      "sourceUrl": "https://www.zillow.com/homedetails/617-El-Dorado-Dr-LOT-16-Indian-Lake-Estates-FL-33855/466799974_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-455002818",
+      "title": "724 Hibiscus Drive, Indian Lake Estates, FL",
+      "county": "Polk",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/724-Hibiscus-Dr-Indian-Lake-Estates-FL-33855/455002818_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-441126230",
+      "title": "SPORTSMAN TRAIL LOT 83, LAKELAND, FL 33809",
+      "county": "Polk",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Sportsman-Trl-83-Lakeland-FL-33809/441126230_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2095504538",
+      "title": "0 Polk City Rd, Polk City, FL 33868",
+      "county": "Polk",
+      "price": 15000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Polk-City-Rd-Polk-City-FL-33868/2095504538_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2054329675",
+      "title": "1405 SEBRING COURT LOT 3, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1405-Sebring-Ct-3-Kissimmee-FL-34759/2054329675_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-441307174",
+      "title": "500 BALTIC PLACE LOT 1, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/500-Baltic-Pl-1-Kissimmee-FL-34759/441307174_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466803467",
+      "title": "RIDGE MANOR DRIVE LOT 8, LAKE WALES, FL 33853",
+      "county": "Polk",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Ridge-Manor-Dr-LOT-8-Lake-Wales-FL-33853/466803467_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466799877",
+      "title": "ALLAMANDA DRIVE LOT 10, INDIAN LAKE ESTATES, FL 33855",
+      "county": "Polk",
+      "price": 9000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Allamanda-Dr-LOT-10-Indian-Lake-Estates-FL-33855/466799877_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99828544",
+      "title": "220 COMO Circle, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 9500,
+      "sourceUrl": "https://www.zillow.com/homedetails/220-Como-Cir-Interlachen-FL-32148/99828544_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-47314231",
+      "title": "Lake Fox Cir, Winter Haven, FL 33884",
+      "county": "Polk",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Lake-Fox-Cir-Winter-Haven-FL-33884/47314231_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-98461602",
+      "title": "RIO GRANDE DRIVE, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Rio-Grande-Dr-Poinciana-FL-34759/98461602_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2053319289",
+      "title": "1318 HOMOSASSA DRIVE LOT 23, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 58900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1318-Homosassa-Dr-23-Kissimmee-FL-34759/2053319289_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2091844224",
+      "title": "0 CAMELLIA Drive, Indian Lake Estates, FL 33855",
+      "county": "Polk",
+      "price": 32900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Camellia-Dr-Indian-Lake-Estates-FL-33855/2091844224_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-441303615",
+      "title": "0000 KINGSTON Boulevard, Satsuma, FL 32189",
+      "county": "Putnam",
+      "price": 15000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Kingston-Blvd-Satsuma-FL-32189/441303615_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466868015",
+      "title": "0 ROBIN Road, Pomona Park, FL 32181",
+      "county": "Putnam",
+      "price": 39995,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Robin-Rd-Pomona-Park-FL-32181/466868015_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-401683469",
+      "title": "0 WINDY HILLS Road, Hawthorne, FL 32640",
+      "county": "Putnam",
+      "price": 62000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Windy-Hills-Rd-Hawthorne-FL-32640/401683469_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2069011412",
+      "title": "0 SCHAFFER Street, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 10000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Schaffer-St-Interlachen-FL-32148/2069011412_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466864657",
+      "title": "2799 R E BYRD ROAD LOT 299, FROSTPROOF, FL 33843",
+      "county": "Polk",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2799-R-E-Byrd-Rd-LOT-299-Frostproof-FL-33843/466864657_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466764875",
+      "title": "DEER ROAD LOT 47, FROSTPROOF, FL 33843",
+      "county": "Polk",
+      "price": 50000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Deer-Rd-LOT-47-Frostproof-FL-33843/466764875_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-98477325",
+      "title": "TIMBER SHORES ROAD, LAKE WALES, FL 33898",
+      "county": "Polk",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Timber-Shores-Rd-Lake-Wales-FL-33898/98477325_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-451080688",
+      "title": "409 MULBERRY COURT LOT 9, KISSIMMEE, FL 34759",
+      "county": "Polk",
+      "price": 38000,
+      "sourceUrl": "https://www.zillow.com/homedetails/409-Mulberry-Ct-9-Kissimmee-FL-34759/451080688_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466826355",
+      "title": "RIO GRANDE DRIVE LOT 1, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Rio-Grande-Dr-LOT-1-Kissimmee-FL-34759/466826355_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99847885",
+      "title": "317 MASSACHUSETTS Avenue, Hawthorne, FL 32640",
+      "county": "Putnam",
+      "price": 4500,
+      "sourceUrl": "https://www.zillow.com/homedetails/317-Massachusetts-Ave-Hawthorne-FL-32640/99847885_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2125552880",
+      "title": "00 JANET Avenue, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 9500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Janet-Ave-Interlachen-FL-32148/2125552880_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99847707",
+      "title": "102 OLEANDER Lane, Georgetown, FL 32139",
+      "county": "Putnam",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/102-Oleander-Ln-Georgetown-FL-32139/99847707_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466870731",
+      "title": "000-5 County Road 308, Crescent City, FL 32112",
+      "county": "Putnam",
+      "price": 165000,
+      "sourceUrl": "https://www.zillow.com/homedetails/000-5-County-Road-308-Crescent-City-FL-32112/466870731_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466886915",
+      "title": "ALTURAS BABSON PARK CUTOFF LOT 99, LAKE WALES, FL 33859",
+      "county": "Polk",
+      "price": 59000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Alturas-Babson-Park-Cutoff-Rd-LOT-99-Lake-Wales-FL-33859/466886915_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466881480",
+      "title": "LAKE LOWERY RD LOT 206, HAINES CITY, FL 33844",
+      "county": "Polk",
+      "price": 44000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Lake-Lowery-Rd-LOT-206-Haines-City-FL-33844/466881480_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-98430861",
+      "title": "212 Idaho Ave, Lakeland, FL 33801",
+      "county": "Polk",
+      "price": 39900,
+      "sourceUrl": "https://www.zillow.com/homedetails/212-Idaho-Ave-Lakeland-FL-33801/98430861_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466802830",
+      "title": "1911 MANATEE DRIVE LOT 6, POINCIANA, FL 34759",
+      "county": "Polk",
+      "price": 62000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1911-Manatee-Dr-LOT-6-Kissimmee-FL-34759/466802830_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466869183",
+      "title": "000-1 County Road 308, Crescent City, FL 32112",
+      "county": "Putnam",
+      "price": 100000,
+      "sourceUrl": "https://www.zillow.com/homedetails/000-1-County-Road-308-Crescent-City-FL-32112/466869183_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466821673",
+      "title": "MT OLIVE ROAD LOT 1, POLK CITY, FL 33868",
+      "county": "Polk",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Mount-Olive-Rd-LOT-1-Polk-City-FL-33868/466821673_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466829750",
+      "title": "0 EAGLE LAKE LOOP ROAD LOT 45, EAGLE LAKE, FL 33839",
+      "county": "Polk",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-45-Eagle-Lake-FL-33839/466829750_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2066658289",
+      "title": "0 CIRCLE FOUR DRIVE LOT 2, HAINES CITY, FL 33844",
+      "county": "Polk",
+      "price": 135000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Circle-Four-Dr-LOT-2-Haines-City-FL-33844/2066658289_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-236935317",
+      "title": "12665 OLD GRADE ROAD, POLK CITY, FL 33868",
+      "county": "Polk",
+      "price": 385000,
+      "sourceUrl": "https://www.zillow.com/homedetails/12665-Old-Grade-Rd-Polk-City-FL-33868/236935317_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466829704",
+      "title": "0 EAGLE LAKE LOOP ROAD LOT 44, EAGLE LAKE, FL 33839",
+      "county": "Polk",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-44-Eagle-Lake-FL-33839/466829704_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466829584",
+      "title": "0 EAGLE LAKE LOOP ROAD LOT 43, EAGLE LAKE, FL 33839",
+      "county": "Polk",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-43-Eagle-Lake-FL-33839/466829584_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2053304587",
+      "title": "503 WATERFERN TRAIL DRIVE LOT 62, AUBURNDALE, FL 33823",
+      "county": "Polk",
+      "price": 69900,
+      "sourceUrl": "https://www.zillow.com/homedetails/503-Waterfern-Trail-Dr-62-Auburndale-FL-33823/2053304587_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99785548",
+      "title": "876 Lake Shore Ter, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/876-Lake-Shore-Ter-Interlachen-FL-32148/99785548_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2053301396",
+      "title": "546 ADAMS VIEW LANE LOT 241, AUBURNDALE, FL 33823",
+      "county": "Polk",
+      "price": 69900,
+      "sourceUrl": "https://www.zillow.com/homedetails/546-Adams-View-Ln-241-Auburndale-FL-33823/2053301396_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-335673148",
+      "title": "242 LAKEVIEW Drive, Satsuma, FL 32189",
+      "county": "Putnam",
+      "price": 37900,
+      "sourceUrl": "https://www.zillow.com/homedetails/242-Lakeview-Dr-Satsuma-FL-32189/335673148_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99820539",
+      "title": "104 DOGWOOD Avenue, Georgetown, FL 32139",
+      "county": "Putnam",
+      "price": 33000,
+      "sourceUrl": "https://www.zillow.com/homedetails/104-Dogwood-Ave-Georgetown-FL-32139/99820539_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99795553",
+      "title": "121 ROANOKE Avenue, Satsuma, FL 32189",
+      "county": "Putnam",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/121-Roanoke-Ave-Satsuma-FL-32189/99795553_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99849476",
+      "title": "134 AMBROSE Avenue, Satsuma, FL 32189",
+      "county": "Putnam",
+      "price": 9500,
+      "sourceUrl": "https://www.zillow.com/homedetails/134-Ambrose-Ave-Satsuma-FL-32189/99849476_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-443258964",
+      "title": "00 ARDEN STREET LOT 27, GEORGETOWN, FL 32139",
+      "county": "Putnam",
+      "price": 13000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Arden-St-27-Georgetown-FL-32139/443258964_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-442731867",
+      "title": "0 SE 10TH Street, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 3650,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-10th-St-Interlachen-FL-32148/442731867_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466829502",
+      "title": "410 S 7TH AVENUE LOT 13, BARTOW, FL 33830",
+      "county": "Polk",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/410-S-7th-Ave-LOT-13-Bartow-FL-33830/466829502_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-456704155",
+      "title": "119 TEMPLE AVENUE LOT 2, CRESCENT CITY, FL 32112",
+      "county": "Putnam",
+      "price": 11000,
+      "sourceUrl": "https://www.zillow.com/homedetails/119-Temple-Ave-LOT-2-Crescent-City-FL-32112/456704155_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-439980175",
+      "title": "000 BUMPY Road, Melrose, FL 32666",
+      "county": "Putnam",
+      "price": 149900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Bumpy-Rd-Melrose-FL-32666/439980175_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99833471",
+      "title": "207 WARD Avenue, Crescent City, FL 32112",
+      "county": "Putnam",
+      "price": 7000,
+      "sourceUrl": "https://www.zillow.com/homedetails/207-Ward-Ave-Crescent-City-FL-32112/99833471_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-440055651",
+      "title": "00 MAIN ROAD LOT 42, INTERLACHEN, FL 32148",
+      "county": "Putnam",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Main-Rd-42-Interlachen-FL-32148/440055651_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99780949",
+      "title": "108 DOGWOOD Alley, Georgetown, FL 32139",
+      "county": "Putnam",
+      "price": 33000,
+      "sourceUrl": "https://www.zillow.com/homedetails/108-Dogwood-Ave-Georgetown-FL-32139/99780949_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99862113",
+      "title": "106 DOGWOOD Avenue, Georgetown, FL 32139",
+      "county": "Putnam",
+      "price": 33000,
+      "sourceUrl": "https://www.zillow.com/homedetails/106-Dogwood-Ave-Georgetown-FL-32139/99862113_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-303912999",
+      "title": "160 EDGEMERE Drive, Georgetown, FL 32139",
+      "county": "Putnam",
+      "price": 60000,
+      "sourceUrl": "https://www.zillow.com/homedetails/160-Edgemere-Dr-Georgetown-FL-32139/303912999_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-457013770",
+      "title": "00 KIN STREET LOT 20, INTERLACHEN, FL 32148",
+      "county": "Putnam",
+      "price": 12900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Kin-St-LOT-20-Interlachen-FL-32148/457013770_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-401812291",
+      "title": "119 GRANDALE STREET LOT 176, GEORGETOWN, FL 32139",
+      "county": "Putnam",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/119-Grandale-St-176-Georgetown-FL-32139/401812291_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466787433",
+      "title": "1398 E JOHNSON AVENUE LOT 29, HAINES CITY, FL 33844",
+      "county": "Polk",
+      "price": 627650,
+      "sourceUrl": "https://www.zillow.com/homedetails/1398-E-Johnson-Ave-LOT-29-Haines-City-FL-33844/466787433_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466834404",
+      "title": "POLK AVE LOT 1, HAWTHORNE, FL 32640",
+      "county": "Putnam",
+      "price": 9900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Polk-Ave-LOT-1-Hawthorne-FL-32640/466834404_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466798279",
+      "title": "EDWARD LOT 2, INTERLACHEN, FL 32148",
+      "county": "Putnam",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Edward-St-LOT-2-Interlachen-FL-32148/466798279_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466798151",
+      "title": "EDWARD LOT 21, INTERLACHEN, FL 32148",
+      "county": "Putnam",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Edward-St-LOT-21-Interlachen-FL-32148/466798151_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-457436664",
+      "title": "3023 WOOD DUCK DRIVE LOT 145, POLK CITY, FL 33868",
+      "county": "Polk",
+      "price": 299900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3023-Wood-Duck-Dr-LOT-145-Polk-City-FL-33868/457436664_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2065362211",
+      "title": "000 N 1ST Street, Palatka, FL 32177",
+      "county": "Putnam",
+      "price": 199900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-N-1st-St-Palatka-FL-32177/2065362211_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-456783132",
+      "title": "128 CEDAR Street, Crescent City, FL 32112",
+      "county": "Putnam",
+      "price": 19900,
+      "sourceUrl": "https://www.zillow.com/homedetails/128-Cedar-St-Crescent-City-FL-32112/456783132_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99792432",
+      "title": "202 BLOSSOM Street, Florahome, FL 32140",
+      "county": "Putnam",
+      "price": 27900,
+      "sourceUrl": "https://www.zillow.com/homedetails/202-Blossom-St-Florahome-FL-32140/99792432_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-442021953",
+      "title": "4359 JULIANA LAKE DRIVE LOT 88, AUBURNDALE, FL 33823",
+      "county": "Polk",
+      "price": 184900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4359-Juliana-Lake-Dr-88-Auburndale-FL-33823/442021953_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466777104",
+      "title": "16950 County Road 630 #94, Lake Wales, FL 33898",
+      "county": "Polk",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/16950-County-Road-630-94-Lake-Wales-FL-33898/466777104_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99847422",
+      "title": "100 SIESTA Circle, Welaka, FL 32193",
+      "county": "Putnam",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/100-Siesta-Cir-Welaka-FL-32193/99847422_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466755950",
+      "title": "119 MIAMI AVENUE LOT 30, PALATKA, FL 32177",
+      "county": "Putnam",
+      "price": 5000,
+      "sourceUrl": "https://www.zillow.com/homedetails/119-Miami-Ave-LOT-30-Palatka-FL-32177/466755950_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99855317",
+      "title": "118 RHINE Street, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 26000,
+      "sourceUrl": "https://www.zillow.com/homedetails/118-Rhine-St-Interlachen-FL-32148/99855317_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-2083755736",
+      "title": "0 6th Street, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 24500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-6th-St-Interlachen-FL-32148/2083755736_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99777339",
+      "title": "301 N West St, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 120000,
+      "sourceUrl": "https://www.zillow.com/homedetails/301-N-West-St-Interlachen-FL-32148/99777339_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99831775",
+      "title": "205 N West St, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 120000,
+      "sourceUrl": "https://www.zillow.com/homedetails/205-N-West-St-Interlachen-FL-32148/99831775_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-99842017",
+      "title": "305 N West St, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 120000,
+      "sourceUrl": "https://www.zillow.com/homedetails/305-N-West-St-Interlachen-FL-32148/99842017_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-443079711",
+      "title": "0 N West St, Interlachen, FL 32148",
+      "county": "Putnam",
+      "price": 330000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-N-West-St-Interlachen-FL-32148/443079711_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466783343",
+      "title": "107 KINGFISH AVENUE LOT 5, PALATKA, FL 32177",
+      "county": "Putnam",
+      "price": 44000,
+      "sourceUrl": "https://www.zillow.com/homedetails/107-Kingfish-Ave-LOT-5-Palatka-FL-32177/466783343_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
+    {
+      "id": "zillow-466865705",
+      "title": "MOUNTAIN LAKE CUT OFF ROAD LOT 043010, WINTER HAVEN, FL 33884",
+      "county": "Polk",
+      "price": 450000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Mountain-Lake-Cut-Off-Rd-LOT-43010-Lake-Wales-FL-33859/466865705_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-23T17:56:45.581Z"
+    },
     {
       "id": "zillow-443834705",
       "title": "0 UNASSIGNED, Stuart, FL 34997",
@@ -2299,249 +3049,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/1960-River-Rd-NE-Steinhatchee-FL-32359/2059842157_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-15T08:45:05.127Z"
-    },
-    {
-      "id": "zillow-458529164",
-      "title": "TBD NW 50 ST, BELL FL 32619, Bell, FL 32619",
-      "county": "Dixie",
-      "price": 79900,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-50th-St-Bell-FL-32619/458529164_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-15T08:45:05.127Z"
-    },
-    {
-      "id": "zillow-466891446",
-      "title": "1906 RIVER ROAD NE LOT 32, STEINHATCHEE, FL 32359",
-      "county": "Dixie",
-      "price": 59900,
-      "sourceUrl": "https://www.zillow.com/homedetails/1906-River-Rd-NE-LOT-32-Steinhatchee-FL-32359/466891446_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-15T08:45:05.127Z"
-    },
-    {
-      "id": "zillow-466713262",
-      "title": "Lot #3 NE Rivers Bend Way, Steinhatchee, FL 32359",
-      "county": "Dixie",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3-Rivers-Bend-Way-NE-Steinhatchee-FL-32359/466713262_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-15T08:45:05.127Z"
-    },
-    {
-      "id": "zillow-2062755873",
-      "title": "3378 W STATE ROAD 238, LAKE BUTLER, FL 32054",
-      "county": "Columbia",
-      "price": 145000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3378-W-State-Road-238-Lake-Butler-FL-32054/2062755873_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-15T08:45:05.127Z"
-    },
-    {
-      "id": "zillow-2077367364",
-      "title": "1101 The S Withlacoochee, Inverness, FL 34450",
-      "county": "Citrus",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1101-The-S-Withlacoochee-Inverness-FL-34450/2077367364_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-14T02:31:54.215Z"
-    },
-    {
-      "id": "zillow-103534000",
-      "title": "2404 River Rd, Caryville, FL 32427",
-      "county": "Washington",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2404-River-Rd-Caryville-FL-32427/103534000_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-2064165773",
-      "title": "0 Beck Ct, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 8500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Beck-Ct-Chipley-FL-32428/2064165773_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466712685",
-      "title": "0 Airmont Dr #10, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 7500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Airmont-Dr-10-Chipley-FL-32428/466712685_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466685398",
-      "title": "14 Independence Dr, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 8900,
-      "sourceUrl": "https://www.zillow.com/homedetails/14-Independence-Dr-Chipley-FL-32428/466685398_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-442569228",
-      "title": "1530 State Highway 79, Bonifay, FL 32425",
-      "county": "Washington",
-      "price": 489000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1530-State-Highway-79-Bonifay-FL-32425/442569228_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466686352",
-      "title": "Two Lots Concord Blvd, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 36900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Two-Lots-Concord-Blvd-Chipley-FL-32428/466686352_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466674603",
-      "title": "LOT Thirteen Leisure Lakes Dr #A, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-Thirteen-Leisure-Lakes-Dr-A-Chipley-FL-32428/466674603_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466674349",
-      "title": "LOT Twelve Leisure Lakes Dr #A, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-Twelve-Leisure-Lakes-Dr-A-Chipley-FL-32428/466674349_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466677071",
-      "title": "LOT 10&11 Cypress Ln, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-1011-Cypress-Ln-Chipley-FL-32428/466677071_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-48099771",
-      "title": "1291 Morris Ave, Chipley, FL 32428",
-      "county": "Washington",
-      "price": 28500,
-      "sourceUrl": "https://www.zillow.com/homedetails/1291-Morris-Ave-Chipley-FL-32428/48099771_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45175851",
-      "title": "3208 Miller Ave, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 40000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3208-Miller-Ave-Lake-Placid-FL-33852/45175851_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45185724",
-      "title": "275 DARGEN Drive, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 14500,
-      "sourceUrl": "https://www.zillow.com/homedetails/275-Dargen-Dr-Lake-Placid-FL-33852/45185724_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466869480",
-      "title": "350 LOTT GRADE, VENUS, FL 33960",
-      "county": "Highlands",
-      "price": 2500000,
-      "sourceUrl": "https://www.zillow.com/homedetails/350-Lott-Grade-Venus-FL-33960/466869480_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466967719",
-      "title": "612 DRAGONFLY LANE LOT 104, LORIDA, FL 33857",
-      "county": "Highlands",
-      "price": 143000,
-      "sourceUrl": "https://www.zillow.com/homedetails/612-Dragonfly-Ln-LOT-104-Lorida-FL-33857/466967719_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45179296",
-      "title": "3431 Gerber Ave, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 20000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3431-Gerber-Ave-Lake-Placid-FL-33852/45179296_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45174781",
-      "title": "3209 Lake June Blvd, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 20000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3209-Lake-June-Blvd-Lake-Placid-FL-33852/45174781_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45175626",
-      "title": "3212 Teal Ave, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 20000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3212-Teal-Ave-Lake-Placid-FL-33852/45175626_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-466867389",
-      "title": "557 Twilight Dr, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 299999,
-      "sourceUrl": "https://www.zillow.com/homedetails/557-Twilight-Dr-Lake-Placid-FL-33852/466867389_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-45179599",
-      "title": "3555 Miller Ave, Lake Placid, FL 33852",
-      "county": "Highlands",
-      "price": 40000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3555-Miller-Ave-Lake-Placid-FL-33852/45179599_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-08T22:27:19.303Z"
-    },
-    {
-      "id": "zillow-66736091",
-      "title": "SE Boundary Bend Trl, Lee, FL 32059",
-      "county": "Suwannee",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SE-Boundary-Bend-Trl-Lee-FL-32059/66736091_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-05T19:21:33.547Z"
-    },
-    {
-      "id": "zillow-466763972",
-      "title": "34 NW Wren Dr, Jennings, FL 32053",
-      "county": "Madison",
-      "price": 32000,
-      "sourceUrl": "https://www.zillow.com/homedetails/34-NW-Wren-Dr-Jennings-FL-32053/466763972_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-01T00:08:41.730Z"
-    },
-    {
-      "id": "zillow-466424864",
-      "title": "00 NW CARDINAL WAY LOT 39, JENNINGS, FL 32053",
-      "county": "Madison",
-      "price": 84999,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-Cardinal-Way-LOT-39-Jennings-FL-32053/466424864_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-01T00:08:41.730Z"
     }
   ]
 }
