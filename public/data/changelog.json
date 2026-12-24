@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-24T17:48:37.828Z",
+      "provider": "openwebninja",
+      "total": 1381,
+      "included": 1098,
+      "excluded": 283,
+      "rvLots": 0,
+      "rawLand": 1381,
+      "added": 54,
+      "removed": 54,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-23T17:56:45.581Z",
       "provider": "openwebninja",
       "total": 1381,
@@ -350,6 +362,492 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-466613484",
+      "title": "3 W Gardner St, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 24900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-W-Gardner-St-Milton-FL-32583/466613484_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466616855",
+      "title": "12450 Highway 90, Holt, FL 32564",
+      "county": "Santa Rosa",
+      "price": 148500,
+      "sourceUrl": "https://www.zillow.com/homedetails/12450-Highway-90-Holt-FL-32564/466616855_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466779745",
+      "title": "9204 Pleasant Home Church Rd, Holt, FL 32564",
+      "county": "Santa Rosa",
+      "price": 49900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9204-Pleasant-Home-Church-Rd-Holt-FL-32564/466779745_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466684068",
+      "title": "5586 Woodridge Dr, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5586-Woodridge-Dr-Milton-FL-32570/466684068_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466684069",
+      "title": "5592 Woodridge Dr, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5592-Woodridge-Dr-Milton-FL-32570/466684069_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466821640",
+      "title": "NAGEL DRIVE LOT 2, MILTON, FL 32583",
+      "county": "Santa Rosa",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Nagel-Dr-LOT-2-Milton-FL-32583/466821640_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466821636",
+      "title": "04-1 N 26th Ave #-02200-0000, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/04-1-N-26th-Ave-02200-0000-Milton-FL-32583/466821636_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466777681",
+      "title": "5701 Bingham Rd, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 149000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5701-Bingham-Rd-Milton-FL-32583/466777681_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-306188772",
+      "title": "Abbington Ln, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 85000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Abbington-Ln-Milton-FL-32583/306188772_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466692741",
+      "title": "Greenwood Rd Lot 1, Jay, FL 32565",
+      "county": "Santa Rosa",
+      "price": 257500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Greenwood-Rd-LOT-1-Jay-FL-32565/466692741_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466783453",
+      "title": "9204 Pleasant Home Rd, Holt, FL 32564",
+      "county": "Santa Rosa",
+      "price": 49900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9204-Pleasant-Home-Rd-Holt-FL-32564/466783453_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-456267192",
+      "title": "4400 Tamarind Dr, Milton, FL 32571",
+      "county": "Santa Rosa",
+      "price": 109000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4400-Tamarind-Dr-Milton-FL-32571/456267192_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466692742",
+      "title": "Greenwood Rd Lot 2, Jay, FL 32565",
+      "county": "Santa Rosa",
+      "price": 257500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Greenwood-Rd-LOT-2-Jay-FL-32565/466692742_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-2104346877",
+      "title": "0 Atlas Dr, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 58800,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Atlas-Dr-Milton-FL-32583/2104346877_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466742940",
+      "title": "78 Nature Walk Dr, Jay, FL 32565",
+      "county": "Santa Rosa",
+      "price": 159000,
+      "sourceUrl": "https://www.zillow.com/homedetails/78-Nature-Walk-Dr-Jay-FL-32565/466742940_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466756051",
+      "title": "2 Wallace Lake Rd, Milton, FL 32571",
+      "county": "Santa Rosa",
+      "price": 157500,
+      "sourceUrl": "https://www.zillow.com/homedetails/2-Wallace-Lake-Rd-Milton-FL-32571/466756051_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-457239184",
+      "title": "1 Wallace Lake Rd, Milton, FL 32571",
+      "county": "Santa Rosa",
+      "price": 157500,
+      "sourceUrl": "https://www.zillow.com/homedetails/1-Wallace-Lake-Rd-Milton-FL-32571/457239184_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-103515648",
+      "title": "4921 Creekside Ln, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 54900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4921-Creekside-Ln-Milton-FL-32570/103515648_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466877247",
+      "title": "5824 Shady Bayou Ln, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5824-Shady-Bayou-Ln-Milton-FL-32583/466877247_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466916999",
+      "title": "2085 BAY POINT BOULEVARD LOT 18, MILTON, FL 32583",
+      "county": "Santa Rosa",
+      "price": 47999,
+      "sourceUrl": "https://www.zillow.com/homedetails/2085-Bay-Point-Blvd-LOT-18-Milton-FL-32583/466916999_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-442411063",
+      "title": "7120 Wells Ave, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7120-Wells-Ave-Navarre-FL-32566/442411063_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-103559112",
+      "title": "1101 Oyster Bay Dr, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 42000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1101-Oyster-Bay-Dr-Milton-FL-32583/103559112_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47866397",
+      "title": "10080 Jeno Rd, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 88700,
+      "sourceUrl": "https://www.zillow.com/homedetails/10080-Jeno-Rd-Milton-FL-32583/47866397_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-461567647",
+      "title": "5748 WINSTON STREET LOT 122, MILTON, FL 32583",
+      "county": "Santa Rosa",
+      "price": 82999,
+      "sourceUrl": "https://www.zillow.com/homedetails/5748-Winston-St-LOT-122-Milton-FL-32583/461567647_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-448354863",
+      "title": "LOT 3 Laurel Dr, Gulf Breeze, FL 32563",
+      "county": "Santa Rosa",
+      "price": 75000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-3-Laurel-Dr-Gulf-Breeze-FL-32563/448354863_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466833521",
+      "title": "0 Woodpecker Ln, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 188500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Woodpecker-Ln-Milton-FL-32570/466833521_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-103584840",
+      "title": "2839 Clear Lake Pl, Gulf Breeze, FL 32563",
+      "county": "Santa Rosa",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2839-Clear-Lake-Pl-Gulf-Breeze-FL-32563/103584840_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466721421",
+      "title": "Allentown Rd, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 375000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Allentown-Rd-Milton-FL-32570/466721421_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-2060173031",
+      "title": "9851 Navarre Pkwy, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 950000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9851-Navarre-Pkwy-Navarre-FL-32566/2060173031_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-103537439",
+      "title": "1634 Lahaina Ct, Gulf Breeze, FL 32563",
+      "county": "Santa Rosa",
+      "price": 210000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1634-Lahaina-Ct-Gulf-Breeze-FL-32563/103537439_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47903351",
+      "title": "3171 Bay St, Gulf Breeze, FL 32563",
+      "county": "Santa Rosa",
+      "price": 698000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3171-Bay-St-Gulf-Breeze-FL-32563/47903351_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-461476558",
+      "title": "2900 Sandpiper Cv, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 129900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2900-Sandpiper-Cv-Navarre-FL-32566/461476558_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466894412",
+      "title": "3542 SMYER DRIVE, PACE, FL 32571",
+      "county": "Santa Rosa",
+      "price": 600000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3542-Smyer-Dr-Milton-FL-32571/466894412_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466721507",
+      "title": "2648 Yellow Pine Rd, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 200000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2648-Yellow-Pine-Rd-Navarre-FL-32566/466721507_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466704510",
+      "title": "6894 Creek Bluff Dr, Milton, FL 32571",
+      "county": "Santa Rosa",
+      "price": 185000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6894-Creek-Bluff-Dr-Milton-FL-32571/466704510_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-461693733",
+      "title": "8265 Navarre Pkwy, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 125800,
+      "sourceUrl": "https://www.zillow.com/homedetails/8265-Navarre-Pkwy-Navarre-FL-32566/461693733_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47890602",
+      "title": "9751 Navarre Pkwy, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 940000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9751-Navarre-Pkwy-Navarre-FL-32566/47890602_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47903363",
+      "title": "3134 Linden Ave, Gulf Breeze, FL 32563",
+      "county": "Santa Rosa",
+      "price": 195000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3134-Linden-Ave-Gulf-Breeze-FL-32563/47903363_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-462301104",
+      "title": "7706 Gulf Blvd, Navarre, FL 32566",
+      "county": "Santa Rosa",
+      "price": 849900,
+      "sourceUrl": "https://www.zillow.com/homedetails/7706-Gulf-Blvd-Navarre-FL-32566/462301104_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466844301",
+      "title": "SNOW HILL LOT 11, GENEVA, FL 32732",
+      "county": "Seminole",
+      "price": 700000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Snow-Hill-Rd-LOT-11-Geneva-FL-32732/466844301_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-466240490",
+      "title": "0 BURROWS Lane, Sanford, FL 32771",
+      "county": "Seminole",
+      "price": 41999,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Burrows-Ln-Sanford-FL-32771/466240490_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-459664035",
+      "title": "1630 MURPHY STREET LOT 48, OVIEDO, FL 32765",
+      "county": "Seminole",
+      "price": 525000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1630-Murphy-St-LOT-48-Oviedo-FL-32765/459664035_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-465351284",
+      "title": "24TH PLACE LOT 36, SANFORD, FL 32771",
+      "county": "Seminole",
+      "price": 39900,
+      "sourceUrl": "https://www.zillow.com/homedetails/E-24th-Pl-LOT-36-Sanford-FL-32771/465351284_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-447539010",
+      "title": "101 HARTWELL AVENUE LOT 10, SANFORD, FL 32771",
+      "county": "Seminole",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/101-Hartwell-Ave-10-Sanford-FL-32771/447539010_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47636547",
+      "title": "1707 KIMMIE KAY DRIVE LOT 11, GENEVA, FL 32732",
+      "county": "Seminole",
+      "price": 259900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1707-Kimmie-Kay-Dr-Geneva-FL-32732/47636547_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-455167540",
+      "title": "MARKER STREET, ALTAMONTE SPRINGS, FL 32701",
+      "county": "Seminole",
+      "price": 425000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Marker-St-Altamonte-Springs-FL-32701/455167540_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-99882061",
+      "title": "325 MARKER STREET, ALTAMONTE SPRINGS, FL 32701",
+      "county": "Seminole",
+      "price": 525000,
+      "sourceUrl": "https://www.zillow.com/homedetails/325-Marker-St-Altamonte-Springs-FL-32701/99882061_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-465431827",
+      "title": "N COUNTRY CLUB ROAD LOT 1, LAKE MARY, FL 32746",
+      "county": "Seminole",
+      "price": 999000,
+      "sourceUrl": "https://www.zillow.com/homedetails/N-Country-Club-Rd-LOT-1-Lake-Mary-FL-32746/465431827_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-47702247",
+      "title": "2351 Canal St, Oviedo, FL 32765",
+      "county": "Seminole",
+      "price": 280000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2351-Canal-St-Oviedo-FL-32765/47702247_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-465139143",
+      "title": "ALEXANDER AVENUE LOT 20, SANFORD, FL 32771",
+      "county": "Seminole",
+      "price": 43000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Alexander-Ave-LOT-20-Sanford-FL-32771/465139143_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-456747593",
+      "title": "21 Street, Milton, FL 32570",
+      "county": "Santa Rosa",
+      "price": 10000,
+      "sourceUrl": "https://www.zillow.com/homedetails/21-Street-Milton-FL-32570/456747593_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-2109245600",
+      "title": "0 Radio Rd, Milton, FL 32583",
+      "county": "Santa Rosa",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Radio-Rd-Milton-FL-32583/2109245600_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-465300423",
+      "title": "261 SEMINOLE WOODS BOULEVARD LOT 25, GENEVA, FL 32732",
+      "county": "Seminole",
+      "price": 495000,
+      "sourceUrl": "https://www.zillow.com/homedetails/261-Seminole-Woods-Blvd-LOT-25-Geneva-FL-32732/465300423_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
+    {
+      "id": "zillow-304860561",
+      "title": "511 Sun Ridge Pl, Altamonte Springs, FL 32714",
+      "county": "Seminole",
+      "price": 465000,
+      "sourceUrl": "https://www.zillow.com/homedetails/511-Sun-Ridge-Pl-Altamonte-Springs-FL-32714/304860561_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-24T17:48:37.828Z"
+    },
     {
       "id": "zillow-458722629",
       "title": "218 VALENCIA DRIVE LOT 9, INDIAN LAKE ESTATES, FL 33855",
@@ -2563,492 +3061,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/725-N-Mayoral-St-Clewiston-FL-33440/108447740_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466596347",
-      "title": "6079 KUMQUAT CIRCLE LOT 7, LABELLE, FL 33935",
-      "county": "Hendry",
-      "price": 27000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6079-Kumquat-Cir-LOT-7-Labelle-FL-33935/466596347_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466822103",
-      "title": "NW 13th Dr, Jennings, FL 32053",
-      "county": "Hamilton",
-      "price": 76000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-13th-Dr-Jennings-FL-32053/466822103_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108421845",
-      "title": "269 Avenida Del Centro, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 70000,
-      "sourceUrl": "https://www.zillow.com/homedetails/269-Avenida-Del-Centro-Clewiston-FL-33440/108421845_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-97857244",
-      "title": "393 Bald Cypress Ave, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 79900,
-      "sourceUrl": "https://www.zillow.com/homedetails/393-Bald-Cypress-Ave-Clewiston-FL-33440/97857244_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108428932",
-      "title": "2100 Tampa Avenue, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 148989,
-      "sourceUrl": "https://www.zillow.com/homedetails/2100-Tampa-Ave-Clewiston-FL-33440/108428932_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108438012",
-      "title": "4855 HENDRY ISLES Boulevard, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 155000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4855-Hendry-Isles-Blvd-Clewiston-FL-33440/108438012_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-465466992",
-      "title": "3 SW 57th St, Jasper, FL 32052",
-      "county": "Hamilton",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3-SW-57th-St-Jasper-FL-32052/465466992_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-465466993",
-      "title": "7 SW 57th St, Jasper, FL 32052",
-      "county": "Hamilton",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/7-SW-57th-St-Jasper-FL-32052/465466993_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-465466917",
-      "title": "2 SW 57th St, Jasper, FL 32052",
-      "county": "Hamilton",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2-SW-57th-St-Jasper-FL-32052/465466917_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-2128250701",
-      "title": "NW 67th Pl, Jennings, FL 32053",
-      "county": "Hamilton",
-      "price": 34900,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-67th-Pl-Jennings-FL-32053/2128250701_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-464987893",
-      "title": "NW 30th Way, Jasper, FL 32052",
-      "county": "Hamilton",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-30th-Way-Jasper-FL-32052/464987893_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-211849713",
-      "title": "595 UNION Avenue, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/595-Union-Ave-Clewiston-FL-33440/211849713_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-211849714",
-      "title": "585 Union Avenue, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/585-Union-Ave-Clewiston-FL-33440/211849714_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466402302",
-      "title": "LOT 4 Sw Cres #249, Jasper, FL 32052",
-      "county": "Hamilton",
-      "price": 87500,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-4-Sw-Cres-249-Jasper-FL-32052/466402302_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108406162",
-      "title": "210 S Palomino St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 98900,
-      "sourceUrl": "https://www.zillow.com/homedetails/210-S-Palomino-St-Clewiston-FL-33440/108406162_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-465209603",
-      "title": "Vacant Nw Blue Oak Ln, Jennings, FL 32053",
-      "county": "Hamilton",
-      "price": 21000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Nw-Blue-Oak-Ln-Jennings-FL-32053/465209603_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-445726833",
-      "title": "145-3086 Belle Of Myers Rd, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 429000,
-      "sourceUrl": "https://www.zillow.com/homedetails/145-3086-Belle-Of-Myers-Rd-Labelle-FL-33935/445726833_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-459713939",
-      "title": "141-3078 Belle Of Myers Rd, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 180000,
-      "sourceUrl": "https://www.zillow.com/homedetails/141-3078-Belle-Of-Myers-Rd-Labelle-FL-33935/459713939_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-455093719",
-      "title": "E Lincoln Ave, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 875000,
-      "sourceUrl": "https://www.zillow.com/homedetails/E-Lincoln-Ave-Labelle-FL-33935/455093719_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466596659",
-      "title": "8108 OLIVE COURT LOT 14, LABELLE, FL 33935",
-      "county": "Hendry",
-      "price": 52000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8108-Olive-Ct-LOT-14-Labelle-FL-33935/466596659_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-349468553",
-      "title": "280-3006 Riverboat Lndg, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 375000,
-      "sourceUrl": "https://www.zillow.com/homedetails/280-3006-Riverboat-Lndg-Labelle-FL-33935/349468553_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466437840",
-      "title": "1 Off 10th Ter Lot 6-7, Live Oak, FL 32060",
-      "county": "Hamilton",
-      "price": 6500,
-      "sourceUrl": "https://www.zillow.com/homedetails/1-Off-10th-Ter-LOT-6-7-Live-Oak-FL-32060/466437840_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-2080370347",
-      "title": "NW Red Oak Ter, Jennings, FL 32053",
-      "county": "Hamilton",
-      "price": 35500,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-Red-Oak-Ter-Jennings-FL-32053/2080370347_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-465028021",
-      "title": "SW CO RD 249 LOT 3, JASPER, FL 32052",
-      "county": "Hamilton",
-      "price": 255000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SW-County-Road-249-LOT-3-Jasper-FL-32052/465028021_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466521045",
-      "title": "18999 10TH TERRACE LOT 18, LIVE OAK, FL 32060",
-      "county": "Hamilton",
-      "price": 51999,
-      "sourceUrl": "https://www.zillow.com/homedetails/18999-10th-Ter-LOT-18-Live-Oak-FL-32060/466521045_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-455550614",
-      "title": "LOT 27 NE Madison Bluffs Way, Lee, FL 32059",
-      "county": "Hamilton",
-      "price": 40000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-27-NE-Madison-Bluffs-Way-Lee-FL-32059/455550614_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-2069709291",
-      "title": "16 Hand Cir, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 12500,
-      "sourceUrl": "https://www.zillow.com/homedetails/16-Hand-Cir-Wewahitchka-FL-32465/2069709291_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-264358146",
-      "title": "603 Wide Water Cir, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 52000,
-      "sourceUrl": "https://www.zillow.com/homedetails/603-Wide-Water-Cir-Wewahitchka-FL-32465/264358146_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466625233",
-      "title": "LOT 4 Knollwood St, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 15000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-4-Knollwood-St-Wewahitchka-FL-32465/466625233_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466674022",
-      "title": "23 Alexis Way, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 79995,
-      "sourceUrl": "https://www.zillow.com/homedetails/23-Alexis-Way-Wewahitchka-FL-32465/466674022_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466779975",
-      "title": "230 Firehouse Rd, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/230-Firehouse-Rd-Pt-Saint-Joe-FL-32456/466779975_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466569381",
-      "title": "PARCEL Adventure Ave #B, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 189900,
-      "sourceUrl": "https://www.zillow.com/homedetails/PARCEL-Adventure-Ave-B-Pt-Saint-Joe-FL-32456/466569381_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466555884",
-      "title": "PARCEL Adventure Ave #A, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 179900,
-      "sourceUrl": "https://www.zillow.com/homedetails/PARCEL-Adventure-Ave-A-Pt-Saint-Joe-FL-32456/466555884_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466682639",
-      "title": "2637 State Rte #30A, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 250000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2637-State-Rte-30A-Pt-Saint-Joe-FL-32456/466682639_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-456539029",
-      "title": "8135 Americus Ave, Port Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 250000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8135-Americus-Ave-Port-Saint-Joe-FL-32456/456539029_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-2069011728",
-      "title": "0000 NW 10th Ave, Bell, FL 32619",
-      "county": "Gilchrist",
-      "price": 65000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-10th-Ave-Bell-FL-32619/2069011728_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-465899518",
-      "title": "Tbd NE 44TH AVENUE LOT 4, HIGH SPRINGS, FL 32643",
-      "county": "Gilchrist",
-      "price": 900000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-44th-Ave-LOT-4-High-Springs-FL-32643/465899518_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-457579291",
-      "title": "6641 Farm Rd, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 168000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6641-Farm-Rd-Wewahitchka-FL-32465/457579291_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-103332285",
-      "title": "198 Colors Way, Port Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 189000,
-      "sourceUrl": "https://www.zillow.com/homedetails/198-Colors-Way-Port-Saint-Joe-FL-32456/103332285_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-2064485723",
-      "title": "LOT 16 Seven Springs Rd, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-16-Seven-Springs-Rd-Wewahitchka-FL-32465/2064485723_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-103406054",
-      "title": "165 Florida Ave, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 114500,
-      "sourceUrl": "https://www.zillow.com/homedetails/165-Florida-Ave-Wewahitchka-FL-32465/103406054_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-44775108",
-      "title": "7145 County Road 381, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 99900,
-      "sourceUrl": "https://www.zillow.com/homedetails/7145-County-Road-381-Wewahitchka-FL-32465/44775108_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-338843180",
-      "title": "3581 Frederick Ave, Bell, FL 32619",
-      "county": "Gilchrist",
-      "price": 31900,
-      "sourceUrl": "https://www.zillow.com/homedetails/3581-Frederick-Ave-Bell-FL-32619/338843180_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-338843179",
-      "title": "1147 Palmetto Street, Bell, FL 32619",
-      "county": "Gilchrist",
-      "price": 31900,
-      "sourceUrl": "https://www.zillow.com/homedetails/1147-Palmetto-St-Bell-FL-32619/338843179_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-465848496",
-      "title": "CANAL STREET LOT 5, FANNING SPRINGS, FL 32693",
-      "county": "Gilchrist",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Canal-St-LOT-5-Trenton-FL-32693/465848496_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-266662337",
-      "title": "256 Avenue C, Port Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 39900,
-      "sourceUrl": "https://www.zillow.com/homedetails/256-Avenue-C-Port-Saint-Joe-FL-32456/266662337_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-338843174",
-      "title": "3543 Durden Ave, Bell, FL 32619",
-      "county": "Gilchrist",
-      "price": 31900,
-      "sourceUrl": "https://www.zillow.com/homedetails/3543-Durden-Ave-Bell-FL-32619/338843174_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466091614",
-      "title": "9239 EMILY DRIVE LOT 130, FANNING SPRINGS, FL 32693",
-      "county": "Gilchrist",
-      "price": 49900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9239-Emily-Dr-LOT-130-Trenton-FL-32693/466091614_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-103224041",
-      "title": "223 Driftwood Ave, Port Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 185000,
-      "sourceUrl": "https://www.zillow.com/homedetails/223-Driftwood-Ave-Port-Saint-Joe-FL-32456/103224041_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-103352997",
-      "title": "Riverside Cir, Wewahitchka, FL 32465",
-      "county": "Gulf",
-      "price": 92500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Riverside-Cir-Wewahitchka-FL-32465/103352997_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466532612",
-      "title": "29 Gulf Coast Cir, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 82500,
-      "sourceUrl": "https://www.zillow.com/homedetails/29-Gulf-Coast-Cir-Pt-Saint-Joe-FL-32456/466532612_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-453101372",
-      "title": "317 Williams Ave, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 169900,
-      "sourceUrl": "https://www.zillow.com/homedetails/317-Williams-Ave-Pt-Saint-Joe-FL-32456/453101372_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-466653773",
-      "title": "2634 Indian Pass Rd, Pt Saint Joe, FL 32456",
-      "county": "Gulf",
-      "price": 695000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2634-Indian-Pass-Rd-Pt-Saint-Joe-FL-32456/466653773_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-17T17:14:45.646Z"
-    },
-    {
-      "id": "zillow-2059842157",
-      "title": "1960 RIVER ROAD, STEINHATCHEE, FL 32359",
-      "county": "Dixie",
-      "price": 55999,
-      "sourceUrl": "https://www.zillow.com/homedetails/1960-River-Rd-NE-Steinhatchee-FL-32359/2059842157_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-15T08:45:05.127Z"
     }
   ]
 }
