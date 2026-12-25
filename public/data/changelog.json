@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-25T17:49:55.509Z",
+      "provider": "openwebninja",
+      "total": 1382,
+      "included": 1099,
+      "excluded": 283,
+      "rvLots": 0,
+      "rawLand": 1382,
+      "added": 37,
+      "removed": 36,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-24T17:48:37.828Z",
       "provider": "openwebninja",
       "total": 1381,
@@ -362,6 +374,330 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-466862668",
+      "title": "0 County Road 349 Lot 30, O'Brien, FL 32071",
+      "county": "Suwannee",
+      "price": 19999,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-County-Road-349-LOT-30-O'Brien-FL-32071/466862668_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-2067231033",
+      "title": "49th Rd, O'Brien, FL 32071",
+      "county": "Suwannee",
+      "price": 180000,
+      "sourceUrl": "https://www.zillow.com/homedetails/49th-Rd-O'Brien-FL-32071/2067231033_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466590400",
+      "title": "216th Ter, O'Brien, FL 32071",
+      "county": "Suwannee",
+      "price": 62500,
+      "sourceUrl": "https://www.zillow.com/homedetails/216th-Ter-O'Brien-FL-32071/466590400_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-465576407",
+      "title": "22021 109th DR, OBRIEN FL 32071, O'Brien, FL 32071",
+      "county": "Suwannee",
+      "price": 54000,
+      "sourceUrl": "https://www.zillow.com/homedetails/22021-109th-Dr-O'Brien-FL-32071/465576407_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466463886",
+      "title": "141st Rd, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 112500,
+      "sourceUrl": "https://www.zillow.com/homedetails/141st-Rd-Live-Oak-FL-32060/466463886_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466520318",
+      "title": "0 129th Rd Lot 6, Mc Alpin, FL 32062",
+      "county": "Suwannee",
+      "price": 210000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-129th-Rd-LOT-6-Mc-Alpin-FL-32062/466520318_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466550690",
+      "title": "10331 142nd St, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 199900,
+      "sourceUrl": "https://www.zillow.com/homedetails/10331-142nd-St-Live-Oak-FL-32060/466550690_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466388242",
+      "title": "Tbd River Run Rd, Branford, FL 32008",
+      "county": "Suwannee",
+      "price": 26000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Tbd-River-Run-Rd-Branford-FL-32008/466388242_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-2105598071",
+      "title": "0 River Run Rd, Branford, FL 32008",
+      "county": "Suwannee",
+      "price": 27000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-River-Run-Rd-Branford-FL-32008/2105598071_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466481667",
+      "title": "0 Us Highway 27 SW #&-129, Branford, FL 32008",
+      "county": "Suwannee",
+      "price": 348000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Us-Highway-27-SW-129-Branford-FL-32008/466481667_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466330747",
+      "title": "Tbd 14th Path, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 22500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Tbd-14th-Path-Live-Oak-FL-32060/466330747_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466330438",
+      "title": "128th St, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 899000,
+      "sourceUrl": "https://www.zillow.com/homedetails/128th-St-Live-Oak-FL-32060/466330438_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466520316",
+      "title": "0 129th Rd Lot 5, Mc Alpin, FL 32062",
+      "county": "Suwannee",
+      "price": 245000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-129th-Rd-LOT-5-Mc-Alpin-FL-32062/466520316_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-439816506",
+      "title": "0 14th Trak Lot 51, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 6250,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-14th-Trak-LOT-51-Live-Oak-FL-32060/439816506_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-2065539817",
+      "title": "0 14th Trak, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-14th-Trak-Live-Oak-FL-32060/2065539817_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-2069953988",
+      "title": "167 Road, Live Oak, FL 32060",
+      "county": "Suwannee",
+      "price": 85000,
+      "sourceUrl": "https://www.zillow.com/homedetails/167-Road-Live-Oak-FL-32060/2069953988_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466205098",
+      "title": "COUNTY ROAD 426A LOT 8, LAKE PANASOFFKEE, FL 33538",
+      "county": "Sumter",
+      "price": 15000,
+      "sourceUrl": "https://www.zillow.com/homedetails/County-Road-426a-LOT-8-Lake-Panasoffkee-FL-33538/466205098_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-465759823",
+      "title": "COUNTY ROAD 426E LOT 34, LAKE PANASOFFKEE, FL 33538",
+      "county": "Sumter",
+      "price": 11770,
+      "sourceUrl": "https://www.zillow.com/homedetails/County-Road-426e-LOT-34-Lake-Panasoffkee-FL-33538/465759823_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466297354",
+      "title": "3711 CR 230B LOT 1-8, WILDWOOD, FL 34785",
+      "county": "Sumter",
+      "price": 57000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3711-County-Road-230b-LOT-4-6-Wildwood-FL-34785/466297354_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466148359",
+      "title": "4854 SW 123RD ROAD LOT 30, WEBSTER, FL 33597",
+      "county": "Sumter",
+      "price": 59900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4854-SW-123rd-Rd-LOT-30-Webster-FL-33597/466148359_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466483781",
+      "title": "28413 29th Loop, Branford, FL 32008",
+      "county": "Suwannee",
+      "price": 109000,
+      "sourceUrl": "https://www.zillow.com/homedetails/28413-29th-Loop-Branford-FL-32008/466483781_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-66736091",
+      "title": "SE Boundary Bend Trl, Lee, FL 32059",
+      "county": "Suwannee",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SE-Boundary-Bend-Trl-Lee-FL-32059/66736091_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466401930",
+      "title": "136 County Rd SE, White Springs, FL 32096",
+      "county": "Suwannee",
+      "price": 850000,
+      "sourceUrl": "https://www.zillow.com/homedetails/136-County-Rd-SE-White-Springs-FL-32096/466401930_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-465977264",
+      "title": "231 County Rd, Wildwood, FL 34785",
+      "county": "Sumter",
+      "price": 1000000,
+      "sourceUrl": "https://www.zillow.com/homedetails/231-County-Rd-Wildwood-FL-34785/465977264_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-2053340002",
+      "title": "5198 OXFORD COURT LOT 27, WILDWOOD, FL 34785",
+      "county": "Sumter",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5198-Oxford-Ct-27-Wildwood-FL-34785/2053340002_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-52952400",
+      "title": "6605 SE 55TH AVENUE, CENTER HILL, FL 33514",
+      "county": "Sumter",
+      "price": 200000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6605-SE-55th-Ave-Center-Hill-FL-33514/52952400_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466559660",
+      "title": "Tbd lot 140 & 170, Bushnell, FL 33513",
+      "county": "Sumter",
+      "price": 64900,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-140-170-140-Bushnell-FL-33513/466559660_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466491703",
+      "title": "tbd LOT 140 & 170 LOT 1, BUSHNELL, FL 33513",
+      "county": "Sumter",
+      "price": 64900,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-140-170-LOT-1-Bushnell-FL-33513/466491703_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466186896",
+      "title": "CR 575, BUSHNELL, FL 33513",
+      "county": "Sumter",
+      "price": 349000,
+      "sourceUrl": "https://www.zillow.com/homedetails/575-Cr-Bushnell-FL-33513/466186896_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466185443",
+      "title": "CR 575, BUSHNELL, FL 33513",
+      "county": "Sumter",
+      "price": 359000,
+      "sourceUrl": "https://www.zillow.com/homedetails/575-Cr-Bushnell-FL-33513/466185443_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466126002",
+      "title": "1177 NW 102ND BOULEVARD #Option 1, WILDWOOD, FL 34785",
+      "county": "Sumter",
+      "price": 848000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1177-NW-102nd-Blvd-1-Wildwood-FL-34785/466126002_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466519595",
+      "title": "1386 S US 301 LOT 22, SUMTERVILLE, FL 33585",
+      "county": "Sumter",
+      "price": 745000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1386-S-Us-Highway-301-LOT-22-Sumterville-FL-33585/466519595_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-52951295",
+      "title": "311 W DADE AVENUE, BUSHNELL, FL 33513",
+      "county": "Sumter",
+      "price": 200000,
+      "sourceUrl": "https://www.zillow.com/homedetails/311-W-Dade-Ave-Bushnell-FL-33513/52951295_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-466082298",
+      "title": "4692 SE 94TH AVENUE LOT 323, WEBSTER, FL 33597",
+      "county": "Sumter",
+      "price": 209900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4692-SE-94th-Ave-LOT-323-Webster-FL-33597/466082298_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-465992971",
+      "title": "30 C CR-48 LOT 10, BUSHNELL, FL 33513",
+      "county": "Sumter",
+      "price": 910000,
+      "sourceUrl": "https://www.zillow.com/homedetails/30-C-Cr-10-LOT-48-Bushnell-FL-33513/465992971_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
+    {
+      "id": "zillow-465717256",
+      "title": "9581 SE 49TH TERRACE LOT 254, WEBSTER, FL 33597",
+      "county": "Sumter",
+      "price": 214900,
+      "sourceUrl": "https://www.zillow.com/homedetails/9581-SE-49th-Ter-LOT-254-Webster-FL-33597/465717256_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-25T17:49:55.509Z"
+    },
     {
       "id": "zillow-466613484",
       "title": "3 W Gardner St, Milton, FL 32583",
@@ -2737,330 +3073,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/Bay-Berry-Ln-Westville-FL-32464/465460646_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-341976328",
-      "title": "TRACT 6317 N Harris Stevenson Rd, Bonifay, FL 32425",
-      "county": "Holmes",
-      "price": 194900,
-      "sourceUrl": "https://www.zillow.com/homedetails/TRACT-6317-N-Harris-Stevenson-Rd-Bonifay-FL-32425/341976328_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-2108021557",
-      "title": "Sumac Rd, Westville, FL 32464",
-      "county": "Holmes",
-      "price": 25000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Sumac-Rd-Westville-FL-32464/2108021557_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-441398406",
-      "title": "4745 MAJESTIC HILLS LOOP LOT 12, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4745-Majestic-Hills-Loop-12-Brooksville-FL-34601/441398406_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-441213645",
-      "title": "4765 MAJESTIC HILLS LOOP LOT 11, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4765-Majestic-Hills-Loop-11-Brooksville-FL-34601/441213645_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466783218",
-      "title": "4570 HICKORY OAK DRIVE LOT 49, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 119900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4570-Hickory-Oak-Dr-LOT-49-Brooksville-FL-34601/466783218_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-448841037",
-      "title": "6055 SUMMIT VIEW DRIVE LOT 32, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6055-Summit-View-Dr-32-Brooksville-FL-34601/448841037_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466701670",
-      "title": "SHOAL LINE BOULEVARD, SPRING HILL, FL 34607",
-      "county": "Hernando",
-      "price": 300000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Shoal-Line-Blvd-Spring-Hill-FL-34607/466701670_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-448842567",
-      "title": "5545 SUMMIT VIEW DRIVE LOT 1, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5545-Summit-View-Dr-1-Brooksville-FL-34601/448842567_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-333545674",
-      "title": "1986 Edelstein Ln, Westville, FL 32464",
-      "county": "Holmes",
-      "price": 175000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1986-Edelstein-Ln-Westville-FL-32464/333545674_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-108409049",
-      "title": "208 Lynbrook Loop, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 17000,
-      "sourceUrl": "https://www.zillow.com/homedetails/208-Lynbrook-Loop-Labelle-FL-33935/108409049_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108431405",
-      "title": "9009 S Indio Cir, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 22000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9009-S-Indio-Cir-Labelle-FL-33935/108431405_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108403327",
-      "title": "145 S Coral St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 57900,
-      "sourceUrl": "https://www.zillow.com/homedetails/145-S-Coral-St-Clewiston-FL-33440/108403327_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108431038",
-      "title": "8029 Windswept Cir, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 23500,
-      "sourceUrl": "https://www.zillow.com/homedetails/8029-Windswept-Cir-Labelle-FL-33935/108431038_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108408277",
-      "title": "5017 Early Ln, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 23900,
-      "sourceUrl": "https://www.zillow.com/homedetails/5017-Early-Ln-Labelle-FL-33935/108408277_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108453001",
-      "title": "624 Avenida Del Sur, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 49900,
-      "sourceUrl": "https://www.zillow.com/homedetails/624-Avenida-Del-Sur-Clewiston-FL-33440/108453001_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108425598",
-      "title": "5014 GUNN Place, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5014-Gunn-Pl-Labelle-FL-33935/108425598_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108417624",
-      "title": "8067 Sherwood Cir, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 25000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8067-Sherwood-Cir-Labelle-FL-33935/108417624_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-454482474",
-      "title": "4056 County Road 78, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 250000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4056-County-Road-78-Labelle-FL-33935/454482474_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108457924",
-      "title": "725 S Romero St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 60000,
-      "sourceUrl": "https://www.zillow.com/homedetails/725-S-Romero-St-Clewiston-FL-33440/108457924_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108452153",
-      "title": "9075 Bamboo Cir, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 25000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9075-Bamboo-Cir-Labelle-FL-33935/108452153_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108458986",
-      "title": "506 AVENIDA DEL SUR, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/506-Avenida-Del-Sur-Clewiston-FL-33440/108458986_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108431133",
-      "title": "455 N Mayoral St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 69000,
-      "sourceUrl": "https://www.zillow.com/homedetails/455-N-Mayoral-St-Clewiston-FL-33440/108431133_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-52266167",
-      "title": "1555 EVANS ROAD, LABELLE, FL 33935",
-      "county": "Hendry",
-      "price": 400000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1555-Evans-Rd-Labelle-FL-33935/52266167_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-444869978",
-      "title": "0 E State Route 80, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 599000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-E-State-Route-80-Labelle-FL-33935/444869978_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-2075210367",
-      "title": "273-3036 Gray Eagle Pkwy, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 165000,
-      "sourceUrl": "https://www.zillow.com/homedetails/273-3036-Gray-Eagle-Pkwy-Labelle-FL-33935/2075210367_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-455094334",
-      "title": "127-3044 Belle Of Myers Rd, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 140000,
-      "sourceUrl": "https://www.zillow.com/homedetails/127-3044-Belle-Of-Myers-Rd-Labelle-FL-33935/455094334_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466667887",
-      "title": "Address Not Assigned, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 16000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Address-Not-Assigned-Labelle-FL-33935/466667887_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466667240",
-      "title": "Address Not Assigned, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 16000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Address-Not-Assigned-Labelle-FL-33935/466667240_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108425684",
-      "title": "660 S Datil St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 41999,
-      "sourceUrl": "https://www.zillow.com/homedetails/660-S-Datil-St-Clewiston-FL-33440/108425684_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-460050593",
-      "title": "86-3007 Cupola Ln S, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 250000,
-      "sourceUrl": "https://www.zillow.com/homedetails/86-3007-Cupola-Ln-S-Labelle-FL-33935/460050593_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108417548",
-      "title": "845 N Nogal St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 44950,
-      "sourceUrl": "https://www.zillow.com/homedetails/845-N-Nogal-St-Clewiston-FL-33440/108417548_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-466664339",
-      "title": "E State Route 80, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 599000,
-      "sourceUrl": "https://www.zillow.com/homedetails/E-State-Route-80-Labelle-FL-33935/466664339_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108454588",
-      "title": "318 Avenida Del Sur, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 54950,
-      "sourceUrl": "https://www.zillow.com/homedetails/318-Avenida-Del-Sur-Clewiston-FL-33440/108454588_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108443609",
-      "title": "584 Camino Real Blvd, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/584-Camino-Real-Blvd-Clewiston-FL-33440/108443609_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-2067930275",
-      "title": "6001 6th Rd, Labelle, FL 33935",
-      "county": "Hendry",
-      "price": 464999,
-      "sourceUrl": "https://www.zillow.com/homedetails/6001-6th-Rd-Labelle-FL-33935/2067930275_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
-    },
-    {
-      "id": "zillow-108447740",
-      "title": "725 N Mayoral St, Clewiston, FL 33440",
-      "county": "Hendry",
-      "price": 68000,
-      "sourceUrl": "https://www.zillow.com/homedetails/725-N-Mayoral-St-Clewiston-FL-33440/108447740_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-18T16:49:29.328Z"
     }
   ]
 }
