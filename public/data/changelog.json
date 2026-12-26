@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-26T16:53:24.279Z",
+      "provider": "openwebninja",
+      "total": 1390,
+      "included": 1108,
+      "excluded": 282,
+      "rvLots": 0,
+      "rawLand": 1390,
+      "added": 27,
+      "removed": 19,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-25T17:49:55.509Z",
       "provider": "openwebninja",
       "total": 1382,
@@ -374,6 +386,177 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-466230574",
+      "title": "Blue Crab Dr, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Blue-Crab-Dr-Perry-FL-32348/466230574_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466288054",
+      "title": "3052-3098 Henry Gibson Rd, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 70000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3052-3098-Henry-Gibson-Rd-Perry-FL-32348/466288054_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-47923102",
+      "title": "1127 NE Berkley Rd, Steinhatchee, FL 32359",
+      "county": "Taylor",
+      "price": 155000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1127-Berkley-Rd-NE-Steinhatchee-FL-32359/47923102_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-2069799522",
+      "title": "Vacant Circle Block Loop, Greenville, FL 32331",
+      "county": "Taylor",
+      "price": 75500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Circle-Block-Loop-Greenville-FL-32331/2069799522_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-2077645237",
+      "title": "0 Bambi CT, Keaton Beach, FL 32348",
+      "county": "Taylor",
+      "price": 68000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Bambi-Ct-Perry-FL-32348/2077645237_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-87676458",
+      "title": "15658 Pompano Pl, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/15658-Pompano-Pl-Perry-FL-32348/87676458_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-441354038",
+      "title": "915 SE Lundy Ln, Steinhatchee, FL 32359",
+      "county": "Taylor",
+      "price": 390000,
+      "sourceUrl": "https://www.zillow.com/homedetails/915-Lundy-Ln-SE-Steinhatchee-FL-32359/441354038_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466070620",
+      "title": "308 2nd St W #0, Steinhatchee, FL 32359",
+      "county": "Taylor",
+      "price": 269000,
+      "sourceUrl": "https://www.zillow.com/homedetails/308-2nd-St-W-0-Steinhatchee-FL-32359/466070620_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466191707",
+      "title": "15610 NW Snapper St, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 98000,
+      "sourceUrl": "https://www.zillow.com/homedetails/15610-NW-Snapper-St-Perry-FL-32348/466191707_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466242224",
+      "title": "Fourth St, Steinhatchee, FL 32359",
+      "county": "Taylor",
+      "price": 4500000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4th-St-W-Steinhatchee-FL-32359/466242224_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466047634",
+      "title": "21809 W Us Highway 98, Lamont, FL 32336",
+      "county": "Taylor",
+      "price": 149000,
+      "sourceUrl": "https://www.zillow.com/homedetails/21809-W-Us-Highway-98-Lamont-FL-32336/466047634_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-47918978",
+      "title": "98 Kingfisher Rd, Taylor, FL 32348",
+      "county": "Taylor",
+      "price": 495000,
+      "sourceUrl": "https://www.zillow.com/homedetails/98-Kingfisher-Rd-Taylor-FL-32348/47918978_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-47923285",
+      "title": "1409 Quail St E, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 9999,
+      "sourceUrl": "https://www.zillow.com/homedetails/1409-Quail-St-E-Perry-FL-32348/47923285_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-2093083412",
+      "title": "801 Wilson St #0, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 19999,
+      "sourceUrl": "https://www.zillow.com/homedetails/801-Wilson-St-0-Perry-FL-32348/2093083412_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-126040900",
+      "title": "CR-241, LAKE BUTLER, FL 32054",
+      "county": "Union",
+      "price": 69900,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-County-Road-241-Lake-Butler-FL-32054/126040900_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466256359",
+      "title": "0 NE Winslow St, Steinhatchee, FL 32359",
+      "county": "Taylor",
+      "price": 110000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-Winslow-St-Steinhatchee-FL-32359/466256359_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-2066426110",
+      "title": "0 Holly Rd, Perry, FL 32347",
+      "county": "Taylor",
+      "price": 321034,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Holly-Rd-Perry-FL-32347/2066426110_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-466167501",
+      "title": "Rock Island Rd, Perry, FL 32348",
+      "county": "Taylor",
+      "price": 189900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Rock-Island-Rd-Perry-FL-32348/466167501_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
+    {
+      "id": "zillow-463273056",
+      "title": "37th NE, Raiford, FL 32083",
+      "county": "Union",
+      "price": 189000,
+      "sourceUrl": "https://www.zillow.com/homedetails/37th-NE-Raiford-FL-32083/463273056_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-26T16:53:24.279Z"
+    },
     {
       "id": "zillow-466862668",
       "title": "0 County Road 349 Lot 30, O'Brien, FL 32071",
@@ -2900,177 +3083,6 @@
       "county": "Hernando",
       "price": 45900,
       "sourceUrl": "https://www.zillow.com/homedetails/33193-Easter-Dr-LOT-5-Webster-FL-33597/457730135_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-103413144",
-      "title": "6159 Mariner Blvd, Spring Hill, FL 34609",
-      "county": "Hernando",
-      "price": 40000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6159-Mariner-Blvd-Spring-Hill-FL-34609/103413144_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466829849",
-      "title": "4018 Amberjack Dr., Hernando Beach, FL 34606",
-      "county": "Hernando",
-      "price": 69900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4018-Amberjack-Dr-Spring-Hill-FL-34607/466829849_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466828351",
-      "title": "0 BARNEVELDE ROAD LOT 51, WEEKI WACHEE, FL 34614",
-      "county": "Hernando",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Barnevelde-Rd-LOT-51-Brooksville-FL-34614/466828351_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466758444",
-      "title": "9332 PORTO BELLO AVENUE LOT 6, WEBSTER, FL 33597",
-      "county": "Hernando",
-      "price": 25900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9332-Porto-Bello-Ave-LOT-6-Webster-FL-33597/466758444_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466758417",
-      "title": "9332 Porto Bello Ave, Webster, FL 33597",
-      "county": "Hernando",
-      "price": 25900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9332-Porto-Bello-Ave-Webster-FL-33597/466758417_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-352413829",
-      "title": "34184 RIDGE MANOR BLVD LOT 2, DADE CITY, FL 33523",
-      "county": "Hernando",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/34184-Ridge-Manor-Blvd-2-Dade-City-FL-33523/352413829_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-103213890",
-      "title": "EHRENWALD DRIVE, WEEKI WACHEE, FL 34613",
-      "county": "Hernando",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Ehrenwald-Dr-Weeki-Wachee-FL-34613/103213890_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-103248872",
-      "title": "WISCON ROAD, BROOKSVILLE, FL 34601",
-      "county": "Hernando",
-      "price": 129900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Wiscon-Rd-Brooksville-FL-34601/103248872_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-458861904",
-      "title": "14094 DELSILVER DRIVE LOT 19, BROOKSVILLE, FL 34613",
-      "county": "Hernando",
-      "price": 23000,
-      "sourceUrl": "https://www.zillow.com/homedetails/14094-Delsilver-Dr-LOT-19-Brooksville-FL-34613/458861904_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466758514",
-      "title": "13446 NEVILLE DRIVE LOT 41, BROOKSVILLE, FL 34609",
-      "county": "Hernando",
-      "price": 58000,
-      "sourceUrl": "https://www.zillow.com/homedetails/13446-Neville-Dr-LOT-41-Spring-Hill-FL-34609/466758514_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466699824",
-      "title": "PINEHURST DRIVE LOT 13, SPRING HILL, FL 34606",
-      "county": "Hernando",
-      "price": 89000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Pinehurst-Dr-LOT-13-Spring-Hill-FL-34606/466699824_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-442862670",
-      "title": "0 Thrush Ave, Brooksville, FL 34602",
-      "county": "Hernando",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Thrush-Ave-Brooksville-FL-34602/442862670_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-2075424477",
-      "title": "19037 Parakeet RD, BROOKSVILLE FL 34614, Brooksville, FL 34614",
-      "county": "Hernando",
-      "price": 54900,
-      "sourceUrl": "https://www.zillow.com/homedetails/19037-Parakeet-Rd-Brooksville-FL-34614/2075424477_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466720785",
-      "title": "9431 COUGAR DRIVE LOT 14, WEEKI WACHEE, FL 34613",
-      "county": "Hernando",
-      "price": 59900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9431-Cougar-Dr-LOT-14-Brooksville-FL-34613/466720785_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466816049",
-      "title": "DARBERG DR LOT 30, SPRING HILL, FL 34610",
-      "county": "Hernando",
-      "price": 80000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Darberg-Dr-LOT-30-Spring-Hill-FL-34610/466816049_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466784627",
-      "title": "0 EHRENWALD DRIVE LOT 1, WEEKI WACHEE, FL 34613",
-      "county": "Hernando",
-      "price": 170000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Ehrenwald-Dr-LOT-1-Brooksville-FL-34613/466784627_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466824951",
-      "title": "3222 Sea Grape Dr, Spring Hill, FL 34607",
-      "county": "Hernando",
-      "price": 90000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3222-Sea-Grape-Dr-Spring-Hill-FL-34607/466824951_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-402610234",
-      "title": "0 Beall Packing Rd, Bonifay, FL 32425",
-      "county": "Holmes",
-      "price": 90000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Beall-Packing-Rd-Bonifay-FL-32425/402610234_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-465460646",
-      "title": "Bay Berry Ln, Westville, FL 32464",
-      "county": "Holmes",
-      "price": 29000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Bay-Berry-Ln-Westville-FL-32464/465460646_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-19T15:56:54.729Z"
     }
