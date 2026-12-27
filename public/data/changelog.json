@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-27T17:25:47.692Z",
+      "provider": "openwebninja",
+      "total": 1471,
+      "included": 1177,
+      "excluded": 294,
+      "rvLots": 0,
+      "rawLand": 1471,
+      "added": 82,
+      "removed": 1,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-26T16:53:24.279Z",
       "provider": "openwebninja",
       "total": 1390,
@@ -386,6 +398,15 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-466902363",
+      "title": "696 Bald Point Rd #1, Panacea, FL 32346",
+      "county": "Wakulla",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/696-Bald-Point-Rd-1-Panacea-FL-32346/466902363_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-27T17:25:47.692Z"
+    },
     {
       "id": "zillow-466230574",
       "title": "Blue Crab Dr, Perry, FL 32348",
@@ -3074,15 +3095,6 @@
       "county": "Hernando",
       "price": 35000,
       "sourceUrl": "https://www.zillow.com/homedetails/18308-Parakeet-Rd-LOT-32-Brooksville-FL-34614/460611247_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-457730135",
-      "title": "33193 EASTER DRIVE LOT 5, WEBSTER, FL 33597",
-      "county": "Hernando",
-      "price": 45900,
-      "sourceUrl": "https://www.zillow.com/homedetails/33193-Easter-Dr-LOT-5-Webster-FL-33597/457730135_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-19T15:56:54.729Z"
     }
