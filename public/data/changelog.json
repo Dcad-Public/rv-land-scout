@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-28T21:33:40.209Z",
+      "provider": "openwebninja",
+      "total": 1471,
+      "included": 1174,
+      "excluded": 297,
+      "rvLots": 0,
+      "rawLand": 1471,
+      "added": 81,
+      "removed": 81,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-27T17:25:47.692Z",
       "provider": "openwebninja",
       "total": 1471,
@@ -398,6 +410,735 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-466874619",
+      "title": "6 Canterbury, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 4995,
+      "sourceUrl": "https://www.zillow.com/homedetails/6-Canterbury-Chipley-FL-32428/466874619_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-48102108",
+      "title": "4703 Live Oak Landing Rd, Vernon, FL 32462",
+      "county": "Washington",
+      "price": 125000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4703-Live-Oak-Landing-Rd-Vernon-FL-32462/48102108_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466949186",
+      "title": "36 Malaluka Ct, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/36-Malaluka-Ct-Chipley-FL-32428/466949186_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466764215",
+      "title": "0 Parkview Dr Lot 22, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Parkview-Dr-LOT-22-Chipley-FL-32428/466764215_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466974340",
+      "title": "3-765 Hobnob Ave, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-765-Hobnob-Ave-Chipley-FL-32428/466974340_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2078810910",
+      "title": "LOT 27 Normandy Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-27-Normandy-Dr-Chipley-FL-32428/2078810910_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2066962807",
+      "title": "LOT 20 Pinellas Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 14999,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-20-Pinellas-Dr-Chipley-FL-32428/2066962807_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-48100371",
+      "title": "3995 Oak Hill Rd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 12500,
+      "sourceUrl": "https://www.zillow.com/homedetails/3995-Oak-Hill-Rd-Chipley-FL-32428/48100371_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466821997",
+      "title": "13 Independence Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/13-Independence-Dr-Chipley-FL-32428/466821997_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466976934",
+      "title": "8 Washington Blvd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 9500,
+      "sourceUrl": "https://www.zillow.com/homedetails/8-Washington-Blvd-Chipley-FL-32428/466976934_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466974045",
+      "title": "LOT 10 Two Shepherd St, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-10-Two-Shepherd-St-Chipley-FL-32428/466974045_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466972534",
+      "title": "LOT 16 Eleven Byrd Blvd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-16-Eleven-Byrd-Blvd-Chipley-FL-32428/466972534_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466949308",
+      "title": "5 Fairchild Ct, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/5-Fairchild-Ct-Chipley-FL-32428/466949308_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466949263",
+      "title": "LOT 9 Leeward Pl, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-9-Leeward-Pl-Chipley-FL-32428/466949263_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466948704",
+      "title": "Lots 8 Newmoon Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Lots-8-Newmoon-Dr-Chipley-FL-32428/466948704_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466840726",
+      "title": "Oak Hill Rd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 12500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Oak-Hill-Rd-Chipley-FL-32428/466840726_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466919395",
+      "title": "3827 Highway 77, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 119900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3827-Highway-77-Chipley-FL-32428/466919395_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466978161",
+      "title": "8 Dormer Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 12500,
+      "sourceUrl": "https://www.zillow.com/homedetails/8-Dormer-Dr-Chipley-FL-32428/466978161_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466916639",
+      "title": "11 Douglas Ferry Rd, Bonifay, FL 32425",
+      "county": "Washington",
+      "price": 134900,
+      "sourceUrl": "https://www.zillow.com/homedetails/11-Douglas-Ferry-Rd-Bonifay-FL-32425/466916639_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-425886173",
+      "title": "9 Omega St, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 19500,
+      "sourceUrl": "https://www.zillow.com/homedetails/9-Omega-St-Chipley-FL-32428/425886173_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2061456210",
+      "title": "LOT 14 Oak Hill Rd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 16900,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-14-Oak-Hill-Rd-Chipley-FL-32428/2061456210_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466840194",
+      "title": "13 Oak Hill Rd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 16900,
+      "sourceUrl": "https://www.zillow.com/homedetails/13-Oak-Hill-Rd-Chipley-FL-32428/466840194_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2064488898",
+      "title": "LOT 19 Gemini Cir, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 11950,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-19-Gemini-Cir-Chipley-FL-32428/2064488898_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466948568",
+      "title": "105 E Mile Marker N #I-10, Caryville, FL 32427",
+      "county": "Washington",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/105-E-Mile-Marker-N-I-10-Caryville-FL-32427/466948568_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2064971716",
+      "title": "0 Preakness Pl, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 79500,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Preakness-Pl-Chipley-FL-32428/2064971716_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466837680",
+      "title": "LOT 7 Statler Ave, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 13000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-7-Statler-Ave-Chipley-FL-32428/466837680_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466977139",
+      "title": "7 Dormer Dr, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 12500,
+      "sourceUrl": "https://www.zillow.com/homedetails/7-Dormer-Dr-Chipley-FL-32428/466977139_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466829206",
+      "title": "Lot 28 COUNTRY CLUB BOULEVARD LOT 28, CHIPLEY, FL 32428",
+      "county": "Washington",
+      "price": 14500,
+      "sourceUrl": "https://www.zillow.com/homedetails/28-Country-Rd-Chipley-FL-32428/466829206_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-103519959",
+      "title": "Foxworth Rd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 80000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Foxworth-Rd-Chipley-FL-32428/103519959_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466873335",
+      "title": "3 Douglas Ferry Rd, Bonifay, FL 32425",
+      "county": "Washington",
+      "price": 99700,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-Douglas-Ferry-Rd-Bonifay-FL-32425/466873335_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466871550",
+      "title": "4 Douglas Ferry Rd, Bonifay, FL 32425",
+      "county": "Washington",
+      "price": 98600,
+      "sourceUrl": "https://www.zillow.com/homedetails/4-Douglas-Ferry-Rd-Bonifay-FL-32425/466871550_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-452129311",
+      "title": "18 Fusion Cir, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 9500,
+      "sourceUrl": "https://www.zillow.com/homedetails/18-Fusion-Cir-Chipley-FL-32428/452129311_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-462481294",
+      "title": "LOT 10 Janet Cir, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 18900,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-10-Janet-Cir-Chipley-FL-32428/462481294_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466979095",
+      "title": "22 Washington Blvd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/22-Washington-Blvd-Chipley-FL-32428/466979095_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466976841",
+      "title": "25 Lily St, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 17500,
+      "sourceUrl": "https://www.zillow.com/homedetails/25-Lily-St-Chipley-FL-32428/466976841_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-446173246",
+      "title": "0 Eva Pl, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Eva-Pl-Chipley-FL-32428/446173246_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-87673867",
+      "title": "4943 Trout Trl, Vernon, FL 32462",
+      "county": "Washington",
+      "price": 115000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4943-Trout-Trl-Vernon-FL-32462/87673867_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466870872",
+      "title": "15 Douglas Ferry Rd, Bonifay, FL 32425",
+      "county": "Washington",
+      "price": 86500,
+      "sourceUrl": "https://www.zillow.com/homedetails/15-Douglas-Ferry-Rd-Bonifay-FL-32425/466870872_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466823147",
+      "title": "0 Jenkins Cemetery Dr, Vernon, FL 32462",
+      "county": "Washington",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Jenkins-Cemetery-Dr-Vernon-FL-32462/466823147_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2073558540",
+      "title": "LOT 21 Washington Blvd, Chipley, FL 32428",
+      "county": "Washington",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-21-Washington-Blvd-Chipley-FL-32428/2073558540_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466882596",
+      "title": "740 SUNNILAND DRIVE LOT 12, SEBRING, FL 33870",
+      "county": "Highlands",
+      "price": 449000,
+      "sourceUrl": "https://www.zillow.com/homedetails/740-Sunniland-Dr-LOT-12-Sebring-FL-33870/466882596_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-92188063",
+      "title": "740 Sunniland Dr, Sebring, FL 33870",
+      "county": "Highlands",
+      "price": 449000,
+      "sourceUrl": "https://www.zillow.com/homedetails/740-Sunniland-Dr-Sebring-FL-33870/92188063_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45211035",
+      "title": "2314 Jackson Dr, Sebring, FL 33870",
+      "county": "Highlands",
+      "price": 75000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2314-Jackson-Dr-Sebring-FL-33870/45211035_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-440706146",
+      "title": "0 Moss Hill Rd, Vernon, FL 32462",
+      "county": "Washington",
+      "price": 389282,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Moss-Hill-Rd-Vernon-FL-32462/440706146_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45183385",
+      "title": "398 Blue Horizon Dr, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 5900,
+      "sourceUrl": "https://www.zillow.com/homedetails/398-Blue-Horizon-Dr-Lake-Placid-FL-33852/45183385_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466961990",
+      "title": "10748 SHANKHILL ROAD LOT 6, SEBRING, FL 33875",
+      "county": "Highlands",
+      "price": 9000,
+      "sourceUrl": "https://www.zillow.com/homedetails/10748-Shankhill-Rd-LOT-6-Sebring-FL-33875/466961990_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45133262",
+      "title": "2762 W Metuchen Rd, Avon Park, FL 33825",
+      "county": "Highlands",
+      "price": 18900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2762-W-Metuchen-Rd-Avon-Park-FL-33825/45133262_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-108424239",
+      "title": "109 Elba Dr NE, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 29900,
+      "sourceUrl": "https://www.zillow.com/homedetails/109-Elba-Dr-NE-Lake-Placid-FL-33852/108424239_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466966355",
+      "title": "3511 FOX SPARROW AVENUE LOT 19, LAKE PLACID, FL 33852",
+      "county": "Highlands",
+      "price": 11000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3511-Fox-Sparrow-Ave-LOT-19-Lake-Placid-FL-33852/466966355_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45196858",
+      "title": "3288 Teakwood Dr, Sebring, FL 33875",
+      "county": "Highlands",
+      "price": 8900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3288-Teakwood-Dr-Sebring-FL-33875/45196858_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45149927",
+      "title": "1273 Blue Heron Dr, Sebring, FL 33876",
+      "county": "Highlands",
+      "price": 74700,
+      "sourceUrl": "https://www.zillow.com/homedetails/1273-Blue-Heron-Dr-Sebring-FL-33876/45149927_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45178305",
+      "title": "646 Jonathan St, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 10900,
+      "sourceUrl": "https://www.zillow.com/homedetails/646-Jonathan-St-Lake-Placid-FL-33852/45178305_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45194742",
+      "title": "1416 Hyacinth Ave, Sebring, FL 33875",
+      "county": "Highlands",
+      "price": 5200,
+      "sourceUrl": "https://www.zillow.com/homedetails/1416-Hyacinth-Ave-Sebring-FL-33875/45194742_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45195660",
+      "title": "2512 Pleasant Dr, Sebring, FL 33875",
+      "county": "Highlands",
+      "price": 12900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2512-Pleasant-Dr-Sebring-FL-33875/45195660_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466976914",
+      "title": "6700 BALBOA BOULEVARD LOT 9, SEBRING, FL 33872",
+      "county": "Highlands",
+      "price": 11500,
+      "sourceUrl": "https://www.zillow.com/homedetails/6700-Balboa-Blvd-LOT-9-Sebring-FL-33872/466976914_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45186015",
+      "title": "132 Joy Dr, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 17900,
+      "sourceUrl": "https://www.zillow.com/homedetails/132-Joy-Dr-Lake-Placid-FL-33852/45186015_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45158300",
+      "title": "563 Clipper Ave NW, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 16000,
+      "sourceUrl": "https://www.zillow.com/homedetails/563-Clipper-Ave-NW-Lake-Placid-FL-33852/45158300_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45174331",
+      "title": "3076 Lake June Blvd, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 13500,
+      "sourceUrl": "https://www.zillow.com/homedetails/3076-Lake-June-Blvd-Lake-Placid-FL-33852/45174331_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45140800",
+      "title": "7525 Bernal Dr, Sebring, FL 33872",
+      "county": "Highlands",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7525-Bernal-Dr-Sebring-FL-33872/45140800_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45130012",
+      "title": "2697 W MARION Road, Avon Park, FL 33825",
+      "county": "Highlands",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2697-W-Marion-Rd-Avon-Park-FL-33825/45130012_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45133377",
+      "title": "3018 W Redondo Rd, Avon Park, FL 33825",
+      "county": "Highlands",
+      "price": 9900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3018-W-Redondo-Rd-Avon-Park-FL-33825/45133377_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45186104",
+      "title": "118 Blue Horizon Dr, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 15300,
+      "sourceUrl": "https://www.zillow.com/homedetails/118-Blue-Horizon-Dr-Lake-Placid-FL-33852/45186104_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45186695",
+      "title": "345 Moon River Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 11500,
+      "sourceUrl": "https://www.zillow.com/homedetails/345-Moon-River-Ave-Lake-Placid-FL-33852/45186695_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-108416476",
+      "title": "409 Newman Rd, Sebring, FL 33876",
+      "county": "Highlands",
+      "price": 185000,
+      "sourceUrl": "https://www.zillow.com/homedetails/409-Newman-Rd-Sebring-FL-33876/108416476_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45172282",
+      "title": "1017 Norwood St, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 12900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1017-Norwood-St-Lake-Placid-FL-33852/45172282_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-108452399",
+      "title": "6913 Columbus Blvd, Sebring, FL 33872",
+      "county": "Highlands",
+      "price": 14900,
+      "sourceUrl": "https://www.zillow.com/homedetails/6913-Columbus-Blvd-Sebring-FL-33872/108452399_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45158356",
+      "title": "652 Aerostar Ave NW, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 22900,
+      "sourceUrl": "https://www.zillow.com/homedetails/652-Aerostar-Ave-NW-Lake-Placid-FL-33852/45158356_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45140460",
+      "title": "9213 Oviedo St, Sebring, FL 33872",
+      "county": "Highlands",
+      "price": 17000,
+      "sourceUrl": "https://www.zillow.com/homedetails/9213-Oviedo-St-Sebring-FL-33872/45140460_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45179594",
+      "title": "3539 Miller Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3539-Miller-Ave-Lake-Placid-FL-33852/45179594_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2054475948",
+      "title": "10000 Twitty Rd, Sebring, FL 33876",
+      "county": "Highlands",
+      "price": 540000,
+      "sourceUrl": "https://www.zillow.com/homedetails/10000-Twitty-Rd-Sebring-FL-33876/2054475948_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45182786",
+      "title": "6000 Lake Front Dr, Sebring, FL 33876",
+      "county": "Highlands",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6000-Lake-Front-Dr-Sebring-FL-33876/45182786_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45158353",
+      "title": "103 VEGA Place NW, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/103-Vega-Pl-NW-Lake-Placid-FL-33852/45158353_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466894682",
+      "title": "2617 N HEWLETT ROAD LOT 8905, AVON PARK, FL 33825",
+      "county": "Highlands",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2617-N-Hewlett-Rd-LOT-8905-Avon-Park-FL-33825/466894682_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45134275",
+      "title": "4527 Westminster Rd, Sebring, FL 33875",
+      "county": "Highlands",
+      "price": 257900,
+      "sourceUrl": "https://www.zillow.com/homedetails/4527-Westminster-Rd-Sebring-FL-33875/45134275_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-466977014",
+      "title": "6485 VENETIA DRIVE LOT 8, SEBRING, FL 33872",
+      "county": "Highlands",
+      "price": 6500,
+      "sourceUrl": "https://www.zillow.com/homedetails/6485-Venetia-Dr-LOT-8-Sebring-FL-33872/466977014_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45189167",
+      "title": "545 Poinciana Dr, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 11900,
+      "sourceUrl": "https://www.zillow.com/homedetails/545-Poinciana-Dr-Lake-Placid-FL-33852/45189167_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-2077221539",
+      "title": "193 Leisure Ln, Venus, FL 33960",
+      "county": "Highlands",
+      "price": 499900,
+      "sourceUrl": "https://www.zillow.com/homedetails/193-Leisure-Ln-Venus-FL-33960/2077221539_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45138998",
+      "title": "4027 Loretto Ave, Sebring, FL 33872",
+      "county": "Highlands",
+      "price": 32000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4027-Loretto-Ave-Sebring-FL-33872/45138998_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45153263",
+      "title": "1621 N Tower Rd, Avon Park, FL 33825",
+      "county": "Highlands",
+      "price": 149900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1621-N-Tower-Rd-Avon-Park-FL-33825/45153263_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45180664",
+      "title": "1626 Valiant Avenue, Sebring, FL 33872",
+      "county": "Highlands",
+      "price": 45000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1626-Valiant-Ave-Sebring-FL-33872/45180664_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
+    {
+      "id": "zillow-45179579",
+      "title": "3523 Miller Ave, Lake Placid, FL 33852",
+      "county": "Highlands",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3523-Miller-Ave-Lake-Placid-FL-33852/45179579_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-28T21:33:40.209Z"
+    },
     {
       "id": "zillow-466902363",
       "title": "696 Bald Point Rd #1, Panacea, FL 32346",
@@ -2368,735 +3109,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/1405-NE-Indian-River-Dr-18-Jensen-Beach-FL-34957/89872806_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-462467620",
-      "title": "1310 PINE ISLAND DRIVE N LOT 50, ST CLOUD, FL 34771",
-      "county": "Osceola",
-      "price": 80000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1310-Pine-Island-Dr-N-LOT-50-Saint-Cloud-FL-34771/462467620_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-465510641",
-      "title": "0 SE FEDERAL, Stuart, FL 34994",
-      "county": "Martin",
-      "price": 275000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-Federal-Hwy-Stuart-FL-34994/465510641_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466745741",
-      "title": "18TH AVENUE LOT 61, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 205000,
-      "sourceUrl": "https://www.zillow.com/homedetails/18th-St-LOT-61-Saint-Cloud-FL-34769/466745741_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-456160932",
-      "title": "0 CANNES DRIVE LOT 3, KISSIMMEE, FL 34759",
-      "county": "Osceola",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Cannes-Dr-LOT-3-Kissimmee-FL-34759/456160932_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466644433",
-      "title": "707 VICHY LANE LOT 13, KISSIMMEE, FL 34759",
-      "county": "Osceola",
-      "price": 61000,
-      "sourceUrl": "https://www.zillow.com/homedetails/707-Vichy-Ln-LOT-13-Kissimmee-FL-34759/466644433_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-453064780",
-      "title": "000 SW 54th Avenue, Palm City, FL 34990",
-      "county": "Martin",
-      "price": 475000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-54th-Ave-Palm-City-FL-34990/453064780_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-456124223",
-      "title": "0 Cannes Dr, Kissimmee, FL 34759",
-      "county": "Osceola",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Cannes-Dr-Kissimmee-FL-34759/456124223_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-461509528",
-      "title": "S GOODMAN ROAD LOT 4, KISSIMMEE, FL 34747",
-      "county": "Osceola",
-      "price": 525000,
-      "sourceUrl": "https://www.zillow.com/homedetails/S-Goodman-Rd-LOT-4-Kissimmee-FL-34747/461509528_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-45683020",
-      "title": "511 S Beach Road, Jupiter, FL 33455",
-      "county": "Martin",
-      "price": 43500000,
-      "sourceUrl": "https://www.zillow.com/homedetails/511-S-Beach-Rd-Hobe-Sound-FL-33455/45683020_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466721683",
-      "title": "2021 ORANGE AVENUE LOT 78, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 349900,
-      "sourceUrl": "https://www.zillow.com/homedetails/2021-Orange-Ave-LOT-78-Saint-Cloud-FL-34769/466721683_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466676317",
-      "title": "0 MAVERICK TRAIL LOT 198, ST CLOUD, FL 34771",
-      "county": "Osceola",
-      "price": 195000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Maverick-Trl-LOT-198-Saint-Cloud-FL-34771/466676317_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2054325983",
-      "title": "615 EDEN DR. LOT 0000, ST CLOUD, FL 34771",
-      "county": "Osceola",
-      "price": 925000,
-      "sourceUrl": "https://www.zillow.com/homedetails/615-Eden-Dr-0-Saint-Cloud-FL-34771/2054325983_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2053320173",
-      "title": "4818 CALASANS AVENUE LOT 137, ST CLOUD, FL 34771",
-      "county": "Osceola",
-      "price": 395000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4818-Calasans-Ave-137-Saint-Cloud-FL-34771/2053320173_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-446747109",
-      "title": "SEMINOLE ROAD LOT 0025, ST CLOUD, FL 34772",
-      "county": "Osceola",
-      "price": 267000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Seminole-Rd-25-Saint-Cloud-FL-34772/446747109_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2053289978",
-      "title": "8043 TWIN EAGLES LOOP LOT 278, KISSIMMEE, FL 34747",
-      "county": "Osceola",
-      "price": 575000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8043-Twin-Eagles-Loop-278-Kissimmee-FL-34747/2053289978_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466502668",
-      "title": "0 HAM BROWN ROAD, KISSIMMEE, FL 34746",
-      "county": "Osceola",
-      "price": 199000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Ham-Brown-Rd-Kissimmee-FL-34746/466502668_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466763972",
-      "title": "34 NW Wren Dr, Jennings, FL 32053",
-      "county": "Madison",
-      "price": 32000,
-      "sourceUrl": "https://www.zillow.com/homedetails/34-NW-Wren-Dr-Jennings-FL-32053/466763972_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-465144240",
-      "title": "Vacant Nw Copperhead Way, Madison, FL 32340",
-      "county": "Madison",
-      "price": 60000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Nw-Copperhead-Way-Madison-FL-32340/465144240_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466427305",
-      "title": "Vacant Northwest Cres #253, Road Madison, FL 32331",
-      "county": "Madison",
-      "price": 114900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Northwest-Cres-253-Road-Madison-FL-32331/466427305_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466833332",
-      "title": "Vacant Northwest Cres #253, Greenville, FL 32311",
-      "county": "Madison",
-      "price": 114900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Northwest-Cres-253-Greenville-FL-32311/466833332_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466424864",
-      "title": "00 NW CARDINAL WAY LOT 39, JENNINGS, FL 32053",
-      "county": "Madison",
-      "price": 84999,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-Cardinal-Way-LOT-39-Jennings-FL-32053/466424864_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-456904579",
-      "title": "LOT 3 SW Wonderwood St, Greenville, FL 32331",
-      "county": "Madison",
-      "price": 89000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-3-SW-Wonderwood-St-Greenville-FL-32331/456904579_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-349660772",
-      "title": "0 SW Bell & Gum Rd, Lee, FL 32059",
-      "county": "Madison",
-      "price": 299000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-Bell-Gum-Rd-Lee-FL-32059/349660772_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-456904547",
-      "title": "LOT 2 SW Wonderwood St, Greenville, FL 32331",
-      "county": "Madison",
-      "price": 144000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-2-SW-Wonderwood-St-Greenville-FL-32331/456904547_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-465207701",
-      "title": "296 NE Haven Dr, Lee, FL 32059",
-      "county": "Madison",
-      "price": 22000,
-      "sourceUrl": "https://www.zillow.com/homedetails/296-NE-Haven-Dr-Lee-FL-32059/465207701_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-245518420",
-      "title": "SE Springhead Creek Loop, Lee, FL 32059",
-      "county": "Madison",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SE-Springhead-Creek-Loop-Lee-FL-32059/245518420_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-465325599",
-      "title": "Vacant Se Gunpowder Ave, Madison, FL 32340",
-      "county": "Madison",
-      "price": 140000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Se-Gunpowder-Ave-Madison-FL-32340/465325599_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-465144834",
-      "title": "0 NE Dusty Miller Ave, Pinetta, FL 32350",
-      "county": "Madison",
-      "price": 140000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-Dusty-Miller-Ave-Pinetta-FL-32350/465144834_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466699126",
-      "title": "9630 NE 121ST STREET, ARCHER, FL 32618",
-      "county": "Levy",
-      "price": 100000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9630-NE-121st-St-Archer-FL-32618/466699126_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466825730",
-      "title": "TBD NW 170th St, Trenton, FL 32693",
-      "county": "Levy",
-      "price": 18000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NW-170th-St-Trenton-FL-32693/466825730_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466720592",
-      "title": "NE 69TH STREET LOT 4, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 7500,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-69th-St-LOT-4-Bronson-FL-32621/466720592_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-45634997",
-      "title": "15150 NW 74th Ter, Chiefland, FL 32626",
-      "county": "Levy",
-      "price": 29900,
-      "sourceUrl": "https://www.zillow.com/homedetails/15150-NW-74th-Ter-Chiefland-FL-32626/45634997_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466828653",
-      "title": "XX NE 147TH TERRACE LOT 2, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 9000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Xx-Ne-Terrace-Lot-2-147-Williston-FL-32696/466828653_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466807890",
-      "title": "135 LOT 53, DUNNELLON, FL 34431",
-      "county": "Levy",
-      "price": 11500,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-135-53-Dunnellon-FL-34431/466807890_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466776145",
-      "title": "TBD NE 75TH STREET, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 24900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Tbd-Ne-75th-St-Bronson-FL-32621/466776145_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466763839",
-      "title": "0 SE 141ST AVENUE, MORRISTON, FL 32668",
-      "county": "Levy",
-      "price": 22500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-141st-Ave-Morriston-FL-32668/466763839_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466741030",
-      "title": "Lot 18 NE 62ND ST LOT 18, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 10000,
-      "sourceUrl": "https://www.zillow.com/homedetails/18-NE-62nd-St-Williston-FL-32696/466741030_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-458985918",
-      "title": "TBD NE 126TH COURT LOT 7, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 21000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-126th-Ct-LOT-7-Williston-FL-32696/458985918_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466652541",
-      "title": "Lot 11 NE 69th Ln, Williston, FL 32696",
-      "county": "Levy",
-      "price": 12000,
-      "sourceUrl": "https://www.zillow.com/homedetails/11-NE-69th-Ln-Williston-FL-32696/466652541_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-2093109305",
-      "title": "NE 86TH LANE, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 97500,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-86th-Ln-Williston-FL-32696/2093109305_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466758513",
-      "title": "03743-082-00 NO STREET, MORRISTON, FL 32668",
-      "county": "Levy",
-      "price": 15000,
-      "sourceUrl": "https://www.zillow.com/homedetails/03743-082-0-No-St-Morriston-FL-32668/466758513_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466755628",
-      "title": "0000 NE 16TH STREET LOT 1, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 23000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-16th-St-LOT-1-Williston-FL-32696/466755628_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466720783",
-      "title": "12530 NE 82ND PLACE, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/12530-NE-82nd-Pl-N-Bronson-FL-32621/466720783_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466703571",
-      "title": "TBD NE 155 COURT LOT 6, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 19900,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-155th-Ct-LOT-6-Williston-FL-32696/466703571_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466705389",
-      "title": "TBD NE 73RD LANE, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 33999,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-73rd-Ln-Bronson-FL-32621/466705389_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466699823",
-      "title": "NE 88TH TERRACE LOT 6, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 110000,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-88th-Ter-LOT-6-Bronson-FL-32621/466699823_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466653729",
-      "title": "Lot 17 NE 125th Ave, Bronson, FL 32621",
-      "county": "Levy",
-      "price": 34900,
-      "sourceUrl": "https://www.zillow.com/homedetails/17-NE-125th-Ave-Bronson-FL-32621/466653729_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466651336",
-      "title": "Lot 43 NE 78th Ln, Bronson, FL 32621",
-      "county": "Levy",
-      "price": 33750,
-      "sourceUrl": "https://www.zillow.com/homedetails/43-NE-78th-Ln-Bronson-FL-32621/466651336_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466649874",
-      "title": "Lot 87 NE 97th Ct, Bronson, FL 32621",
-      "county": "Levy",
-      "price": 33750,
-      "sourceUrl": "https://www.zillow.com/homedetails/87-NE-97th-Ct-Bronson-FL-32621/466649874_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-299178775",
-      "title": "3279 NE Cherry Lake Cir, Pinetta, FL 32350",
-      "county": "Madison",
-      "price": 550000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3279-NE-Cherry-Lake-Cir-Pinetta-FL-32350/299178775_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-460764152",
-      "title": "NE SEVENTEENTH AVENUE LOT 6, TRENTON, FL 32693",
-      "county": "Levy",
-      "price": 14500,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-17th-Ave-LOT-6-Trenton-FL-32693/460764152_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466740970",
-      "title": "7651 NE 111TH STREET LOT 7, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/7651-NE-111th-St-LOT-7-Bronson-FL-32621/466740970_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466660727",
-      "title": "Lot 5 NE 150TH AVENUE LOT 5, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 21000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-5-NE-150th-Ave-LOT-5-Williston-FL-32696/466660727_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466655014",
-      "title": "US HWY 41 LOT 7, MORRISTON, FL 32668",
-      "county": "Levy",
-      "price": 44900,
-      "sourceUrl": "https://www.zillow.com/homedetails/SE-Us-Highway-41-LOT-7-Morriston-FL-32668/466655014_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466649091",
-      "title": "Lot 219 NE 76th St, Bronson, FL 32621",
-      "county": "Levy",
-      "price": 33750,
-      "sourceUrl": "https://www.zillow.com/homedetails/219-NE-76th-St-Bronson-FL-32621/466649091_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-2117312955",
-      "title": "0 NW 160TH STREET, CHIEFLAND, FL 32626",
-      "county": "Levy",
-      "price": 777500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-160th-St-Chiefland-FL-32626/2117312955_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466687271",
-      "title": "0 SHEARER STREET LOT 16, INGLIS, FL 34449",
-      "county": "Levy",
-      "price": 22500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Shearer-St-LOT-16-Inglis-FL-34449/466687271_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466807740",
-      "title": "NE 50th St, Williston, FL 32696",
-      "county": "Levy",
-      "price": 19900,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-50th-St-Williston-FL-32696/466807740_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466753835",
-      "title": "0 WYLLY RD NA, CEDAR KEY, FL 32625",
-      "county": "Levy",
-      "price": 220000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Wylly-Rd-Cedar-Key-FL-32625/466753835_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466791101",
-      "title": "0 Yates Creek Rd, Cedar Key, FL 32625",
-      "county": "Levy",
-      "price": 220000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Yates-Creek-Rd-Cedar-Key-FL-32625/466791101_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466740998",
-      "title": "Lot 8 NE 111TH STREET LOT 8, BRONSON, FL 32621",
-      "county": "Levy",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8-NE-111th-Ave-Bronson-FL-32621/466740998_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-108559119",
-      "title": "207 SW 2nd St, Chiefland, FL 32626",
-      "county": "Levy",
-      "price": 22500,
-      "sourceUrl": "https://www.zillow.com/homedetails/207-SW-2nd-St-Chiefland-FL-32626/108559119_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466715485",
-      "title": "LOT 24 SE 130 COURT LOT 24, DUNNELLON, FL 34431",
-      "county": "Levy",
-      "price": 75000,
-      "sourceUrl": "https://www.zillow.com/homedetails/24-SE-130th-Ave-Dunnellon-FL-34431/466715485_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466735463",
-      "title": "TBD NE HWY 27 ALT LOT 3,4, WILLISTON, FL 32696",
-      "county": "Levy",
-      "price": 124900,
-      "sourceUrl": "https://www.zillow.com/homedetails/NE-Highway-27-LOT-3-4-Williston-FL-32696/466735463_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-45634188",
-      "title": "123 SW 18TH Avenue, Chiefland, FL 32626",
-      "county": "Levy",
-      "price": 24900,
-      "sourceUrl": "https://www.zillow.com/homedetails/123-SW-18th-Ave-Chiefland-FL-32626/45634188_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-2125541045",
-      "title": "0 HWY 40, YANKEETOWN, FL 34498",
-      "county": "Levy",
-      "price": 17500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Highway-40-W-Yankeetown-FL-34498/2125541045_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-2060620524",
-      "title": "Vacant Sw Ontario Rd, Greenville, FL 32331",
-      "county": "Madison",
-      "price": 47000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Vacant-Sw-Ontario-Rd-Greenville-FL-32331/2060620524_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-459692216",
-      "title": "TBD SW 136 PLACE LOT 1, CEDAR KEY, FL 32625",
-      "county": "Levy",
-      "price": 490000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SW-136th-Pl-LOT-1-Cedar-Key-FL-32625/459692216_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-459692744",
-      "title": "SW 136th Pl, Cedar Key, FL 32625",
-      "county": "Levy",
-      "price": 490000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SW-136th-Pl-Cedar-Key-FL-32625/459692744_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-466750066",
-      "title": "LOT 16 RIVERSIDE DRIVE LOT 16, YANKEETOWN, FL 34498",
-      "county": "Levy",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/16-Riverside-Dr-Yankeetown-FL-34498/466750066_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-450621496",
-      "title": "Gulf Blvd, Cedar Key, FL 32625",
-      "county": "Levy",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Gulf-Blvd-Cedar-Key-FL-32625/450621496_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-21T20:17:57.391Z"
-    },
-    {
-      "id": "zillow-442659933",
-      "title": "0 Sealawn Dr, Spring Hill, FL 34606",
-      "county": "Hernando",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Sealawn-Dr-Spring-Hill-FL-34606/442659933_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-457743778",
-      "title": "5045 ORLANDO AVENUE LOT 61, BROOKSVILLE, FL 34604",
-      "county": "Hernando",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5045-Orlando-Ave-LOT-61-Brooksville-FL-34604/457743778_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-441373167",
-      "title": "18364 PARAKEET ROAD LOT 25, WEEKI WACHEE, FL 34614",
-      "county": "Hernando",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/18364-Parakeet-Rd-25-Brooksville-FL-34614/441373167_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-344664412",
-      "title": "0 Cedarwood Ave, Brooksville, FL 34614",
-      "county": "Hernando",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Cedarwood-Ave-Brooksville-FL-34614/344664412_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-2053327643",
-      "title": "15315 FLEETWOOD ROAD LOT 24, WEEKI WACHEE, FL 34614",
-      "county": "Hernando",
-      "price": 54000,
-      "sourceUrl": "https://www.zillow.com/homedetails/15315-Fleetwood-Rd-24-Brooksville-FL-34614/2053327643_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466683736",
-      "title": ". CELESTE AVENUE LOT 13, WEEKI WACHEE, FL 34614",
-      "county": "Hernando",
-      "price": 49000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Celeste-Ave-LOT-13-Brooksville-FL-34614/466683736_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466705162",
-      "title": "34929 PUNCH ROAD LOT 71, DADE CITY, FL 33523",
-      "county": "Hernando",
-      "price": 24900,
-      "sourceUrl": "https://www.zillow.com/homedetails/34929-Punch-Rd-LOT-71-Dade-City-FL-33523/466705162_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-466822030",
-      "title": "8023 N CANAL STREET LOT 8, WEBSTER, FL 33597",
-      "county": "Hernando",
-      "price": 29950,
-      "sourceUrl": "https://www.zillow.com/homedetails/8023-N-Canal-St-LOT-8-Webster-FL-33597/466822030_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-351178857",
-      "title": "34335 CLEFT ROCK STREET LOT 11, WEBSTER, FL 33597",
-      "county": "Hernando",
-      "price": 90000,
-      "sourceUrl": "https://www.zillow.com/homedetails/34335-Cleft-Rock-St-11-Webster-FL-33597/351178857_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
-    },
-    {
-      "id": "zillow-460611247",
-      "title": "18308 PARAKEET ROAD LOT 32, WEEKI WACHEE, FL 34614",
-      "county": "Hernando",
-      "price": 35000,
-      "sourceUrl": "https://www.zillow.com/homedetails/18308-Parakeet-Rd-LOT-32-Brooksville-FL-34614/460611247_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-19T15:56:54.729Z"
     }
   ]
 }
