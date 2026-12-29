@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-29T18:55:30.289Z",
+      "provider": "openwebninja",
+      "total": 1551,
+      "included": 1178,
+      "excluded": 373,
+      "rvLots": 0,
+      "rawLand": 1551,
+      "added": 82,
+      "removed": 2,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-28T21:33:40.209Z",
       "provider": "openwebninja",
       "total": 1471,
@@ -410,6 +422,24 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-45221305",
+      "title": "955 Chickasaw Ave, Labelle, FL 33935",
+      "county": "Glades",
+      "price": 124900,
+      "sourceUrl": "https://www.zillow.com/homedetails/955-Chickasaw-Ave-Labelle-FL-33935/45221305_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-29T18:55:30.289Z"
+    },
+    {
+      "id": "zillow-108443089",
+      "title": "75 Fort Denaud Bridge Way, Labelle, FL 33935",
+      "county": "Glades",
+      "price": 399000,
+      "sourceUrl": "https://www.zillow.com/homedetails/75-Fort-Denaud-Bridge-Way-Labelle-FL-33935/108443089_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-29T18:55:30.289Z"
+    },
     {
       "id": "zillow-466874619",
       "title": "6 Canterbury, Chipley, FL 32428",
@@ -3089,24 +3119,6 @@
       "county": "Osceola",
       "price": 30000,
       "sourceUrl": "https://www.zillow.com/homedetails/Camp-Cypress-Rd-LOT-0-Saint-Cloud-FL-34773/466676244_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-440144636",
-      "title": "8950 JUPITER DRIVE LOT 244, ST CLOUD, FL 34773",
-      "county": "Osceola",
-      "price": 70000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8950-Jupiter-Dr-244-Saint-Cloud-FL-34773/440144636_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-89872806",
-      "title": "1405 NE Indian River Dr #18, Jensen Beach, FL 34957",
-      "county": "Martin",
-      "price": 300000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1405-NE-Indian-River-Dr-18-Jensen-Beach-FL-34957/89872806_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-22T18:00:00.996Z"
     }
