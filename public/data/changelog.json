@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-30T22:55:23.069Z",
+      "provider": "openwebninja",
+      "total": 1551,
+      "included": 1183,
+      "excluded": 368,
+      "rvLots": 0,
+      "rawLand": 1551,
+      "added": 77,
+      "removed": 77,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-29T18:55:30.289Z",
       "provider": "openwebninja",
       "total": 1551,
@@ -422,6 +434,699 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-46347453",
+      "title": "6810 Manor Beach Rd, New Port Richey, FL 34652",
+      "county": "Pasco",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6810-Manor-Beach-Rd-New-Port-Richey-FL-34652/46347453_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2070569815",
+      "title": "TBD NE HWY 315, FORT MC COY, FL 32134",
+      "county": "Marion",
+      "price": 53000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NE-Highway-315-Fort-Mc-Coy-FL-32134/2070569815_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466981219",
+      "title": "8 SW Lakeland Heights Ave, Dunnellon, FL 34431",
+      "county": "Marion",
+      "price": 22000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8-SW-Lakeland-Heights-Ave-Dunnellon-FL-34431/466981219_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466959687",
+      "title": "17958 SW 40TH STREET LOT 1, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 34900,
+      "sourceUrl": "https://www.zillow.com/homedetails/17958-SW-40th-St-LOT-1-Dunnellon-FL-34432/466959687_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2074354748",
+      "title": "Tbd SW Gering Court, Dunnellon, FL 34431",
+      "county": "Marion",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-Gering-Ct-Dunnellon-FL-34431/2074354748_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2074113079",
+      "title": "0 NE 164 STREET, CITRA, FL 32113",
+      "county": "Marion",
+      "price": 9000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-164th-St-Citra-FL-32113/2074113079_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466829243",
+      "title": "7218 OAKLEY AVENUE LOT 13, HUDSON, FL 34667",
+      "county": "Pasco",
+      "price": 34500,
+      "sourceUrl": "https://www.zillow.com/homedetails/7218-Oakley-Ave-LOT-13-Hudson-FL-34667/466829243_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-462086628",
+      "title": "8365 NE 306TH COURT LOT 1, SALT SPRINGS, FL 32134",
+      "county": "Marion",
+      "price": 12000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8365-NE-306th-Ct-LOT-1-Fort-Mc-Coy-FL-32134/462086628_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-462086776",
+      "title": "NE 306TH TERRACE LOT 17, SALT SPRINGS, FL 32134",
+      "county": "Marion",
+      "price": 20000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NE-306th-Ter-LOT-17-Fort-Mc-Coy-FL-32134/462086776_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-448995139",
+      "title": "12 SW 158 AVENUE LOT 12, OCALA, FL 34481",
+      "county": "Marion",
+      "price": 14000,
+      "sourceUrl": "https://www.zillow.com/homedetails/12-SW-158th-Ave-LOT-12-Ocala-FL-34481/448995139_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466997210",
+      "title": "0 NW ALVAREZ ROAD LOT 25, DUNNELLON, FL 34431",
+      "county": "Marion",
+      "price": 15900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-Alvarez-Rd-LOT-25-Dunnellon-FL-34431/466997210_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-464991526",
+      "title": "FISHER LN CT LOT 1, OCKLAWAHA, FL 32179",
+      "county": "Marion",
+      "price": 25900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Fisher-Lane-Ct-LOT-1-Ocklawaha-FL-32179/464991526_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466977362",
+      "title": "SW 30TH PLACE LOT 15, OCALA, FL 34481",
+      "county": "Marion",
+      "price": 15000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-30th-Pl-LOT-15-Ocala-FL-34481/466977362_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466964170",
+      "title": "TBD FISHER LANE TERRACE LOT 18, OCKLAWAHA, FL 32179",
+      "county": "Marion",
+      "price": 16999,
+      "sourceUrl": "https://www.zillow.com/homedetails/Fisher-Lane-Ter-LOT-18-Ocklawaha-FL-32179/466964170_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466959977",
+      "title": "15680 1002-003-004 AVENUE, FORT MC COY, FL 32134",
+      "county": "Marion",
+      "price": 17500,
+      "sourceUrl": "https://www.zillow.com/homedetails/15680-1002-NE-107th-Ct-Fort-Mc-Coy-FL-32134/466959977_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466949019",
+      "title": "00 SW 15TH PLACE #Lot 7, OCALA, FL 34481",
+      "county": "Marion",
+      "price": 16000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-15th-Pl-LOT-7-Ocala-FL-34481/466949019_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2053331858",
+      "title": "12208 ELKTON AVENUE LOT 45, HUDSON, FL 34667",
+      "county": "Pasco",
+      "price": 55000,
+      "sourceUrl": "https://www.zillow.com/homedetails/12208-Elkton-Ave-45-Hudson-FL-34667/2053331858_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466902351",
+      "title": "28635 BENNINGTON DRIVE LOT 19, WESLEY CHAPEL, FL 33544",
+      "county": "Pasco",
+      "price": 219000,
+      "sourceUrl": "https://www.zillow.com/homedetails/28635-Bennington-Dr-LOT-19-Wesley-Chapel-FL-33544/466902351_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-464589164",
+      "title": "X, SILVER SPRINGS, FL 34488",
+      "county": "Marion",
+      "price": 68000,
+      "sourceUrl": "https://www.zillow.com/homedetails/X-Silver-Springs-FL-34488/464589164_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466995923",
+      "title": "0 SW PEACOCK DRIVE LOT 2, DUNNELLON, FL 34431",
+      "county": "Marion",
+      "price": 18000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-Peacock-Dr-LOT-2-Dunnellon-FL-34431/466995923_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466983088",
+      "title": "SW 78TH PL LOT 3, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 75900,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-78th-Pl-LOT-3-Dunnellon-FL-34432/466983088_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466981161",
+      "title": "SW 121ST TER LOT 2, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 82000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-121st-Ter-LOT-2-Dunnellon-FL-34432/466981161_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466978746",
+      "title": "0 SW 67 LANE LOT 2, OCALA, FL 34481",
+      "county": "Marion",
+      "price": 75000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SW-67th-Ln-LOT-2-Ocala-FL-34481/466978746_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466977518",
+      "title": "TBD FISHER RUN LOT 1, OCKLAWAHA, FL 32179",
+      "county": "Marion",
+      "price": 16999,
+      "sourceUrl": "https://www.zillow.com/homedetails/Fisher-Run-LOT-1-Ocklawaha-FL-32179/466977518_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466964432",
+      "title": "TBD FISHER TRAIL LOT 2, OCKLAWAHA, FL 32179",
+      "county": "Marion",
+      "price": 16999,
+      "sourceUrl": "https://www.zillow.com/homedetails/Fisher-Trl-LOT-2-Ocklawaha-FL-32179/466964432_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466959968",
+      "title": "15680 1002-003-004 AVENUE LOT 4, FORT MC COY, FL 32134",
+      "county": "Marion",
+      "price": 17500,
+      "sourceUrl": "https://www.zillow.com/homedetails/15680-1002-NE-107th-Ct-LOT-4-Fort-Mc-Coy-FL-32134/466959968_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466960250",
+      "title": "5 GUAVA Pass, Weirsdale, FL 32195",
+      "county": "Marion",
+      "price": 22000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5-Guava-Pass-Ocklawaha-FL-32179/466960250_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-441412447",
+      "title": "0 NE 164 STREET LOT 11, CITRA, FL 32113",
+      "county": "Marion",
+      "price": 9000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-164th-St-11-Citra-FL-32113/441412447_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-46405426",
+      "title": "3957 Parkway Blvd, Land O Lakes, FL 34639",
+      "county": "Pasco",
+      "price": 110000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3957-Parkway-Blvd-Land-O-Lakes-FL-34639/46405426_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466905700",
+      "title": "7435 PULSAR STREET LOT 13, NEW PORT RICHEY, FL 34652",
+      "county": "Pasco",
+      "price": 53000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7435-Pulsar-St-LOT-13-New-Pt-Richey-FL-34652/466905700_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2053332188",
+      "title": "7429 PULSAR STREET LOT 12, NEW PORT RICHEY, FL 34652",
+      "county": "Pasco",
+      "price": 53000,
+      "sourceUrl": "https://www.zillow.com/homedetails/7429-Pulsar-St-12-New-Pt-Richey-FL-34652/2053332188_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466848779",
+      "title": "1839 UPPER ROAD, WESLEY CHAPEL, FL 33543",
+      "county": "Pasco",
+      "price": 249900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1839-Upper-Rd-Wesley-Chapel-FL-33543/466848779_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-467010075",
+      "title": "SW 111TH ST LOT 1, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 26000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-111th-St-LOT-1-Dunnellon-FL-34432/467010075_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466996337",
+      "title": "0 OLIVE CIRCLE LOT 30, OCALA, FL 34472",
+      "county": "Marion",
+      "price": 35000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Olive-Cir-LOT-30-Ocala-FL-34472/466996337_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466982906",
+      "title": "SE 122ND LANE LOT 14, BELLEVIEW, FL 34420",
+      "county": "Marion",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SE-122nd-Ln-LOT-14-Belleview-FL-34420/466982906_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-441304571",
+      "title": "00 134 PLACE LOT 7, BELLEVIEW, FL 34420",
+      "county": "Marion",
+      "price": 39000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-134th-Pl-7-Belleview-FL-34420/441304571_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466957724",
+      "title": "TBD SW 177TH PLACE ROAD LOT 2, OCALA, FL 34473",
+      "county": "Marion",
+      "price": 65000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-177th-Place-Rd-LOT-2-Ocala-FL-34473/466957724_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466978640",
+      "title": "Lot #07 GUAVA PASS DRIVE LOT 7, OCKLAWAHA, FL 32179",
+      "county": "Marion",
+      "price": 29500,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-7-Guava-Pass-Dr-LOT-7-Ocklawaha-FL-32179/466978640_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466968578",
+      "title": "TBD SE 143RD PLACE LOT 88, SUMMERFIELD, FL 34491",
+      "county": "Marion",
+      "price": 37000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SE-143rd-Pl-LOT-88-Summerfield-FL-34491/466968578_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466968579",
+      "title": "TBD SE 142ND LANE LOT 13, SUMMERFIELD, FL 34491",
+      "county": "Marion",
+      "price": 37000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SE-142nd-Ln-LOT-13-Summerfield-FL-34491/466968579_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-341681248",
+      "title": "SW 72ND CIRCLE LOT 13, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 37000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-72nd-Cir-13-Dunnellon-FL-34432/341681248_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-341681249",
+      "title": "SW 75TH CIRCLE LOT 16, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 37000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-75th-St-16-Dunnellon-FL-34432/341681249_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466949088",
+      "title": "8490 SW 152ND PLACE, DUNNELLON, FL 34432",
+      "county": "Marion",
+      "price": 120000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8490-SW-152nd-Pl-Dunnellon-FL-34432/466949088_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-441329414",
+      "title": "30339 DESOTA LANE LOT 2, WESLEY CHAPEL, FL 33545",
+      "county": "Pasco",
+      "price": 149000,
+      "sourceUrl": "https://www.zillow.com/homedetails/30339-Desota-Ln-2-Wesley-Chapel-FL-33545/441329414_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-443492837",
+      "title": "4839 BAKER AVENUE LOT 192, ZEPHYRHILLS, FL 33541",
+      "county": "Pasco",
+      "price": 75000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4839-Baker-Ave-192-Zephyrhills-FL-33541/443492837_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466887930",
+      "title": "14130 Hicks Rd, Hudson, FL 34669",
+      "county": "Pasco",
+      "price": 325000,
+      "sourceUrl": "https://www.zillow.com/homedetails/14130-Hicks-Rd-Hudson-FL-34669/466887930_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-458377005",
+      "title": "12301 DENTON AVENUE LOT 2, HUDSON, FL 34667",
+      "county": "Pasco",
+      "price": 675000,
+      "sourceUrl": "https://www.zillow.com/homedetails/12301-Denton-Ave-LOT-2-Hudson-FL-34667/458377005_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466824169",
+      "title": "6734 AMANDA VISTA CIRCLE LOT 20, LAND O LAKES, FL 34637",
+      "county": "Pasco",
+      "price": 185000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6734-Amanda-Vista-Cir-LOT-20-Land-O-Lakes-FL-34637/466824169_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-449379995",
+      "title": "0 VILLA DRIVE LOT 130, HUDSON, FL 34667",
+      "county": "Pasco",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Villa-Dr-LOT-130-Hudson-FL-34667/449379995_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-449726766",
+      "title": "TBD NW 110TH AVENUE LOT 16, OCALA, FL 34482",
+      "county": "Marion",
+      "price": 34000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-110th-Ave-LOT-16-Ocala-FL-34482/449726766_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-456699235",
+      "title": "TBD NW 110TH AVE, OCALA, FL 34482",
+      "county": "Marion",
+      "price": 899000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Tbd-Nw-110th-Ave-Ocala-FL-34482/456699235_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466949511",
+      "title": "tbd SW 152ND PLACE, DUNNELLON, FL 34431",
+      "county": "Marion",
+      "price": 120000,
+      "sourceUrl": "https://www.zillow.com/homedetails/SW-152nd-Pl-Dunnellon-FL-34432/466949511_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466896413",
+      "title": "PEARSON LANE LOT 0041, WESLEY CHAPEL, FL 33544",
+      "county": "Pasco",
+      "price": 275000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Pearson-Ln-LOT-41-Wesley-Chapel-FL-33544/466896413_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-441819795",
+      "title": "17380 RIVERSTONE DRIVE LOT 1, LUTZ, FL 33558",
+      "county": "Pasco",
+      "price": 275000,
+      "sourceUrl": "https://www.zillow.com/homedetails/17380-Riverstone-Dr-1-Lutz-FL-33558/441819795_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466802323",
+      "title": "0 MCCANN LANE LOT 3, DADE CITY, FL 33523",
+      "county": "Pasco",
+      "price": 495000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-McCann-Ln-LOT-3-Dade-City-FL-33523/466802323_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466724129",
+      "title": "2184 RICHLOAM LANE LOT 2184, SPRING HILL, FL 34610",
+      "county": "Pasco",
+      "price": 89900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2184-Richloam-Ln-LOT-2184-Spring-Hill-FL-34610/466724129_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466965736",
+      "title": "KIBLER LN LOT 0040, HOLIDAY, FL 34691",
+      "county": "Pasco",
+      "price": 499000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Kibler-Ln-LOT-40-Holiday-FL-34691/466965736_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-46473240",
+      "title": "1704 CHESAPEAKE DRIVE, ODESSA, FL 33556",
+      "county": "Pasco",
+      "price": 175000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1704-Chesapeake-Dr-Odessa-FL-33556/46473240_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466751763",
+      "title": "1704 CHESAPEAKE DRIVE LOT 7, ODESSA, FL 33556",
+      "county": "Pasco",
+      "price": 175000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1704-Chesapeake-Dr-LOT-7-Odessa-FL-33556/466751763_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466707785",
+      "title": "2 OUTLAW WAY LOT 2, LAND O LAKES, FL 34639",
+      "county": "Pasco",
+      "price": 225000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2-Outlaw-Way-LOT-2-Land-O-Lakes-FL-34639/466707785_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-2054129007",
+      "title": "25321 NE 140TH PLACE NE LOT 347, SALT SPRINGS, FL 32134",
+      "county": "Marion",
+      "price": 68000,
+      "sourceUrl": "https://www.zillow.com/homedetails/25321-NE-140th-Pl-LOT-347-Fort-Mc-Coy-FL-32134/2054129007_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-130692238",
+      "title": "5220 NW 125TH STREET ROAD, REDDICK, FL 32686",
+      "county": "Marion",
+      "price": 600000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5220-NW-125th-Street-Rd-Reddick-FL-32686/130692238_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-46387229",
+      "title": "4436 JOY DRIVE, LAND O LAKES, FL 34638",
+      "county": "Pasco",
+      "price": 149000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4436-Joy-Dr-Land-O-Lakes-FL-34638/46387229_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-319877171",
+      "title": "3645 LAND O LAKES BOULEVARD, LAND O LAKES, FL 34639",
+      "county": "Pasco",
+      "price": 1490000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3645-Land-O-Lakes-Blvd-Land-O-Lakes-FL-34639/319877171_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466801323",
+      "title": "3645 LAND O LAKES BOULEVARD LOT 0100, LAND O LAKES, FL 34639",
+      "county": "Pasco",
+      "price": 1490000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3645-Land-O-Lakes-Blvd-LOT-100-Land-O-Lakes-FL-34639/466801323_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-46464008",
+      "title": "13332 Forestdale Dr, Hudson, FL 34667",
+      "county": "Pasco",
+      "price": 135000,
+      "sourceUrl": "https://www.zillow.com/homedetails/13332-Forestdale-Dr-Hudson-FL-34667/46464008_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466722753",
+      "title": "0 ASHBROOK RD 0, DADE CITY, FL 33525",
+      "county": "Pasco",
+      "price": 474900,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Ashbrook-Rd-Dade-City-FL-33523/466722753_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466713826",
+      "title": "5601 LEISURE LANE LOT 61, NEW PORT RICHEY, FL 34652",
+      "county": "Pasco",
+      "price": 26000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5601-Leisure-Ln-LOT-61-New-Pt-Richey-FL-34652/466713826_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-446017942",
+      "title": "5251 BOARDWALK STREET LOT 5, HOLIDAY, FL 34690",
+      "county": "Pasco",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/5251-Boardwalk-St-5-Holiday-FL-34690/446017942_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-351518614",
+      "title": "25384 NE 139TH LOOP LOT 423, SALT SPRINGS, FL 32134",
+      "county": "Marion",
+      "price": 88000,
+      "sourceUrl": "https://www.zillow.com/homedetails/25384-NE-139th-Loop-LOT-423-Fort-Mc-Coy-FL-32134/351518614_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466707853",
+      "title": "3 OUTLAW WAY LOT 3, LAND O LAKES, FL 34639",
+      "county": "Pasco",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3-Outlaw-Way-LOT-3-Land-O-Lakes-FL-34639/466707853_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466707854",
+      "title": "4 OUTLAW WAY LOT 4, LAND O LAKES, FL 34639",
+      "county": "Pasco",
+      "price": 250000,
+      "sourceUrl": "https://www.zillow.com/homedetails/4-Outlaw-Way-LOT-4-Land-O-Lakes-FL-34639/466707854_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-446018929",
+      "title": "5247 BOARDWALK STREET LOT 3, HOLIDAY, FL 34690",
+      "county": "Pasco",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/5247-Boardwalk-St-3-Holiday-FL-34690/446018929_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-121061212",
+      "title": "6734 Amanda Vista Cir, Land O Lakes, FL 34637",
+      "county": "Pasco",
+      "price": 185000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6734-Amanda-Vista-Cir-Land-O-Lakes-FL-34637/121061212_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-462262188",
+      "title": "0 GALL BOULEVARD LOT 5, ZEPHYRHILLS, FL 33542",
+      "county": "Pasco",
+      "price": 200000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Gall-Blvd-LOT-5-Zephyrhills-FL-33542/462262188_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-466759225",
+      "title": "Lot 62 ODIN WAY LOT 62, NEW PORT RICHEY, FL 34652",
+      "county": "Pasco",
+      "price": 309900,
+      "sourceUrl": "https://www.zillow.com/homedetails/62-Odin-Way-New-Pt-Richey-FL-34652/466759225_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
+    {
+      "id": "zillow-460742178",
+      "title": "6517 TOWER DRIVE LOT 1, HUDSON, FL 34667",
+      "county": "Pasco",
+      "price": 99900,
+      "sourceUrl": "https://www.zillow.com/homedetails/6517-Tower-Dr-LOT-1-Hudson-FL-34667/460742178_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-30T22:55:23.069Z"
+    },
     {
       "id": "zillow-45221305",
       "title": "955 Chickasaw Ave, Labelle, FL 33935",
@@ -2428,699 +3133,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/0-Janet-Ave-Interlachen-FL-32148/2125552880_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99847707",
-      "title": "102 OLEANDER Lane, Georgetown, FL 32139",
-      "county": "Putnam",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/102-Oleander-Ln-Georgetown-FL-32139/99847707_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466870731",
-      "title": "000-5 County Road 308, Crescent City, FL 32112",
-      "county": "Putnam",
-      "price": 165000,
-      "sourceUrl": "https://www.zillow.com/homedetails/000-5-County-Road-308-Crescent-City-FL-32112/466870731_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466886915",
-      "title": "ALTURAS BABSON PARK CUTOFF LOT 99, LAKE WALES, FL 33859",
-      "county": "Polk",
-      "price": 59000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Alturas-Babson-Park-Cutoff-Rd-LOT-99-Lake-Wales-FL-33859/466886915_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466881480",
-      "title": "LAKE LOWERY RD LOT 206, HAINES CITY, FL 33844",
-      "county": "Polk",
-      "price": 44000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Lake-Lowery-Rd-LOT-206-Haines-City-FL-33844/466881480_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-98430861",
-      "title": "212 Idaho Ave, Lakeland, FL 33801",
-      "county": "Polk",
-      "price": 39900,
-      "sourceUrl": "https://www.zillow.com/homedetails/212-Idaho-Ave-Lakeland-FL-33801/98430861_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466802830",
-      "title": "1911 MANATEE DRIVE LOT 6, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 62000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1911-Manatee-Dr-LOT-6-Kissimmee-FL-34759/466802830_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466869183",
-      "title": "000-1 County Road 308, Crescent City, FL 32112",
-      "county": "Putnam",
-      "price": 100000,
-      "sourceUrl": "https://www.zillow.com/homedetails/000-1-County-Road-308-Crescent-City-FL-32112/466869183_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466821673",
-      "title": "MT OLIVE ROAD LOT 1, POLK CITY, FL 33868",
-      "county": "Polk",
-      "price": 40000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Mount-Olive-Rd-LOT-1-Polk-City-FL-33868/466821673_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466829750",
-      "title": "0 EAGLE LAKE LOOP ROAD LOT 45, EAGLE LAKE, FL 33839",
-      "county": "Polk",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-45-Eagle-Lake-FL-33839/466829750_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2066658289",
-      "title": "0 CIRCLE FOUR DRIVE LOT 2, HAINES CITY, FL 33844",
-      "county": "Polk",
-      "price": 135000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Circle-Four-Dr-LOT-2-Haines-City-FL-33844/2066658289_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-236935317",
-      "title": "12665 OLD GRADE ROAD, POLK CITY, FL 33868",
-      "county": "Polk",
-      "price": 385000,
-      "sourceUrl": "https://www.zillow.com/homedetails/12665-Old-Grade-Rd-Polk-City-FL-33868/236935317_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466829704",
-      "title": "0 EAGLE LAKE LOOP ROAD LOT 44, EAGLE LAKE, FL 33839",
-      "county": "Polk",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-44-Eagle-Lake-FL-33839/466829704_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466829584",
-      "title": "0 EAGLE LAKE LOOP ROAD LOT 43, EAGLE LAKE, FL 33839",
-      "county": "Polk",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Eagle-Lake-Loop-Rd-LOT-43-Eagle-Lake-FL-33839/466829584_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2053304587",
-      "title": "503 WATERFERN TRAIL DRIVE LOT 62, AUBURNDALE, FL 33823",
-      "county": "Polk",
-      "price": 69900,
-      "sourceUrl": "https://www.zillow.com/homedetails/503-Waterfern-Trail-Dr-62-Auburndale-FL-33823/2053304587_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99785548",
-      "title": "876 Lake Shore Ter, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/876-Lake-Shore-Ter-Interlachen-FL-32148/99785548_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2053301396",
-      "title": "546 ADAMS VIEW LANE LOT 241, AUBURNDALE, FL 33823",
-      "county": "Polk",
-      "price": 69900,
-      "sourceUrl": "https://www.zillow.com/homedetails/546-Adams-View-Ln-241-Auburndale-FL-33823/2053301396_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-335673148",
-      "title": "242 LAKEVIEW Drive, Satsuma, FL 32189",
-      "county": "Putnam",
-      "price": 37900,
-      "sourceUrl": "https://www.zillow.com/homedetails/242-Lakeview-Dr-Satsuma-FL-32189/335673148_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99820539",
-      "title": "104 DOGWOOD Avenue, Georgetown, FL 32139",
-      "county": "Putnam",
-      "price": 33000,
-      "sourceUrl": "https://www.zillow.com/homedetails/104-Dogwood-Ave-Georgetown-FL-32139/99820539_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99795553",
-      "title": "121 ROANOKE Avenue, Satsuma, FL 32189",
-      "county": "Putnam",
-      "price": 19500,
-      "sourceUrl": "https://www.zillow.com/homedetails/121-Roanoke-Ave-Satsuma-FL-32189/99795553_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99849476",
-      "title": "134 AMBROSE Avenue, Satsuma, FL 32189",
-      "county": "Putnam",
-      "price": 9500,
-      "sourceUrl": "https://www.zillow.com/homedetails/134-Ambrose-Ave-Satsuma-FL-32189/99849476_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-443258964",
-      "title": "00 ARDEN STREET LOT 27, GEORGETOWN, FL 32139",
-      "county": "Putnam",
-      "price": 13000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Arden-St-27-Georgetown-FL-32139/443258964_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-442731867",
-      "title": "0 SE 10TH Street, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 3650,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-10th-St-Interlachen-FL-32148/442731867_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466829502",
-      "title": "410 S 7TH AVENUE LOT 13, BARTOW, FL 33830",
-      "county": "Polk",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/410-S-7th-Ave-LOT-13-Bartow-FL-33830/466829502_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-456704155",
-      "title": "119 TEMPLE AVENUE LOT 2, CRESCENT CITY, FL 32112",
-      "county": "Putnam",
-      "price": 11000,
-      "sourceUrl": "https://www.zillow.com/homedetails/119-Temple-Ave-LOT-2-Crescent-City-FL-32112/456704155_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-439980175",
-      "title": "000 BUMPY Road, Melrose, FL 32666",
-      "county": "Putnam",
-      "price": 149900,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Bumpy-Rd-Melrose-FL-32666/439980175_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99833471",
-      "title": "207 WARD Avenue, Crescent City, FL 32112",
-      "county": "Putnam",
-      "price": 7000,
-      "sourceUrl": "https://www.zillow.com/homedetails/207-Ward-Ave-Crescent-City-FL-32112/99833471_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-440055651",
-      "title": "00 MAIN ROAD LOT 42, INTERLACHEN, FL 32148",
-      "county": "Putnam",
-      "price": 17000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Main-Rd-42-Interlachen-FL-32148/440055651_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99780949",
-      "title": "108 DOGWOOD Alley, Georgetown, FL 32139",
-      "county": "Putnam",
-      "price": 33000,
-      "sourceUrl": "https://www.zillow.com/homedetails/108-Dogwood-Ave-Georgetown-FL-32139/99780949_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99862113",
-      "title": "106 DOGWOOD Avenue, Georgetown, FL 32139",
-      "county": "Putnam",
-      "price": 33000,
-      "sourceUrl": "https://www.zillow.com/homedetails/106-Dogwood-Ave-Georgetown-FL-32139/99862113_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-303912999",
-      "title": "160 EDGEMERE Drive, Georgetown, FL 32139",
-      "county": "Putnam",
-      "price": 60000,
-      "sourceUrl": "https://www.zillow.com/homedetails/160-Edgemere-Dr-Georgetown-FL-32139/303912999_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-457013770",
-      "title": "00 KIN STREET LOT 20, INTERLACHEN, FL 32148",
-      "county": "Putnam",
-      "price": 12900,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Kin-St-LOT-20-Interlachen-FL-32148/457013770_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-401812291",
-      "title": "119 GRANDALE STREET LOT 176, GEORGETOWN, FL 32139",
-      "county": "Putnam",
-      "price": 8500,
-      "sourceUrl": "https://www.zillow.com/homedetails/119-Grandale-St-176-Georgetown-FL-32139/401812291_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466787433",
-      "title": "1398 E JOHNSON AVENUE LOT 29, HAINES CITY, FL 33844",
-      "county": "Polk",
-      "price": 627650,
-      "sourceUrl": "https://www.zillow.com/homedetails/1398-E-Johnson-Ave-LOT-29-Haines-City-FL-33844/466787433_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466834404",
-      "title": "POLK AVE LOT 1, HAWTHORNE, FL 32640",
-      "county": "Putnam",
-      "price": 9900,
-      "sourceUrl": "https://www.zillow.com/homedetails/Polk-Ave-LOT-1-Hawthorne-FL-32640/466834404_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466798279",
-      "title": "EDWARD LOT 2, INTERLACHEN, FL 32148",
-      "county": "Putnam",
-      "price": 8500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Edward-St-LOT-2-Interlachen-FL-32148/466798279_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466798151",
-      "title": "EDWARD LOT 21, INTERLACHEN, FL 32148",
-      "county": "Putnam",
-      "price": 8500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Edward-St-LOT-21-Interlachen-FL-32148/466798151_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-457436664",
-      "title": "3023 WOOD DUCK DRIVE LOT 145, POLK CITY, FL 33868",
-      "county": "Polk",
-      "price": 299900,
-      "sourceUrl": "https://www.zillow.com/homedetails/3023-Wood-Duck-Dr-LOT-145-Polk-City-FL-33868/457436664_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2065362211",
-      "title": "000 N 1ST Street, Palatka, FL 32177",
-      "county": "Putnam",
-      "price": 199900,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-N-1st-St-Palatka-FL-32177/2065362211_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-456783132",
-      "title": "128 CEDAR Street, Crescent City, FL 32112",
-      "county": "Putnam",
-      "price": 19900,
-      "sourceUrl": "https://www.zillow.com/homedetails/128-Cedar-St-Crescent-City-FL-32112/456783132_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99792432",
-      "title": "202 BLOSSOM Street, Florahome, FL 32140",
-      "county": "Putnam",
-      "price": 27900,
-      "sourceUrl": "https://www.zillow.com/homedetails/202-Blossom-St-Florahome-FL-32140/99792432_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-442021953",
-      "title": "4359 JULIANA LAKE DRIVE LOT 88, AUBURNDALE, FL 33823",
-      "county": "Polk",
-      "price": 184900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4359-Juliana-Lake-Dr-88-Auburndale-FL-33823/442021953_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466777104",
-      "title": "16950 County Road 630 #94, Lake Wales, FL 33898",
-      "county": "Polk",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/16950-County-Road-630-94-Lake-Wales-FL-33898/466777104_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99847422",
-      "title": "100 SIESTA Circle, Welaka, FL 32193",
-      "county": "Putnam",
-      "price": 20000,
-      "sourceUrl": "https://www.zillow.com/homedetails/100-Siesta-Cir-Welaka-FL-32193/99847422_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466755950",
-      "title": "119 MIAMI AVENUE LOT 30, PALATKA, FL 32177",
-      "county": "Putnam",
-      "price": 5000,
-      "sourceUrl": "https://www.zillow.com/homedetails/119-Miami-Ave-LOT-30-Palatka-FL-32177/466755950_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99855317",
-      "title": "118 RHINE Street, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 26000,
-      "sourceUrl": "https://www.zillow.com/homedetails/118-Rhine-St-Interlachen-FL-32148/99855317_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2083755736",
-      "title": "0 6th Street, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 24500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-6th-St-Interlachen-FL-32148/2083755736_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99777339",
-      "title": "301 N West St, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 120000,
-      "sourceUrl": "https://www.zillow.com/homedetails/301-N-West-St-Interlachen-FL-32148/99777339_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99831775",
-      "title": "205 N West St, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 120000,
-      "sourceUrl": "https://www.zillow.com/homedetails/205-N-West-St-Interlachen-FL-32148/99831775_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99842017",
-      "title": "305 N West St, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 120000,
-      "sourceUrl": "https://www.zillow.com/homedetails/305-N-West-St-Interlachen-FL-32148/99842017_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-443079711",
-      "title": "0 N West St, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 330000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-N-West-St-Interlachen-FL-32148/443079711_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466783343",
-      "title": "107 KINGFISH AVENUE LOT 5, PALATKA, FL 32177",
-      "county": "Putnam",
-      "price": 44000,
-      "sourceUrl": "https://www.zillow.com/homedetails/107-Kingfish-Ave-LOT-5-Palatka-FL-32177/466783343_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466865705",
-      "title": "MOUNTAIN LAKE CUT OFF ROAD LOT 043010, WINTER HAVEN, FL 33884",
-      "county": "Polk",
-      "price": 450000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Mountain-Lake-Cut-Off-Rd-LOT-43010-Lake-Wales-FL-33859/466865705_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-443834705",
-      "title": "0 UNASSIGNED, Stuart, FL 34997",
-      "county": "Martin",
-      "price": 160000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Unassigned-Stuart-FL-34997/443834705_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-99727969",
-      "title": "1328 NW Charlie Green Drive, Stuart, FL 34994",
-      "county": "Martin",
-      "price": 94900,
-      "sourceUrl": "https://www.zillow.com/homedetails/1328-NW-Charlie-Green-Dr-Stuart-FL-34994/99727969_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-99718626",
-      "title": "18883 SE Old Trail Dr, Jupiter, FL 33478",
-      "county": "Martin",
-      "price": 675000,
-      "sourceUrl": "https://www.zillow.com/homedetails/18883-SE-Old-Trail-Dr-Jupiter-FL-33478/99718626_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-319915545",
-      "title": "8686 SE Lyons Street, Hobe Sound, FL 33455",
-      "county": "Martin",
-      "price": 299000,
-      "sourceUrl": "https://www.zillow.com/homedetails/8686-SE-Lyons-St-Hobe-Sound-FL-33455/319915545_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2102544212",
-      "title": "0 SE Lyons Street, Hobe Sound, FL 33455",
-      "county": "Martin",
-      "price": 295000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-Lyons-St-Hobe-Sound-FL-33455/2102544212_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466745733",
-      "title": "0 FORT HILL ROAD LOT 117, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 43000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Fort-Hill-Rd-LOT-117-Saint-Cloud-FL-34771/466745733_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-452305976",
-      "title": "7300 SW CONNERS HIGHWAY LOT 22, OKEECHOBEE, FL 34974",
-      "county": "Martin",
-      "price": 155000,
-      "sourceUrl": "https://www.zillow.com/homedetails/7300-SW-Conners-Hwy-22-Okeechobee-FL-34974/452305976_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-99705929",
-      "title": "14818 SW 170TH, Indiantown, FL 34956",
-      "county": "Martin",
-      "price": 145000,
-      "sourceUrl": "https://www.zillow.com/homedetails/14818-SW-170th-Ave-Indiantown-FL-34956/99705929_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2071248458",
-      "title": "10241 SW CITRUS Boulevard, Palm City, FL 34990",
-      "county": "Martin",
-      "price": 1010000,
-      "sourceUrl": "https://www.zillow.com/homedetails/10241-SW-Citrus-Blvd-Palm-City-FL-34990/2071248458_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466745734",
-      "title": "0 NOVA ROAD LOT 257, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Nova-Rd-LOT-257-Saint-Cloud-FL-34771/466745734_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-338137542",
-      "title": "6027 SW HIDDEN LAKE Lane, Palm City, FL 34990",
-      "county": "Martin",
-      "price": 799000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6027-SW-Hidden-Lake-Ln-Palm-City-FL-34990/338137542_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466745770",
-      "title": "17TH AVENUE LOT 134, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 117000,
-      "sourceUrl": "https://www.zillow.com/homedetails/17th-St-LOT-134-Saint-Cloud-FL-34769/466745770_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466517106",
-      "title": "KENANSVILLE ROAD LOT C, OKEECHOBEE, FL 34972",
-      "county": "Osceola",
-      "price": 19500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Kenansville-Rd-LOT-C-Okeechobee-FL-34972/466517106_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466502180",
-      "title": "KENANSVILLE ROAD LOT C, OKEECHOBEE, FL 34972",
-      "county": "Osceola",
-      "price": 19500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Kenansville-Rd-LOT-C-Okeechobee-FL-34972/466502180_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466181338",
-      "title": "546 SW Halpatiokee St, Stuart, FL 34994",
-      "county": "Martin",
-      "price": 350000,
-      "sourceUrl": "https://www.zillow.com/homedetails/546-SW-Halpatiokee-St-Stuart-FL-34994/466181338_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-465423143",
-      "title": "00 UNASSIGNED Poinciana Gardens, Hobe Sound, FL 33455",
-      "county": "Martin",
-      "price": 49999,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Unassigned-Poinciana-Gdns-Hobe-Sound-FL-33455/465423143_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-130961088",
-      "title": "750 GOLDEN BEAR DRIVE LOT 268, KISSIMMEE, FL 34747",
-      "county": "Osceola",
-      "price": 174000,
-      "sourceUrl": "https://www.zillow.com/homedetails/750-Golden-Bear-Dr-LOT-268-Reunion-FL-34747/130961088_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2067118353",
-      "title": "MOORE STREET LOT 6, ST CLOUD, FL 34771",
-      "county": "Osceola",
-      "price": 1090000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Moore-St-LOT-6-Saint-Cloud-FL-34771/2067118353_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466651053",
-      "title": "0 LOT 99, ST CLOUD, FL 34772",
-      "county": "Osceola",
-      "price": 99000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-99th-St-Cloud-FL-34772/466651053_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-2070606213",
-      "title": "0 Owens Rd, Saint Cloud, FL 34773",
-      "county": "Osceola",
-      "price": 25000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Owens-Rd-Saint-Cloud-FL-34773/2070606213_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-442680044",
-      "title": "9501 SW FOX BROWN Road, Indiantown, FL 34956",
-      "county": "Martin",
-      "price": 1950000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9501-SW-Fox-Brown-Rd-Indiantown-FL-34956/442680044_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466745740",
-      "title": "7TH AVENUE LOT 11, ST CLOUD, FL 34769",
-      "county": "Osceola",
-      "price": 39900,
-      "sourceUrl": "https://www.zillow.com/homedetails/7th-St-LOT-11-Saint-Cloud-FL-34769/466745740_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466676318",
-      "title": "6054 JOURNIGAN ROAD LOT 0000, ST CLOUD, FL 34773",
-      "county": "Osceola",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6054-Journigan-Rd-LOT-0-Saint-Cloud-FL-34773/466676318_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466676320",
-      "title": "6056 JOURNIGAN ROAD LOT 0000, ST CLOUD, FL 34773",
-      "county": "Osceola",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6056-Journigan-Rd-LOT-0-Saint-Cloud-FL-34773/466676320_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
-    },
-    {
-      "id": "zillow-466676244",
-      "title": "CAMP CYPRESS ROAD LOT 0000, ST CLOUD, FL 34773",
-      "county": "Osceola",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Camp-Cypress-Rd-LOT-0-Saint-Cloud-FL-34773/466676244_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-22T18:00:00.996Z"
     }
   ]
 }
