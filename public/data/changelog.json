@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2026-12-31T18:52:00.209Z",
+      "provider": "openwebninja",
+      "total": 1551,
+      "included": 1180,
+      "excluded": 371,
+      "rvLots": 0,
+      "rawLand": 1551,
+      "added": 21,
+      "removed": 21,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-30T22:55:23.069Z",
       "provider": "openwebninja",
       "total": 1551,
@@ -434,6 +446,195 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-2054321849",
+      "title": "1034 BRIARWOOD DRIVE LOT 19, WAUCHULA, FL 33873",
+      "county": "Hardee",
+      "price": 49500,
+      "sourceUrl": "https://www.zillow.com/homedetails/1034-Briarwood-Dr-19-Wauchula-FL-33873/2054321849_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-466200026",
+      "title": "W PINEAPPLE STREET LOT 8, BOWLING GREEN, FL 33834",
+      "county": "Hardee",
+      "price": 28000,
+      "sourceUrl": "https://www.zillow.com/homedetails/W-Pineapple-St-LOT-8-Bowling-Green-FL-33834/466200026_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-466044015",
+      "title": "1001 W Main St, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 199000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1001-W-Main-St-Wauchula-FL-33873/466044015_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-462894899",
+      "title": "W Main St, Bowling Green, FL 33834",
+      "county": "Hardee",
+      "price": 300000,
+      "sourceUrl": "https://www.zillow.com/homedetails/W-Main-St-Bowling-Green-FL-33834/462894899_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-462888356",
+      "title": "Tom Bryan Rd, Zolfo Springs, FL 33890",
+      "county": "Hardee",
+      "price": 219000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Tom-Bryan-Rd-Zolfo-Springs-FL-33890/462888356_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-460454504",
+      "title": "State Route 66, Zolfo Springs, FL 33890",
+      "county": "Hardee",
+      "price": 282900,
+      "sourceUrl": "https://www.zillow.com/homedetails/State-Route-66-Zolfo-Springs-FL-33890/460454504_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-44785012",
+      "title": "698 HYDE STREET, WAUCHULA, FL 33873",
+      "county": "Hardee",
+      "price": 11500,
+      "sourceUrl": "https://www.zillow.com/homedetails/698-Hyde-St-Wauchula-FL-33873/44785012_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-466300325",
+      "title": "1223 Weston Ct, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 24900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1223-Weston-Ct-Wauchula-FL-33873/466300325_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-465756792",
+      "title": "JOHNS ROAD, WAUCHULA, FL 33873",
+      "county": "Hardee",
+      "price": 408000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Johns-Rd-Wauchula-FL-33873/465756792_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-465686440",
+      "title": "PARCEL Terrell Rd #C, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 95000,
+      "sourceUrl": "https://www.zillow.com/homedetails/PARCEL-Terrell-Rd-C-Wauchula-FL-33873/465686440_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-465682362",
+      "title": "Johns Rd, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 408000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Johns-Rd-Wauchula-FL-33873/465682362_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-464711940",
+      "title": "CR 665, ONA, FL 33865",
+      "county": "Hardee",
+      "price": 161999,
+      "sourceUrl": "https://www.zillow.com/homedetails/665-Cr-Ona-FL-33865/464711940_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-466441649",
+      "title": "716 Pasofino Dr, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 665000,
+      "sourceUrl": "https://www.zillow.com/homedetails/716-Pasofino-Dr-Wauchula-FL-33873/466441649_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-465238666",
+      "title": "0 BRIDGES ROAD, ONA, FL 33865",
+      "county": "Hardee",
+      "price": 650000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Bridges-Rd-Ona-FL-33865/465238666_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-463962115",
+      "title": "Bailey Rd N, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 139000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Bailey-Rd-N-Wauchula-FL-33873/463962115_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-459865950",
+      "title": "Palmetto St W, Wauchula, FL 33873",
+      "county": "Hardee",
+      "price": 150000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Palmetto-St-W-Wauchula-FL-33873/459865950_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-466416085",
+      "title": "2 Pine Level Rd, Ona, FL 33865",
+      "county": "Hardee",
+      "price": 129000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2-Pine-Level-Rd-Ona-FL-33865/466416085_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-2064410171",
+      "title": "0 Pine Level Rd, Ona, FL 33865",
+      "county": "Hardee",
+      "price": 129000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-Pine-Level-Rd-Ona-FL-33865/2064410171_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-99676095",
+      "title": "2917 Birdie Dr, Bowling Green, FL 33834",
+      "county": "Hardee",
+      "price": 43000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2917-Birdie-Dr-Bowling-Green-FL-33834/99676095_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-460909509",
+      "title": "46683 PEEPLES LANE, WAUCHULA, FL 33873",
+      "county": "Hardee",
+      "price": 350000,
+      "sourceUrl": "https://www.zillow.com/homedetails/46683-Peeples-Ln-Wauchula-FL-33873/460909509_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
+    {
+      "id": "zillow-460956048",
+      "title": "Gillette Rd, Zolfo Springs, FL 33890",
+      "county": "Hardee",
+      "price": 2694500,
+      "sourceUrl": "https://www.zillow.com/homedetails/Gillette-Rd-Zolfo-Springs-FL-33890/460956048_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2026-12-31T18:52:00.209Z"
+    },
     {
       "id": "zillow-46347453",
       "title": "6810 Manor Beach Rd, New Port Richey, FL 34652",
@@ -2942,195 +3143,6 @@
       "county": "Polk",
       "price": 95000,
       "sourceUrl": "https://www.zillow.com/homedetails/Sportsman-Trl-83-Lakeland-FL-33809/441126230_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2095504538",
-      "title": "0 Polk City Rd, Polk City, FL 33868",
-      "county": "Polk",
-      "price": 15000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Polk-City-Rd-Polk-City-FL-33868/2095504538_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2054329675",
-      "title": "1405 SEBRING COURT LOT 3, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 25000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1405-Sebring-Ct-3-Kissimmee-FL-34759/2054329675_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-441307174",
-      "title": "500 BALTIC PLACE LOT 1, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 30000,
-      "sourceUrl": "https://www.zillow.com/homedetails/500-Baltic-Pl-1-Kissimmee-FL-34759/441307174_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466803467",
-      "title": "RIDGE MANOR DRIVE LOT 8, LAKE WALES, FL 33853",
-      "county": "Polk",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Ridge-Manor-Dr-LOT-8-Lake-Wales-FL-33853/466803467_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466799877",
-      "title": "ALLAMANDA DRIVE LOT 10, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 9000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Allamanda-Dr-LOT-10-Indian-Lake-Estates-FL-33855/466799877_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99828544",
-      "title": "220 COMO Circle, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 9500,
-      "sourceUrl": "https://www.zillow.com/homedetails/220-Como-Cir-Interlachen-FL-32148/99828544_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-47314231",
-      "title": "Lake Fox Cir, Winter Haven, FL 33884",
-      "county": "Polk",
-      "price": 45000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Lake-Fox-Cir-Winter-Haven-FL-33884/47314231_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-98461602",
-      "title": "RIO GRANDE DRIVE, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 32000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Rio-Grande-Dr-Poinciana-FL-34759/98461602_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2053319289",
-      "title": "1318 HOMOSASSA DRIVE LOT 23, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 58900,
-      "sourceUrl": "https://www.zillow.com/homedetails/1318-Homosassa-Dr-23-Kissimmee-FL-34759/2053319289_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2091844224",
-      "title": "0 CAMELLIA Drive, Indian Lake Estates, FL 33855",
-      "county": "Polk",
-      "price": 32900,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Camellia-Dr-Indian-Lake-Estates-FL-33855/2091844224_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-441303615",
-      "title": "0000 KINGSTON Boulevard, Satsuma, FL 32189",
-      "county": "Putnam",
-      "price": 15000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Kingston-Blvd-Satsuma-FL-32189/441303615_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466868015",
-      "title": "0 ROBIN Road, Pomona Park, FL 32181",
-      "county": "Putnam",
-      "price": 39995,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Robin-Rd-Pomona-Park-FL-32181/466868015_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-401683469",
-      "title": "0 WINDY HILLS Road, Hawthorne, FL 32640",
-      "county": "Putnam",
-      "price": 62000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Windy-Hills-Rd-Hawthorne-FL-32640/401683469_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2069011412",
-      "title": "0 SCHAFFER Street, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 10000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Schaffer-St-Interlachen-FL-32148/2069011412_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466864657",
-      "title": "2799 R E BYRD ROAD LOT 299, FROSTPROOF, FL 33843",
-      "county": "Polk",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2799-R-E-Byrd-Rd-LOT-299-Frostproof-FL-33843/466864657_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466764875",
-      "title": "DEER ROAD LOT 47, FROSTPROOF, FL 33843",
-      "county": "Polk",
-      "price": 50000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Deer-Rd-LOT-47-Frostproof-FL-33843/466764875_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-98477325",
-      "title": "TIMBER SHORES ROAD, LAKE WALES, FL 33898",
-      "county": "Polk",
-      "price": 18000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Timber-Shores-Rd-Lake-Wales-FL-33898/98477325_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-451080688",
-      "title": "409 MULBERRY COURT LOT 9, KISSIMMEE, FL 34759",
-      "county": "Polk",
-      "price": 38000,
-      "sourceUrl": "https://www.zillow.com/homedetails/409-Mulberry-Ct-9-Kissimmee-FL-34759/451080688_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466826355",
-      "title": "RIO GRANDE DRIVE LOT 1, POINCIANA, FL 34759",
-      "county": "Polk",
-      "price": 32000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Rio-Grande-Dr-LOT-1-Kissimmee-FL-34759/466826355_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-99847885",
-      "title": "317 MASSACHUSETTS Avenue, Hawthorne, FL 32640",
-      "county": "Putnam",
-      "price": 4500,
-      "sourceUrl": "https://www.zillow.com/homedetails/317-Massachusetts-Ave-Hawthorne-FL-32640/99847885_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-2125552880",
-      "title": "00 JANET Avenue, Interlachen, FL 32148",
-      "county": "Putnam",
-      "price": 9500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Janet-Ave-Interlachen-FL-32148/2125552880_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-23T17:56:45.581Z"
     }
