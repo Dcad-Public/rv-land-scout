@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2027-01-01T18:54:01.195Z",
+      "provider": "openwebninja",
+      "total": 1551,
+      "included": 1184,
+      "excluded": 367,
+      "rvLots": 0,
+      "rawLand": 1551,
+      "added": 64,
+      "removed": 64,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2026-12-31T18:52:00.209Z",
       "provider": "openwebninja",
       "total": 1551,
@@ -446,6 +458,582 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-448668231",
+      "title": "2803 12TH STREET W LOT 19, PALMETTO, FL 34221",
+      "county": "Manatee",
+      "price": 65000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2803-12th-St-W-19-Palmetto-FL-34221/448668231_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2053305362",
+      "title": "5731 ALMAR DRIVE LOT 35, PUNTA GORDA, FL 33950",
+      "county": "Charlotte",
+      "price": 549000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5731-Almar-Dr-35-Punta-Gorda-FL-33950/2053305362_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-446921706",
+      "title": "23320 ALASKA AVENUE LOT 6, PORT CHARLOTTE, FL 33952",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/23320-Alaska-Ave-6-Pt-Charlotte-FL-33952/446921706_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441287448",
+      "title": "12263 HELICON AVENUE LOT 3, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 19900,
+      "sourceUrl": "https://www.zillow.com/homedetails/12263-Helicon-Ave-3-Pt-Charlotte-FL-33981/441287448_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467043144",
+      "title": "12255 HELICON AVENUE LOT 2, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 19900,
+      "sourceUrl": "https://www.zillow.com/homedetails/12255-Helicon-Ave-LOT-2-Port-Charlotte-FL-33981/467043144_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467029044",
+      "title": "7075 EMBRY STREET LOT 17, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 19900,
+      "sourceUrl": "https://www.zillow.com/homedetails/7075-Embry-St-LOT-17-Port-Charlotte-FL-33981/467029044_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103047944",
+      "title": "28159 Barstow Dr, Punta Gorda, FL 33955",
+      "county": "Charlotte",
+      "price": 7499,
+      "sourceUrl": "https://www.zillow.com/homedetails/28159-Barstow-Dr-Punta-Gorda-FL-33955/103047944_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441427439",
+      "title": "5056 SAN MASSIMO DRIVE LOT 119, PUNTA GORDA, FL 33950",
+      "county": "Charlotte",
+      "price": 325000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5056-San-Massimo-Dr-119-Punta-Gorda-FL-33950/441427439_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103159844",
+      "title": "9364 Wacker Ter, Pt Charlotte, FL 33981",
+      "county": "Charlotte",
+      "price": 22500,
+      "sourceUrl": "https://www.zillow.com/homedetails/9364-Wacker-Ter-Pt-Charlotte-FL-33981/103159844_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2054324392",
+      "title": "17112 EUGENE AVENUE LOT 11, PORT CHARLOTTE, FL 33954",
+      "county": "Charlotte",
+      "price": 25000,
+      "sourceUrl": "https://www.zillow.com/homedetails/17112-Eugene-Ave-11-Pt-Charlotte-FL-33954/2054324392_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441214557",
+      "title": "3519 DWIGHT STREET LOT 15, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 14500,
+      "sourceUrl": "https://www.zillow.com/homedetails/3519-Dwight-St-15-Pt-Charlotte-FL-33981/441214557_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-447681839",
+      "title": "3519 & 3527 DWIGHT STREET LOT 15, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3519-3527-Dwight-St-15-Pt-Charlotte-FL-33981/447681839_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-447681840",
+      "title": "3527 DWIGHT STREET LOT 14, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 14500,
+      "sourceUrl": "https://www.zillow.com/homedetails/3527-Dwight-St-14-Pt-Charlotte-FL-33981/447681840_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103037849",
+      "title": "12476 Sunniland Ave, Port Charlotte, FL 33981",
+      "county": "Charlotte",
+      "price": 10000,
+      "sourceUrl": "https://www.zillow.com/homedetails/12476-Sunniland-Ave-Port-Charlotte-FL-33981/103037849_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467021243",
+      "title": "630 COMO COURT LOT 26, PUNTA GORDA, FL 33950",
+      "county": "Charlotte",
+      "price": 495000,
+      "sourceUrl": "https://www.zillow.com/homedetails/630-Como-Ct-LOT-26-Punta-Gorda-FL-33950/467021243_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045876",
+      "title": "3329 TIFFINY STREET LOT 13, PORT CHARLOTTE, FL 33980",
+      "county": "Charlotte",
+      "price": 23900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3329-Tiffiny-St-LOT-13-Punta-Gorda-FL-33980/467045876_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2054319077",
+      "title": "4 CALAMONDIN WAY LOT 11, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 17500,
+      "sourceUrl": "https://www.zillow.com/homedetails/4-Calamondin-Way-11-Placida-FL-33946/2054319077_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2060431519",
+      "title": "811 Yellowtail Ln, Punta Gorda, FL 33982",
+      "county": "Charlotte",
+      "price": 12900,
+      "sourceUrl": "https://www.zillow.com/homedetails/811-Yellowtail-Ln-Punta-Gorda-FL-33982/2060431519_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-450297195",
+      "title": "8523 GASPARILLA ROAD LOT 9, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 74000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8523-Gasparilla-Rd-9-Pt-Charlotte-FL-33981/450297195_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103116956",
+      "title": "1467 Beacon Dr, Port Charlotte, FL 33952",
+      "county": "Charlotte",
+      "price": 36900,
+      "sourceUrl": "https://www.zillow.com/homedetails/1467-Beacon-Dr-Port-Charlotte-FL-33952/103116956_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103147723",
+      "title": "3329 TIFFINY Street, Port Charlotte, FL 33980",
+      "county": "Charlotte",
+      "price": 23900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3329-Tiffiny-St-Punta-Gorda-FL-33980/103147723_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-103069840",
+      "title": "573 Norwood St NW, Port Charlotte, FL 33952",
+      "county": "Charlotte",
+      "price": 24900,
+      "sourceUrl": "https://www.zillow.com/homedetails/573-Norwood-St-NW-Port-Charlotte-FL-33952/103069840_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2054321043",
+      "title": "117 BAYTREE DRIVE LOT 15, ROTONDA WEST, FL 33947",
+      "county": "Charlotte",
+      "price": 27900,
+      "sourceUrl": "https://www.zillow.com/homedetails/117-Baytree-Dr-15-Rotonda-West-FL-33947/2054321043_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-345331686",
+      "title": "11 BANK COURT LOT 98, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/11-Bank-Ct-98-Placida-FL-33946/345331686_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2053288345",
+      "title": "5 DUCK COURT LOT 42, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 30000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5-Duck-Ct-42-Placida-FL-33946/2053288345_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045564",
+      "title": "2 DOG COURT LOT 39, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/2-Dog-Ct-LOT-39-Placida-FL-33946/467045564_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045554",
+      "title": "23 TOPSIDE ROAD LOT 186, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/23-Topside-Rd-LOT-186-Placida-FL-33946/467045554_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441315835",
+      "title": "4 BINNACLE ROAD LOT 126, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/4-Binnacle-Rd-126-Placida-FL-33946/441315835_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045428",
+      "title": "37 LATEEN SAIL DRIVE LOT 12, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/37-Lateen-Sail-Dr-LOT-12-Placida-FL-33946/467045428_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045397",
+      "title": "26 PENNANT COURT LOT 1, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/26-Pennant-Ct-LOT-1-Placida-FL-33946/467045397_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467045398",
+      "title": "1 ADRIFT COURT LOT 141, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 32500,
+      "sourceUrl": "https://www.zillow.com/homedetails/1-Adrift-Ct-LOT-141-Placida-FL-33946/467045398_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2053342105",
+      "title": "13692 WALLEYE WAY LOT 102, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 29000,
+      "sourceUrl": "https://www.zillow.com/homedetails/13692-Walleye-Way-102-Placida-FL-33946/2053342105_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-345333034",
+      "title": "12 TRIM COURT LOT 56, PLACIDA, FL 33946",
+      "county": "Charlotte",
+      "price": 28500,
+      "sourceUrl": "https://www.zillow.com/homedetails/12-Trim-Ct-56-Placida-FL-33946/345333034_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2054324126",
+      "title": "115 WAHOO DRIVE LOT 46, ROTONDA WEST, FL 33947",
+      "county": "Charlotte",
+      "price": 27900,
+      "sourceUrl": "https://www.zillow.com/homedetails/115-Wahoo-Dr-46-Rotonda-West-FL-33947/2054324126_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2076257430",
+      "title": "2213 Tea St, Pt Charlotte, FL 33948",
+      "county": "Charlotte",
+      "price": 99900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2213-Tea-St-Pt-Charlotte-FL-33948/2076257430_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441418663",
+      "title": "3853 155TH AVENUE E LOT 2034, PARRISH, FL 34219",
+      "county": "Manatee",
+      "price": 236000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3853-E-155th-Ave-2034-Parrish-FL-34219/441418663_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466720948",
+      "title": "1602 21ST STREET W LOT 3, PALMETTO, FL 34221",
+      "county": "Manatee",
+      "price": 275000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1602-21st-St-W-LOT-3-Palmetto-FL-34221/466720948_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-47470782",
+      "title": "5818 N LOCKWOOD RIDGE ROAD, SARASOTA, FL 34243",
+      "county": "Manatee",
+      "price": 155000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5818-N-Lockwood-Ridge-Rd-Sarasota-FL-34243/47470782_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-440719049",
+      "title": "1029 8TH AVENUE E LOT 8, BRADENTON, FL 34208",
+      "county": "Manatee",
+      "price": 84999,
+      "sourceUrl": "https://www.zillow.com/homedetails/1029-8th-Ave-E-8-Bradenton-FL-34208/440719049_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441292929",
+      "title": "456 MCCABE STREET LOT 16, PORT CHARLOTTE, FL 33953",
+      "county": "Charlotte",
+      "price": 78900,
+      "sourceUrl": "https://www.zillow.com/homedetails/456-McCabe-St-16-Pt-Charlotte-FL-33953/441292929_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2053288898",
+      "title": "1307 15TH STREET E LOT 1, BRADENTON, FL 34208",
+      "county": "Manatee",
+      "price": 110000,
+      "sourceUrl": "https://www.zillow.com/homedetails/1307-15th-St-E-1-Bradenton-FL-34208/2053288898_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466724313",
+      "title": "2920 16TH STREET W LOT 18, BRADENTON, FL 34205",
+      "county": "Manatee",
+      "price": 89000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2920-16th-St-W-LOT-18-Bradenton-FL-34205/466724313_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441299300",
+      "title": "3833 155TH AVENUE E LOT 2039, PARRISH, FL 34219",
+      "county": "Manatee",
+      "price": 275000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3833-155th-Ave-E-2039-Parrish-FL-34219/441299300_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-45708826",
+      "title": "2004 49TH STREET E, PALMETTO, FL 34221",
+      "county": "Manatee",
+      "price": 284900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2004-49th-St-E-Palmetto-FL-34221/45708826_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467030204",
+      "title": "10502 POUGHKEEPSIE CIRCLE LOT 26, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 79000,
+      "sourceUrl": "https://www.zillow.com/homedetails/10502-Poughkeepsie-Cir-LOT-26-Port-Charlotte-FL-33981/467030204_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-2074264599",
+      "title": "2212 Wakefield St, Pt Charlotte, FL 33948",
+      "county": "Charlotte",
+      "price": 99900,
+      "sourceUrl": "https://www.zillow.com/homedetails/2212-Wakefield-St-Pt-Charlotte-FL-33948/2074264599_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-440539837",
+      "title": "15908 BAYCROSS DRIVE LOT 105, LAKEWOOD RANCH, FL 34202",
+      "county": "Manatee",
+      "price": 1395000,
+      "sourceUrl": "https://www.zillow.com/homedetails/15908-Baycross-Dr-105-Bradenton-FL-34202/440539837_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441379304",
+      "title": "15104 HENNIPEN CIRCLE LOT 17, PORT CHARLOTTE, FL 33981",
+      "county": "Charlotte",
+      "price": 82900,
+      "sourceUrl": "https://www.zillow.com/homedetails/15104-Hennipen-Cir-17-Pt-Charlotte-FL-33981/441379304_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441320272",
+      "title": "28450 SABAL PALM DRIVE LOT 111, PUNTA GORDA, FL 33982",
+      "county": "Charlotte",
+      "price": 79900,
+      "sourceUrl": "https://www.zillow.com/homedetails/28450-Sabal-Palm-Dr-111-Punta-Gorda-FL-33982/441320272_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441353057",
+      "title": "4724 ALMAR DRIVE LOT 40, PUNTA GORDA, FL 33950",
+      "county": "Charlotte",
+      "price": 268800,
+      "sourceUrl": "https://www.zillow.com/homedetails/4724-Almar-Dr-40-Punta-Gorda-FL-33950/441353057_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466592543",
+      "title": "2807 AVENUE B LOT 3, HOLMES BEACH, FL 34217",
+      "county": "Manatee",
+      "price": 1000000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2807-Avenue-B-LOT-3-Bradenton-Beach-FL-34217/466592543_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441217807",
+      "title": "2911 AVENUE C LOT 5, HOLMES BEACH, FL 34217",
+      "county": "Manatee",
+      "price": 1600000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2911-Avenue-C-5-Bradenton-Beach-FL-34217/441217807_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466592457",
+      "title": "2807 AVENUE C LOT 3, HOLMES BEACH, FL 34217",
+      "county": "Manatee",
+      "price": 850000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2807-Avenue-C-LOT-3-Bradenton-Beach-FL-34217/466592457_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-89866062",
+      "title": "5925 SPENCER PARRISH ROAD 0, PARRISH, FL 34219",
+      "county": "Manatee",
+      "price": 1545000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5925-Spencer-Parrish-Rd-Parrish-FL-34219/89866062_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-441288640",
+      "title": "6915 9TH AVENUE NW LOT 4, BRADENTON, FL 34209",
+      "county": "Manatee",
+      "price": 599900,
+      "sourceUrl": "https://www.zillow.com/homedetails/6915-9th-Ave-NW-4-Bradenton-FL-34209/441288640_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-453179377",
+      "title": "107 TILLETT PLACE LOT 10, TERRA CEIA, FL 34250",
+      "county": "Manatee",
+      "price": 529000,
+      "sourceUrl": "https://www.zillow.com/homedetails/107-Tillett-Pl-10-Terra-Ceia-FL-34250/453179377_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466799641",
+      "title": "5920 and 5924 GULF OF MEXICO DRIVE 0, LONGBOAT KEY, FL 34228",
+      "county": "Manatee",
+      "price": 2395000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5920-Gulf-Of-Mexico-Dr-5924-Longboat-Key-FL-34228/466799641_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466780629",
+      "title": "6341 GULF OF MEXICO DRIVE LOT 18, LONGBOAT KEY, FL 34228",
+      "county": "Manatee",
+      "price": 13995000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6341-Gulf-Of-Mexico-Dr-LOT-18-Longboat-Key-FL-34228/466780629_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-466777191",
+      "title": "6345 GULF OF MEXICO DRIVE LOT 19, LONGBOAT KEY, FL 34228",
+      "county": "Manatee",
+      "price": 7495000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6345-Gulf-Of-Mexico-Dr-LOT-19-Longboat-Key-FL-34228/466777191_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-45794588",
+      "title": "6501 BAYOU HAMMOCK ROAD, LONGBOAT KEY, FL 34228",
+      "county": "Manatee",
+      "price": 12900000,
+      "sourceUrl": "https://www.zillow.com/homedetails/6501-Bayou-Hammock-Rd-Longboat-Key-FL-34228/45794588_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-123616735",
+      "title": "5005 GULF OF MEXICO DRIVE #7, LONGBOAT KEY, FL 34228",
+      "county": "Manatee",
+      "price": 1625000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5005-Gulf-Of-Mexico-Dr-7-Longboat-Key-FL-34228/123616735_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-45709625",
+      "title": "2904 16TH AVENUE E, PALMETTO, FL 34221",
+      "county": "Manatee",
+      "price": 1800000,
+      "sourceUrl": "https://www.zillow.com/homedetails/2904-16th-Ave-E-Palmetto-FL-34221/45709625_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-185916827",
+      "title": "8935 Bunker Hill Rd, Duette, FL 34219",
+      "county": "Manatee",
+      "price": 549000,
+      "sourceUrl": "https://www.zillow.com/homedetails/8935-Bunker-Hill-Rd-Duette-FL-34219/185916827_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
+    {
+      "id": "zillow-467047452",
+      "title": "217 Riverclub CT, PUNTA GORDA, FL 33982",
+      "county": "Charlotte",
+      "price": 159900,
+      "sourceUrl": "https://www.zillow.com/homedetails/217-Riverclub-Ct-Punta-Gorda-FL-33982/467047452_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-01T18:54:01.195Z"
+    },
     {
       "id": "zillow-2054321849",
       "title": "1034 BRIARWOOD DRIVE LOT 19, WAUCHULA, FL 33873",
@@ -2569,582 +3157,6 @@
       "sourceUrl": "https://www.zillow.com/homedetails/30-C-Cr-10-LOT-48-Bushnell-FL-33513/465992971_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-465717256",
-      "title": "9581 SE 49TH TERRACE LOT 254, WEBSTER, FL 33597",
-      "county": "Sumter",
-      "price": 214900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9581-SE-49th-Ter-LOT-254-Webster-FL-33597/465717256_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466613484",
-      "title": "3 W Gardner St, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 24900,
-      "sourceUrl": "https://www.zillow.com/homedetails/3-W-Gardner-St-Milton-FL-32583/466613484_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466616855",
-      "title": "12450 Highway 90, Holt, FL 32564",
-      "county": "Santa Rosa",
-      "price": 148500,
-      "sourceUrl": "https://www.zillow.com/homedetails/12450-Highway-90-Holt-FL-32564/466616855_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466779745",
-      "title": "9204 Pleasant Home Church Rd, Holt, FL 32564",
-      "county": "Santa Rosa",
-      "price": 49900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9204-Pleasant-Home-Church-Rd-Holt-FL-32564/466779745_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466684068",
-      "title": "5586 Woodridge Dr, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5586-Woodridge-Dr-Milton-FL-32570/466684068_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466684069",
-      "title": "5592 Woodridge Dr, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5592-Woodridge-Dr-Milton-FL-32570/466684069_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466821640",
-      "title": "NAGEL DRIVE LOT 2, MILTON, FL 32583",
-      "county": "Santa Rosa",
-      "price": 17000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Nagel-Dr-LOT-2-Milton-FL-32583/466821640_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466821636",
-      "title": "04-1 N 26th Ave #-02200-0000, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 17000,
-      "sourceUrl": "https://www.zillow.com/homedetails/04-1-N-26th-Ave-02200-0000-Milton-FL-32583/466821636_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466777681",
-      "title": "5701 Bingham Rd, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 149000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5701-Bingham-Rd-Milton-FL-32583/466777681_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-306188772",
-      "title": "Abbington Ln, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 85000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Abbington-Ln-Milton-FL-32583/306188772_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466692741",
-      "title": "Greenwood Rd Lot 1, Jay, FL 32565",
-      "county": "Santa Rosa",
-      "price": 257500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Greenwood-Rd-LOT-1-Jay-FL-32565/466692741_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466783453",
-      "title": "9204 Pleasant Home Rd, Holt, FL 32564",
-      "county": "Santa Rosa",
-      "price": 49900,
-      "sourceUrl": "https://www.zillow.com/homedetails/9204-Pleasant-Home-Rd-Holt-FL-32564/466783453_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-456267192",
-      "title": "4400 Tamarind Dr, Milton, FL 32571",
-      "county": "Santa Rosa",
-      "price": 109000,
-      "sourceUrl": "https://www.zillow.com/homedetails/4400-Tamarind-Dr-Milton-FL-32571/456267192_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466692742",
-      "title": "Greenwood Rd Lot 2, Jay, FL 32565",
-      "county": "Santa Rosa",
-      "price": 257500,
-      "sourceUrl": "https://www.zillow.com/homedetails/Greenwood-Rd-LOT-2-Jay-FL-32565/466692742_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-2104346877",
-      "title": "0 Atlas Dr, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 58800,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Atlas-Dr-Milton-FL-32583/2104346877_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466742940",
-      "title": "78 Nature Walk Dr, Jay, FL 32565",
-      "county": "Santa Rosa",
-      "price": 159000,
-      "sourceUrl": "https://www.zillow.com/homedetails/78-Nature-Walk-Dr-Jay-FL-32565/466742940_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466756051",
-      "title": "2 Wallace Lake Rd, Milton, FL 32571",
-      "county": "Santa Rosa",
-      "price": 157500,
-      "sourceUrl": "https://www.zillow.com/homedetails/2-Wallace-Lake-Rd-Milton-FL-32571/466756051_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-457239184",
-      "title": "1 Wallace Lake Rd, Milton, FL 32571",
-      "county": "Santa Rosa",
-      "price": 157500,
-      "sourceUrl": "https://www.zillow.com/homedetails/1-Wallace-Lake-Rd-Milton-FL-32571/457239184_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-103515648",
-      "title": "4921 Creekside Ln, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 54900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4921-Creekside-Ln-Milton-FL-32570/103515648_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466877247",
-      "title": "5824 Shady Bayou Ln, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 79000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5824-Shady-Bayou-Ln-Milton-FL-32583/466877247_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466916999",
-      "title": "2085 BAY POINT BOULEVARD LOT 18, MILTON, FL 32583",
-      "county": "Santa Rosa",
-      "price": 47999,
-      "sourceUrl": "https://www.zillow.com/homedetails/2085-Bay-Point-Blvd-LOT-18-Milton-FL-32583/466916999_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-442411063",
-      "title": "7120 Wells Ave, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/7120-Wells-Ave-Navarre-FL-32566/442411063_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-103559112",
-      "title": "1101 Oyster Bay Dr, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 42000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1101-Oyster-Bay-Dr-Milton-FL-32583/103559112_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47866397",
-      "title": "10080 Jeno Rd, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 88700,
-      "sourceUrl": "https://www.zillow.com/homedetails/10080-Jeno-Rd-Milton-FL-32583/47866397_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-461567647",
-      "title": "5748 WINSTON STREET LOT 122, MILTON, FL 32583",
-      "county": "Santa Rosa",
-      "price": 82999,
-      "sourceUrl": "https://www.zillow.com/homedetails/5748-Winston-St-LOT-122-Milton-FL-32583/461567647_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-448354863",
-      "title": "LOT 3 Laurel Dr, Gulf Breeze, FL 32563",
-      "county": "Santa Rosa",
-      "price": 75000,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-3-Laurel-Dr-Gulf-Breeze-FL-32563/448354863_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466833521",
-      "title": "0 Woodpecker Ln, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 188500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Woodpecker-Ln-Milton-FL-32570/466833521_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-103584840",
-      "title": "2839 Clear Lake Pl, Gulf Breeze, FL 32563",
-      "county": "Santa Rosa",
-      "price": 125000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2839-Clear-Lake-Pl-Gulf-Breeze-FL-32563/103584840_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466721421",
-      "title": "Allentown Rd, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 375000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Allentown-Rd-Milton-FL-32570/466721421_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-2060173031",
-      "title": "9851 Navarre Pkwy, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 950000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9851-Navarre-Pkwy-Navarre-FL-32566/2060173031_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-103537439",
-      "title": "1634 Lahaina Ct, Gulf Breeze, FL 32563",
-      "county": "Santa Rosa",
-      "price": 210000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1634-Lahaina-Ct-Gulf-Breeze-FL-32563/103537439_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47903351",
-      "title": "3171 Bay St, Gulf Breeze, FL 32563",
-      "county": "Santa Rosa",
-      "price": 698000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3171-Bay-St-Gulf-Breeze-FL-32563/47903351_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-461476558",
-      "title": "2900 Sandpiper Cv, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 129900,
-      "sourceUrl": "https://www.zillow.com/homedetails/2900-Sandpiper-Cv-Navarre-FL-32566/461476558_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466894412",
-      "title": "3542 SMYER DRIVE, PACE, FL 32571",
-      "county": "Santa Rosa",
-      "price": 600000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3542-Smyer-Dr-Milton-FL-32571/466894412_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466721507",
-      "title": "2648 Yellow Pine Rd, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 200000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2648-Yellow-Pine-Rd-Navarre-FL-32566/466721507_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466704510",
-      "title": "6894 Creek Bluff Dr, Milton, FL 32571",
-      "county": "Santa Rosa",
-      "price": 185000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6894-Creek-Bluff-Dr-Milton-FL-32571/466704510_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-461693733",
-      "title": "8265 Navarre Pkwy, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 125800,
-      "sourceUrl": "https://www.zillow.com/homedetails/8265-Navarre-Pkwy-Navarre-FL-32566/461693733_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47890602",
-      "title": "9751 Navarre Pkwy, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 940000,
-      "sourceUrl": "https://www.zillow.com/homedetails/9751-Navarre-Pkwy-Navarre-FL-32566/47890602_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47903363",
-      "title": "3134 Linden Ave, Gulf Breeze, FL 32563",
-      "county": "Santa Rosa",
-      "price": 195000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3134-Linden-Ave-Gulf-Breeze-FL-32563/47903363_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-462301104",
-      "title": "7706 Gulf Blvd, Navarre, FL 32566",
-      "county": "Santa Rosa",
-      "price": 849900,
-      "sourceUrl": "https://www.zillow.com/homedetails/7706-Gulf-Blvd-Navarre-FL-32566/462301104_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466844301",
-      "title": "SNOW HILL LOT 11, GENEVA, FL 32732",
-      "county": "Seminole",
-      "price": 700000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Snow-Hill-Rd-LOT-11-Geneva-FL-32732/466844301_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-466240490",
-      "title": "0 BURROWS Lane, Sanford, FL 32771",
-      "county": "Seminole",
-      "price": 41999,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Burrows-Ln-Sanford-FL-32771/466240490_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-459664035",
-      "title": "1630 MURPHY STREET LOT 48, OVIEDO, FL 32765",
-      "county": "Seminole",
-      "price": 525000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1630-Murphy-St-LOT-48-Oviedo-FL-32765/459664035_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-465351284",
-      "title": "24TH PLACE LOT 36, SANFORD, FL 32771",
-      "county": "Seminole",
-      "price": 39900,
-      "sourceUrl": "https://www.zillow.com/homedetails/E-24th-Pl-LOT-36-Sanford-FL-32771/465351284_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-447539010",
-      "title": "101 HARTWELL AVENUE LOT 10, SANFORD, FL 32771",
-      "county": "Seminole",
-      "price": 39000,
-      "sourceUrl": "https://www.zillow.com/homedetails/101-Hartwell-Ave-10-Sanford-FL-32771/447539010_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47636547",
-      "title": "1707 KIMMIE KAY DRIVE LOT 11, GENEVA, FL 32732",
-      "county": "Seminole",
-      "price": 259900,
-      "sourceUrl": "https://www.zillow.com/homedetails/1707-Kimmie-Kay-Dr-Geneva-FL-32732/47636547_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-455167540",
-      "title": "MARKER STREET, ALTAMONTE SPRINGS, FL 32701",
-      "county": "Seminole",
-      "price": 425000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Marker-St-Altamonte-Springs-FL-32701/455167540_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-99882061",
-      "title": "325 MARKER STREET, ALTAMONTE SPRINGS, FL 32701",
-      "county": "Seminole",
-      "price": 525000,
-      "sourceUrl": "https://www.zillow.com/homedetails/325-Marker-St-Altamonte-Springs-FL-32701/99882061_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-465431827",
-      "title": "N COUNTRY CLUB ROAD LOT 1, LAKE MARY, FL 32746",
-      "county": "Seminole",
-      "price": 999000,
-      "sourceUrl": "https://www.zillow.com/homedetails/N-Country-Club-Rd-LOT-1-Lake-Mary-FL-32746/465431827_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-47702247",
-      "title": "2351 Canal St, Oviedo, FL 32765",
-      "county": "Seminole",
-      "price": 280000,
-      "sourceUrl": "https://www.zillow.com/homedetails/2351-Canal-St-Oviedo-FL-32765/47702247_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-465139143",
-      "title": "ALEXANDER AVENUE LOT 20, SANFORD, FL 32771",
-      "county": "Seminole",
-      "price": 43000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Alexander-Ave-LOT-20-Sanford-FL-32771/465139143_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-456747593",
-      "title": "21 Street, Milton, FL 32570",
-      "county": "Santa Rosa",
-      "price": 10000,
-      "sourceUrl": "https://www.zillow.com/homedetails/21-Street-Milton-FL-32570/456747593_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-2109245600",
-      "title": "0 Radio Rd, Milton, FL 32583",
-      "county": "Santa Rosa",
-      "price": 79900,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-Radio-Rd-Milton-FL-32583/2109245600_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-465300423",
-      "title": "261 SEMINOLE WOODS BOULEVARD LOT 25, GENEVA, FL 32732",
-      "county": "Seminole",
-      "price": 495000,
-      "sourceUrl": "https://www.zillow.com/homedetails/261-Seminole-Woods-Blvd-LOT-25-Geneva-FL-32732/465300423_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-304860561",
-      "title": "511 Sun Ridge Pl, Altamonte Springs, FL 32714",
-      "county": "Seminole",
-      "price": 465000,
-      "sourceUrl": "https://www.zillow.com/homedetails/511-Sun-Ridge-Pl-Altamonte-Springs-FL-32714/304860561_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-24T17:48:37.828Z"
-    },
-    {
-      "id": "zillow-458722629",
-      "title": "218 VALENCIA DRIVE LOT 9, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 13000,
-      "sourceUrl": "https://www.zillow.com/homedetails/218-Valencia-Dr-LOT-9-Indian-Lake-Estates-FL-33855/458722629_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466863897",
-      "title": "704 PANDORA DRIVE LOT 2, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 14000,
-      "sourceUrl": "https://www.zillow.com/homedetails/704-Pandora-Dr-LOT-2-Indian-Lake-Estates-FL-33855/466863897_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-98502527",
-      "title": "724 Hibiscus Drive, Lake Wales, FL 33853",
-      "county": "Polk",
-      "price": 19500,
-      "sourceUrl": "https://www.zillow.com/homedetails/724-Hibiscus-Ave-Lake-Wales-FL-33853/98502527_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-460873275",
-      "title": "813 ALLAMANDA DRIVE LOT 7, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 10000,
-      "sourceUrl": "https://www.zillow.com/homedetails/813-Allamanda-Dr-LOT-7-Indian-Lake-Estates-FL-33855/460873275_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466845609",
-      "title": "115 GRANADA DRIVE LOT 17, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 10000,
-      "sourceUrl": "https://www.zillow.com/homedetails/115-Granada-Dr-LOT-17-Indian-Lake-Estates-FL-33855/466845609_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-98432886",
-      "title": "622 Eldorado Drive, Indian Lake Estates, FL",
-      "county": "Polk",
-      "price": 18000,
-      "sourceUrl": "https://www.zillow.com/homedetails/622-El-Dorado-Dr-Indian-Lake-Estates-FL-33855/98432886_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-466799974",
-      "title": "617 EL DORADO DRIVE LOT 16, INDIAN LAKE ESTATES, FL 33855",
-      "county": "Polk",
-      "price": 9000,
-      "sourceUrl": "https://www.zillow.com/homedetails/617-El-Dorado-Dr-LOT-16-Indian-Lake-Estates-FL-33855/466799974_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-455002818",
-      "title": "724 Hibiscus Drive, Indian Lake Estates, FL",
-      "county": "Polk",
-      "price": 19500,
-      "sourceUrl": "https://www.zillow.com/homedetails/724-Hibiscus-Dr-Indian-Lake-Estates-FL-33855/455002818_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
-    },
-    {
-      "id": "zillow-441126230",
-      "title": "SPORTSMAN TRAIL LOT 83, LAKELAND, FL 33809",
-      "county": "Polk",
-      "price": 95000,
-      "sourceUrl": "https://www.zillow.com/homedetails/Sportsman-Trl-83-Lakeland-FL-33809/441126230_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-23T17:56:45.581Z"
     }
   ]
 }
