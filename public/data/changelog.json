@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "at": "2027-01-02T17:27:08.903Z",
+      "provider": "openwebninja",
+      "total": 1550,
+      "included": 1180,
+      "excluded": 370,
+      "rvLots": 0,
+      "rawLand": 1550,
+      "added": 23,
+      "removed": 24,
+      "siteChecksRun": 60
+    },
+    {
       "at": "2027-01-01T18:54:01.195Z",
       "provider": "openwebninja",
       "total": 1551,
@@ -458,6 +470,222 @@
     }
   ],
   "removed": [
+    {
+      "id": "zillow-250765736",
+      "title": "20220 NE 118th Ter, Waldo, FL 32694",
+      "county": "Alachua",
+      "price": 16900,
+      "sourceUrl": "https://www.zillow.com/homedetails/20220-NE-118th-Ter-Waldo-FL-32694/250765736_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-402682092",
+      "title": "0 SE HAWTHORNE Road, Hawthorne, FL 32640",
+      "county": "Alachua",
+      "price": 175000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-SE-Hawthorne-Rd-Hawthorne-FL-32640/402682092_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-441214982",
+      "title": "Tbd Nw State Road 45, High Springs, FL 32643",
+      "county": "Alachua",
+      "price": 134900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Tbd-Nw-State-Road-45-High-Springs-FL-32643/441214982_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466841568",
+      "title": "Polk Ave, Hawthorne, FL 32640",
+      "county": "Alachua",
+      "price": 9900,
+      "sourceUrl": "https://www.zillow.com/homedetails/Polk-Ave-Hawthorne-FL-32640/466841568_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-42692537",
+      "title": "3414 NW 244TH TERRACE, NEWBERRY, FL 32669",
+      "county": "Alachua",
+      "price": 179900,
+      "sourceUrl": "https://www.zillow.com/homedetails/3414-NW-244th-Ter-Newberry-FL-32669/42692537_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-138055630",
+      "title": "11418 NW 161ST STREET, ALACHUA, FL 32615",
+      "county": "Alachua",
+      "price": 429000,
+      "sourceUrl": "https://www.zillow.com/homedetails/11418-NW-161st-St-Alachua-FL-32615/138055630_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-449941174",
+      "title": "0 NE 108TH Place, Waldo, FL 32694",
+      "county": "Alachua",
+      "price": 65000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NE-108th-Pl-Waldo-FL-32694/449941174_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-2107578966",
+      "title": "0 COUNTY ROAD 225, Waldo, FL 32694",
+      "county": "Alachua",
+      "price": 84000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-E-County-Road-225-Waldo-FL-32694/2107578966_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-42739094",
+      "title": "11794 SW 5TH TERRACE, MICANOPY, FL 32667",
+      "county": "Alachua",
+      "price": 219900,
+      "sourceUrl": "https://www.zillow.com/homedetails/11794-SW-5th-Ter-Micanopy-FL-32667/42739094_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466962351",
+      "title": "Unassigned NW 170TH STREET, NEWBERRY, FL 32669",
+      "county": "Alachua",
+      "price": 439000,
+      "sourceUrl": "https://www.zillow.com/homedetails/Unassigned-Northwest-St-170-Newberry-FL-32669/466962351_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466985784",
+      "title": "19597 NW Standing Oaks Ln, Altha, FL 32421",
+      "county": "Calhoun",
+      "price": 85000,
+      "sourceUrl": "https://www.zillow.com/homedetails/19597-NW-Standing-Oaks-Ln-Altha-FL-32421/466985784_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-43527747",
+      "title": "NW Lake McKenzie Blvd, Altha, FL 32421",
+      "county": "Calhoun",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-Lake-McKenzie-Blvd-Altha-FL-32421/43527747_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466337687",
+      "title": "NW LAKE MCKENZIE BOULEVARD LOT 7, ALTHA, FL 32421",
+      "county": "Calhoun",
+      "price": 8500,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-Lake-McKenzie-Blvd-LOT-7-Altha-FL-32421/466337687_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466649095",
+      "title": "Lot 01 NW LAKE LILLIAN AVENUE LOT 01, FOUNTAIN, FL 32438",
+      "county": "Calhoun",
+      "price": 34950,
+      "sourceUrl": "https://www.zillow.com/homedetails/LOT-1-NW-Lake-Lillian-Ave-LOT-1-Fountain-FL-32438/466649095_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-461878629",
+      "title": "TBD NW 142ND AVENUE, HIGH SPRINGS, FL 32643",
+      "county": "Alachua",
+      "price": 139900,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-142nd-Ave-High-Springs-FL-32643/461878629_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-337934782",
+      "title": "3595 NW 156TH DRIVE, NEWBERRY, FL 32669",
+      "county": "Alachua",
+      "price": 545000,
+      "sourceUrl": "https://www.zillow.com/homedetails/3595-NW-156th-Dr-Newberry-FL-32669/337934782_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466712687",
+      "title": "TBD NW RAILROAD AVENUE LOT 4, HIGH SPRINGS, FL 32643",
+      "county": "Alachua",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-Railroad-Ave-LOT-4-High-Springs-FL-32643/466712687_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466725691",
+      "title": "TBD NW RAILROAD AVENUE LOT 3, HIGH SPRINGS, FL 32643",
+      "county": "Alachua",
+      "price": 40000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-Railroad-Ave-LOT-3-High-Springs-FL-32643/466725691_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-138048178",
+      "title": "16602 NW 222nd St, High Springs, FL 32643",
+      "county": "Alachua",
+      "price": 1999000,
+      "sourceUrl": "https://www.zillow.com/homedetails/16602-NW-222nd-St-High-Springs-FL-32643/138048178_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466648768",
+      "title": "0 NW 253RD Street, High Springs, FL 32643",
+      "county": "Alachua",
+      "price": 89000,
+      "sourceUrl": "https://www.zillow.com/homedetails/0-NW-253rd-St-High-Springs-FL-32643/466648768_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466546261",
+      "title": "5167 SW 215TH TERRACE LOT 14, NEWBERRY, FL 32669",
+      "county": "Alachua",
+      "price": 220000,
+      "sourceUrl": "https://www.zillow.com/homedetails/5167-SW-215th-Ter-LOT-14-Newberry-FL-32669/466546261_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-461143593",
+      "title": "7TH AVENUE, GAINESVILLE, FL 32603",
+      "county": "Alachua",
+      "price": 349900,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-7th-Ave-Gainesville-FL-32603/461143593_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-2053294720",
+      "title": "419 NW 12TH STREET LOT 6, GAINESVILLE, FL 32601",
+      "county": "Alachua",
+      "price": 230000,
+      "sourceUrl": "https://www.zillow.com/homedetails/419-NW-12th-St-6-Gainesville-FL-32601/2053294720_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
+    {
+      "id": "zillow-466680882",
+      "title": "TBD NW 31ST PLACE, GAINESVILLE, FL 32605",
+      "county": "Alachua",
+      "price": 60000,
+      "sourceUrl": "https://www.zillow.com/homedetails/NW-31st-Pl-Gainesville-FL-32605/466680882_zpid/",
+      "removedReason": "no-longer-listed",
+      "removedAt": "2027-01-02T17:27:08.903Z"
+    },
     {
       "id": "zillow-448668231",
       "title": "2803 12TH STREET W LOT 19, PALMETTO, FL 34221",
@@ -2939,222 +3167,6 @@
       "county": "Suwannee",
       "price": 22500,
       "sourceUrl": "https://www.zillow.com/homedetails/Tbd-14th-Path-Live-Oak-FL-32060/466330747_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466330438",
-      "title": "128th St, Live Oak, FL 32060",
-      "county": "Suwannee",
-      "price": 899000,
-      "sourceUrl": "https://www.zillow.com/homedetails/128th-St-Live-Oak-FL-32060/466330438_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466520316",
-      "title": "0 129th Rd Lot 5, Mc Alpin, FL 32062",
-      "county": "Suwannee",
-      "price": 245000,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-129th-Rd-LOT-5-Mc-Alpin-FL-32062/466520316_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-439816506",
-      "title": "0 14th Trak Lot 51, Live Oak, FL 32060",
-      "county": "Suwannee",
-      "price": 6250,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-14th-Trak-LOT-51-Live-Oak-FL-32060/439816506_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-2065539817",
-      "title": "0 14th Trak, Live Oak, FL 32060",
-      "county": "Suwannee",
-      "price": 6500,
-      "sourceUrl": "https://www.zillow.com/homedetails/0-14th-Trak-Live-Oak-FL-32060/2065539817_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-2069953988",
-      "title": "167 Road, Live Oak, FL 32060",
-      "county": "Suwannee",
-      "price": 85000,
-      "sourceUrl": "https://www.zillow.com/homedetails/167-Road-Live-Oak-FL-32060/2069953988_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466205098",
-      "title": "COUNTY ROAD 426A LOT 8, LAKE PANASOFFKEE, FL 33538",
-      "county": "Sumter",
-      "price": 15000,
-      "sourceUrl": "https://www.zillow.com/homedetails/County-Road-426a-LOT-8-Lake-Panasoffkee-FL-33538/466205098_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-465759823",
-      "title": "COUNTY ROAD 426E LOT 34, LAKE PANASOFFKEE, FL 33538",
-      "county": "Sumter",
-      "price": 11770,
-      "sourceUrl": "https://www.zillow.com/homedetails/County-Road-426e-LOT-34-Lake-Panasoffkee-FL-33538/465759823_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466297354",
-      "title": "3711 CR 230B LOT 1-8, WILDWOOD, FL 34785",
-      "county": "Sumter",
-      "price": 57000,
-      "sourceUrl": "https://www.zillow.com/homedetails/3711-County-Road-230b-LOT-4-6-Wildwood-FL-34785/466297354_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466148359",
-      "title": "4854 SW 123RD ROAD LOT 30, WEBSTER, FL 33597",
-      "county": "Sumter",
-      "price": 59900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4854-SW-123rd-Rd-LOT-30-Webster-FL-33597/466148359_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466483781",
-      "title": "28413 29th Loop, Branford, FL 32008",
-      "county": "Suwannee",
-      "price": 109000,
-      "sourceUrl": "https://www.zillow.com/homedetails/28413-29th-Loop-Branford-FL-32008/466483781_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-66736091",
-      "title": "SE Boundary Bend Trl, Lee, FL 32059",
-      "county": "Suwannee",
-      "price": 55000,
-      "sourceUrl": "https://www.zillow.com/homedetails/SE-Boundary-Bend-Trl-Lee-FL-32059/66736091_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466401930",
-      "title": "136 County Rd SE, White Springs, FL 32096",
-      "county": "Suwannee",
-      "price": 850000,
-      "sourceUrl": "https://www.zillow.com/homedetails/136-County-Rd-SE-White-Springs-FL-32096/466401930_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-465977264",
-      "title": "231 County Rd, Wildwood, FL 34785",
-      "county": "Sumter",
-      "price": 1000000,
-      "sourceUrl": "https://www.zillow.com/homedetails/231-County-Rd-Wildwood-FL-34785/465977264_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-2053340002",
-      "title": "5198 OXFORD COURT LOT 27, WILDWOOD, FL 34785",
-      "county": "Sumter",
-      "price": 32000,
-      "sourceUrl": "https://www.zillow.com/homedetails/5198-Oxford-Ct-27-Wildwood-FL-34785/2053340002_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-52952400",
-      "title": "6605 SE 55TH AVENUE, CENTER HILL, FL 33514",
-      "county": "Sumter",
-      "price": 200000,
-      "sourceUrl": "https://www.zillow.com/homedetails/6605-SE-55th-Ave-Center-Hill-FL-33514/52952400_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466559660",
-      "title": "Tbd lot 140 & 170, Bushnell, FL 33513",
-      "county": "Sumter",
-      "price": 64900,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-140-170-140-Bushnell-FL-33513/466559660_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466491703",
-      "title": "tbd LOT 140 & 170 LOT 1, BUSHNELL, FL 33513",
-      "county": "Sumter",
-      "price": 64900,
-      "sourceUrl": "https://www.zillow.com/homedetails/LOT-140-170-LOT-1-Bushnell-FL-33513/466491703_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466186896",
-      "title": "CR 575, BUSHNELL, FL 33513",
-      "county": "Sumter",
-      "price": 349000,
-      "sourceUrl": "https://www.zillow.com/homedetails/575-Cr-Bushnell-FL-33513/466186896_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466185443",
-      "title": "CR 575, BUSHNELL, FL 33513",
-      "county": "Sumter",
-      "price": 359000,
-      "sourceUrl": "https://www.zillow.com/homedetails/575-Cr-Bushnell-FL-33513/466185443_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466126002",
-      "title": "1177 NW 102ND BOULEVARD #Option 1, WILDWOOD, FL 34785",
-      "county": "Sumter",
-      "price": 848000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1177-NW-102nd-Blvd-1-Wildwood-FL-34785/466126002_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466519595",
-      "title": "1386 S US 301 LOT 22, SUMTERVILLE, FL 33585",
-      "county": "Sumter",
-      "price": 745000,
-      "sourceUrl": "https://www.zillow.com/homedetails/1386-S-Us-Highway-301-LOT-22-Sumterville-FL-33585/466519595_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-52951295",
-      "title": "311 W DADE AVENUE, BUSHNELL, FL 33513",
-      "county": "Sumter",
-      "price": 200000,
-      "sourceUrl": "https://www.zillow.com/homedetails/311-W-Dade-Ave-Bushnell-FL-33513/52951295_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-466082298",
-      "title": "4692 SE 94TH AVENUE LOT 323, WEBSTER, FL 33597",
-      "county": "Sumter",
-      "price": 209900,
-      "sourceUrl": "https://www.zillow.com/homedetails/4692-SE-94th-Ave-LOT-323-Webster-FL-33597/466082298_zpid/",
-      "removedReason": "no-longer-listed",
-      "removedAt": "2026-12-25T17:49:55.509Z"
-    },
-    {
-      "id": "zillow-465992971",
-      "title": "30 C CR-48 LOT 10, BUSHNELL, FL 33513",
-      "county": "Sumter",
-      "price": 910000,
-      "sourceUrl": "https://www.zillow.com/homedetails/30-C-Cr-10-LOT-48-Bushnell-FL-33513/465992971_zpid/",
       "removedReason": "no-longer-listed",
       "removedAt": "2026-12-25T17:49:55.509Z"
     }
